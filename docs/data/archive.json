@@ -1,0 +1,47 @@
+[
+  {
+    "id": "A1",
+    "name": "Core Theory Codex",
+    "custody": "S2 WTC Grand Office",
+    "controller": "WTC archive office",
+    "authenticity": "genuine",
+    "backup_paths": [],
+    "notes": "Reactor logic, motive lattice theory, and failure assumptions.",
+    "source_path": "../05_dm_ops/automatica-archive-truth.md"
+  },
+  {
+    "id": "A2",
+    "name": "Fabrication Tolerances Folio",
+    "custody": "S3 Brassleaf Drafting Annex",
+    "controller": "WTC drafting bureau",
+    "authenticity": "flawed operational copy",
+    "backup_paths": [
+      "Micro-etched calibration cylinders hidden inside a packing crate at S13 Nightglass Storehouse."
+    ],
+    "notes": "Manufacturing tolerances, assembly thresholds, and metal stress limits.",
+    "source_path": "../05_dm_ops/automatica-archive-truth.md"
+  },
+  {
+    "id": "A3",
+    "name": "Command Attunement Key",
+    "custody": "WTC-03 Red Ledger Run moving between S11, S3, and S2",
+    "controller": "WTC courier chain",
+    "authenticity": "flawed field set",
+    "backup_paths": [
+      "A wafer hidden at S11 Red Ledger House.",
+      "Mnemonic fragments carried by Neris Quill."
+    ],
+    "notes": "Activation rites, key sequencing, and command harmonics.",
+    "source_path": "../05_dm_ops/automatica-archive-truth.md"
+  },
+  {
+    "id": "A4",
+    "name": "Field Deployment Ledger",
+    "custody": "S13 Nightglass Storehouse",
+    "controller": "Wolgari contingency office",
+    "authenticity": "genuine",
+    "backup_paths": [],
+    "notes": "Deployment doctrine, logistics tables, and maintenance cycles.",
+    "source_path": "../05_dm_ops/automatica-archive-truth.md"
+  }
+]

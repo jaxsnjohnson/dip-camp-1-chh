@@ -2,7 +2,7 @@
 
 - Status: active
 - Owner: hidden
-- Last Updated: 80 BEC, Prelude Week / 2026-03-20
+- Last Updated: 80 BEC, Prelude Week / 2026-03-21
 
 ## Initial Pitch
 You are a sovereign corporate operator trying to move priceless technology through a city that hates you and may soon be at war.
@@ -11,9 +11,10 @@ You are a sovereign corporate operator trying to move priceless technology throu
 Play Zavi as a logistics predator under siege. His tools are routes, money, compartmentalization, and the confidence that institutions break before corporations do.
 
 ## What They Know
-- The WTC office in Apsley holds data of immense strategic value.
-- The island is unstable and anti-corporate sentiment is rising.
-- Extraction depends on safehouses, timing, and route control.
+- The archive is fragmented across `S2`, `S3`, the `WTC-03` courier path, and the fallback at `S13`.
+- Extraction depends on route control through `D4`, `D8`, `D9`, and the continued usability of `D6`.
+- Anti-corporate sentiment is real, but many critical systems in Apsley still run because Wolgari money keeps them running.
+- The company can survive a scandal more easily than it can survive a clean data loss.
 
 ## What They Want
 - Secure the data and move it out of Apsley
@@ -21,9 +22,9 @@ Play Zavi as a logistics predator under siege. His tools are routes, money, comp
 - Avoid getting trapped by local unrest or foreign seizure
 
 ## What They Can Do
-- Mobilize private security
-- Shift assets between warehouses and safehouses
-- Spend heavily to buy speed, silence, or cooperation
+- Mobilize `WTC-01` through `WTC-05`
+- Shift components, personnel, and false paperwork between `S2`, `S3`, `S11`, and `S13`
+- Spend heavily to buy silence, speed, protection, or an alternate export story
 
 ## What They Fear
 - The city sealing around the district
@@ -37,6 +38,7 @@ Play Zavi as a logistics predator under siege. His tools are routes, money, comp
 ## Hidden Truths for DM
 - Early extraction should not remove Zavi from play; it should expand into secondary Wolgari crisis objectives.
 - His main tension is choosing between archive security and mobility.
+- Zavi is closest to the real archive footprint, but still misreads which components are trustworthy.
 
 ## Objectives
 - Primary: extract the Automatica cache from Apsley
@@ -44,7 +46,37 @@ Play Zavi as a logistics predator under siege. His tools are routes, money, comp
 - Fail-forward: if extraction fails, preserve enough leverage to negotiate, delay, or relocate the archive
 
 ## Starting Assets and Trusted Contacts
-- Corporate district command staff
-- Three safehouses with uneven secrecy
-- Convoy access and shipping manifests
-- One fixer inside the customs apparatus
+- `WTC-01` Grand Office Guard at `D5 / S2`
+- `WTC-02` Brassleaf Drafting Desk at `D4 / S3`
+- `WTC-03` Red Ledger Run moving through `D4`
+- `WTC-04` Nightglass Custody at `D9 / S13`
+- `WTC-05` Harbor Contract Column at `D8 / S4`
+
+## City Knowledge
+- Strong: `D5`, `D4`, `D8`, `D9`
+- Working: `D6`
+- Weak: `D2`, `D7`, most of `D3`
+- Blind spot: who in the city already knows more about the archive routes than Wolgari realizes
+
+## False Beliefs and Blind Spots
+- Zavi believes `A2` and `A3` are operationally trustworthy if recovered intact.
+- He assumes CHH can still be bought into keeping key routes open longer than is safe to assume.
+- He underestimates how much Beccin has already mapped the courier and drafting chain.
+- He believes dockside anger is fragmented enough to be bought off locally if necessary.
+
+## Named NPCs
+- Trust: Helmine Voss, Auden Pike
+- Suspect: Lisbet Crow, Dain Sorel
+- Can burn: Orla Fen, if the company needs an internal records scapegoat
+
+## Cheap vs Risky Ground
+- Cheap: `D5`, `D4`, `D8`, covert maritime handling in `D9`
+- Risky: `D7`, any crowded closure at `D6`, and diplomatic dependence in `D2`
+
+## Prelude Week Options
+- Obvious opening move: tighten `WTC-03` handling and quietly test whether `S13` can absorb one more component
+- Aggressive move: start moving the package under normal commercial cover before the city realizes anything is wrong
+- Contingency move: sacrifice `S3` if necessary, harden `S2`, and pivot the real future of the archive toward `S13`
+
+## Calendar Integration Note
+Later calendar changes should update visible dates only. Keep district, site, archive, and asset IDs untouched.

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "readme",
+    "title": "Repo Overview",
+    "category": "Admin",
+    "path": "../README.md",
+    "summary": "Top-level navigation and daily operating entrypoints.",
+    "recent": true
+  },
+  {
+    "id": "calendar",
+    "title": "Calendar and Naming",
+    "category": "Admin",
+    "path": "../00_admin/calendar-and-naming.md",
+    "summary": "Date placeholders and naming conventions for the campaign.",
+    "recent": false
+  },
+  {
+    "id": "repo-guide",
+    "title": "Repo Guide",
+    "category": "Admin",
+    "path": "../00_admin/repo-guide.md",
+    "summary": "Promotion rules, secrecy doctrine, and BookStack sync policy.",
+    "recent": false
+  },
+  {
+    "id": "districts-doc",
+    "title": "Apsley District Network",
+    "category": "Setting",
+    "path": "../01_setting/apsley-districts.md",
+    "summary": "Playable district map, adjacency, and action profile for D1-D9.",
+    "recent": true
+  },
+  {
+    "id": "sites-doc",
+    "title": "Apsley Key Sites",
+    "category": "Setting",
+    "path": "../01_setting/key-sites.md",
+    "summary": "Stable site IDs S1-S13 and their operational value.",
+    "recent": true
+  },
+  {
+    "id": "geopolitics",
+    "title": "Geopolitics",
+    "category": "Setting",
+    "path": "../01_setting/geopolitics.md",
+    "summary": "Regional power blocs and Apsley's international position.",
+    "recent": false
+  },
+  {
+    "id": "static-doc",
+    "title": "The Static and the Automatica",
+    "category": "Setting",
+    "path": "../01_setting/static-and-automatica.md",
+    "summary": "The Static's effects and the Automatica leak.",
+    "recent": false
+  },
+  {
+    "id": "campaign-overview",
+    "title": "Prelude to Iron",
+    "category": "Campaign",
+    "path": "../02_campaign/prelude-to-iron.md",
+    "summary": "Premise, themes, tone, and win/loss logic.",
+    "recent": false
+  },
+  {
+    "id": "timeline",
+    "title": "Master Timeline",
+    "category": "Campaign",
+    "path": "../02_campaign/master-timeline.md",
+    "summary": "Prelude week, inciting incident, crisis cadence, and failure handling.",
+    "recent": false
+  },
+  {
+    "id": "faction-chh",
+    "title": "CHH Government Brief",
+    "category": "Faction",
+    "path": "../03_factions/chh-government/brief.md",
+    "summary": "State assets, operational ground, and escalation risks.",
+    "recent": true
+  },
+  {
+    "id": "faction-reb",
+    "title": "Rebellion Brief",
+    "category": "Faction",
+    "path": "../03_factions/rebellion/brief.md",
+    "summary": "Dockside leverage, active networks, and rupture risks.",
+    "recent": true
+  },
+  {
+    "id": "faction-irb",
+    "title": "Iron Bash Brief",
+    "category": "Faction",
+    "path": "../03_factions/iron-bash/brief.md",
+    "summary": "Maritime posture, observation lanes, and timing pressures.",
+    "recent": true
+  },
+  {
+    "id": "faction-bec",
+    "title": "Beccin Empire Brief",
+    "category": "Faction",
+    "path": "../03_factions/beccin-empire/brief.md",
+    "summary": "Sabotage posture, courier vulnerabilities, and archive deception.",
+    "recent": true
+  },
+  {
+    "id": "faction-wtc",
+    "title": "WTC / Wolgari Brief",
+    "category": "Faction",
+    "path": "../03_factions/wtc-wolgari/brief.md",
+    "summary": "Archive logistics, fallback sites, and commercial cover.",
+    "recent": true
+  },
+  {
+    "id": "player-kristina",
+    "title": "Kristina Dossier",
+    "category": "Player",
+    "path": "../04_players/kristina-chh/dossier.md",
+    "summary": "CHH control problem, district knowledge, and opening choices.",
+    "recent": false
+  },
+  {
+    "id": "player-jamie",
+    "title": "Jamie Dossier",
+    "category": "Player",
+    "path": "../04_players/jamie-rebellion/dossier.md",
+    "summary": "Dockside agitation, coalition risks, and leverage options.",
+    "recent": false
+  },
+  {
+    "id": "player-scott",
+    "title": "Scott Dossier",
+    "category": "Player",
+    "path": "../04_players/scott-iron-bash/dossier.md",
+    "summary": "Maritime tempo, justification strategy, and timing windows.",
+    "recent": false
+  },
+  {
+    "id": "player-tyler",
+    "title": "Tyler Dossier",
+    "category": "Player",
+    "path": "../04_players/tyler-beccin/dossier.md",
+    "summary": "Archive sabotage game, blind spots, and precision openings.",
+    "recent": false
+  },
+  {
+    "id": "player-zavi",
+    "title": "Zavi Dossier",
+    "category": "Player",
+    "path": "../04_players/zavi-wtc/dossier.md",
+    "summary": "Fragmented archive custody, route control, and fallback posture.",
+    "recent": false
+  },
+  {
+    "id": "playbook",
+    "title": "DM Playbook",
+    "category": "Ops",
+    "path": "../05_dm_ops/dm-playbook.md",
+    "summary": "Daily loop, adjudication doctrine, and debrief preservation.",
+    "recent": true
+  },
+  {
+    "id": "resolution-doc",
+    "title": "Resolution and Communications",
+    "category": "Ops",
+    "path": "../05_dm_ops/resolution-and-communications.md",
+    "summary": "Balanced adjudication rubric, delay bands, and Static modifiers.",
+    "recent": true
+  },
+  {
+    "id": "board-doc",
+    "title": "Day-Zero Board State",
+    "category": "Ops",
+    "path": "../05_dm_ops/starting_state/day-zero-board-state.md",
+    "summary": "Current trackers, district control, player readiness, and blast consequences.",
+    "recent": true
+  },
+  {
+    "id": "assets-doc",
+    "title": "Starting Asset Roster",
+    "category": "Ops",
+    "path": "../05_dm_ops/starting_state/asset-roster.md",
+    "summary": "All named assets with location, visibility, and stress notes.",
+    "recent": true
+  },
+  {
+    "id": "archive-doc",
+    "title": "Automatica Archive Truth",
+    "category": "Ops",
+    "path": "../05_dm_ops/automatica-archive-truth.md",
+    "summary": "A1-A4 custody, corrupted components, backup paths, and partial success logic.",
+    "recent": true
+  },
+  {
+    "id": "npc-doc",
+    "title": "NPC Roster",
+    "category": "Ops",
+    "path": "../05_dm_ops/npc-roster.md",
+    "summary": "Named operational cast with leverage and access lanes.",
+    "recent": true
+  },
+  {
+    "id": "tracker-doc",
+    "title": "Tracker Specs",
+    "category": "Ops",
+    "path": "../05_dm_ops/trackers/tracker-specs.md",
+    "summary": "Thresholds, movement guidance, and briefing language for all trackers.",
+    "recent": false
+  },
+  {
+    "id": "validation-doc",
+    "title": "Validation Scenarios",
+    "category": "Ops",
+    "path": "../05_dm_ops/validation-scenarios.md",
+    "summary": "Scenario checks for overlap resolution, search clarity, and day-zero agency.",
+    "recent": false
+  }
+]

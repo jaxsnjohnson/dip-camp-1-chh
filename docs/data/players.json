@@ -1,0 +1,82 @@
+[
+  {
+    "id": "kristina-chh",
+    "name": "Kristina",
+    "role": "CHH Government",
+    "controller": "CHH",
+    "strong_districts": ["D1", "D2", "D3", "D6"],
+    "risky_districts": ["D7", "D8", "D5", "D9"],
+    "trust_npcs": ["Olya Sorn", "Miren Vale", "Septima Rooke"],
+    "suspect_npcs": ["Helmine Voss", "Dain Sorel"],
+    "opening_moves": [
+      "Quietly strengthen CHH-02 at S1 and make CHH-03 audit movement through D4.",
+      "Authorize Harrow to preemptively clear agitators around S4 and D8.",
+      "Lock the state core around D1-D3 and prepare foreign-recognition language through S7."
+    ],
+    "source_path": "../04_players/kristina-chh/dossier.md"
+  },
+  {
+    "id": "jamie-rebellion",
+    "name": "Jamie",
+    "role": "Rebellion",
+    "controller": "Rebellion",
+    "strong_districts": ["D7", "D8", "D6"],
+    "risky_districts": ["D1", "D2", "D3", "D5"],
+    "trust_npcs": ["Maelin Rusk", "Brother Teren Pell", "Mother Ivena Kest"],
+    "suspect_npcs": ["Joss Halver", "Dain Sorel"],
+    "opening_moves": [
+      "Deepen REB-03 into D6 while keeping REB-02 buried in D8.",
+      "Let REB-05 harass WTC workers and customs lines near S4.",
+      "Pull all heat into REB-04 and wait for a Haze day or the bridge incident."
+    ],
+    "source_path": "../04_players/jamie-rebellion/dossier.md"
+  },
+  {
+    "id": "scott-iron-bash",
+    "name": "Scott",
+    "role": "Iron Bash",
+    "controller": "Iron Bash",
+    "strong_districts": ["D9", "D2", "D4"],
+    "risky_districts": ["D3", "D5", "D7"],
+    "trust_npcs": ["Commodore Halvek Rime", "Torren Bale", "Damas Creed"],
+    "suspect_npcs": ["Lysandra Vale"],
+    "opening_moves": [
+      "Strengthen IRB-02 around S9 and refine timing reads on harbor response.",
+      "Use IRB-05 and IRB-03 to seed a louder reclamation narrative before the crisis officially begins.",
+      "Hold every overt asset offshore and prepare a fast humanitarian pretext."
+    ],
+    "source_path": "../04_players/scott-iron-bash/dossier.md"
+  },
+  {
+    "id": "tyler-beccin",
+    "name": "Tyler",
+    "role": "Beccin Empire",
+    "controller": "Beccin",
+    "strong_districts": ["D4", "D5", "D2"],
+    "risky_districts": ["D6", "D7", "D9"],
+    "trust_npcs": ["Liora Mesk", "Neris Quill", "Vara Ess"],
+    "suspect_npcs": ["Petren Kade", "Damas Creed"],
+    "opening_moves": [
+      "Confirm live status of A2 and A3 through BEC-03 and harden the S10 dead-drop chain.",
+      "Begin pre-positioning BEC-02 to hit S3 or the WTC-03 route before the blast.",
+      "Prepare to destroy the courier package and let Wolgari consolidate corrupted fragments elsewhere."
+    ],
+    "source_path": "../04_players/tyler-beccin/dossier.md"
+  },
+  {
+    "id": "zavi-wtc",
+    "name": "Zavi",
+    "role": "WTC / Wolgari",
+    "controller": "WTC",
+    "strong_districts": ["D5", "D4", "D8", "D9"],
+    "risky_districts": ["D7", "D6", "D2"],
+    "trust_npcs": ["Helmine Voss", "Auden Pike"],
+    "suspect_npcs": ["Lisbet Crow", "Dain Sorel"],
+    "opening_moves": [
+      "Tighten WTC-03 handling and quietly test whether S13 can absorb one more component.",
+      "Start moving the package under normal commercial cover before the city realizes anything is wrong.",
+      "Sacrifice S3 if necessary, harden S2, and pivot the real future of the archive toward S13."
+    ],
+    "source_path": "../04_players/zavi-wtc/dossier.md"
+  }
+]

@@ -2,7 +2,7 @@
 
 - Status: active
 - Owner: dm
-- Last Updated: 80 BEC, Prelude Week / 2026-03-20
+- Last Updated: 80 BEC, Prelude Week / 2026-03-21
 
 ## Campaign Promise
 Run this as a double-blind asynchronous wargame dressed like five separate narrative campaigns. The tone is tense, intelligent, and suspicious. The players should feel like they are shaping history through private channels, not pushing pieces on an exposed board.
@@ -16,11 +16,21 @@ Run this as a double-blind asynchronous wargame dressed like five separate narra
 ## Daily Loop
 1. Collect all orders and normalize them onto one current-day sheet.
 2. Stamp each order with in-world date, real date, and any delivery lag caused by the Static.
-3. Resolve hard collisions first: same location, same asset, same target, same clock window.
-4. Apply tracker movement second so consequences remain globally consistent.
-5. Draft tailored briefings based on what each network could plausibly observe.
-6. Update faction briefs and player dossiers where a stable truth changed.
-7. Archive the day while the reasoning is still fresh.
+3. Check the active board state, district conditions, and asset placements before adjudicating intent.
+4. Resolve hard collisions first: same location, same asset, same target, same clock window.
+5. Apply tracker movement second so consequences remain globally consistent.
+6. Use the communication bands to decide what information arrives immediately versus tomorrow.
+7. Draft tailored briefings based on what each network could plausibly observe.
+8. Update faction briefs and player dossiers where a stable truth changed.
+9. Archive the day while the reasoning is still fresh.
+
+## Runtime References
+- City geography: `01_setting/apsley-districts.md`
+- Key sites: `01_setting/key-sites.md`
+- Hidden board: `05_dm_ops/starting_state/`
+- Resolution and delays: `05_dm_ops/resolution-and-communications.md`
+- Archive truth: `05_dm_ops/automatica-archive-truth.md`
+- NPC access and leverage: `05_dm_ops/npc-roster.md`
 
 ## Adjudication Principles
 - Use explicit trackers when an action affects the whole campaign state.

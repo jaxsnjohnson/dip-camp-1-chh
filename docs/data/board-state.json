@@ -1,0 +1,161 @@
+{
+  "current_day": "80 BEC, Prelude Week, Day 1",
+  "real_date": "2026-03-21",
+  "static_state": "Normal",
+  "pressure_beats": {
+    "haze_candidate": "80 BEC, Prelude Week, Day 4",
+    "shroud_candidate": "80 BEC, Crisis Day 3"
+  },
+  "trackers": [
+    {
+      "id": "global-tension",
+      "label": "Global Tension / War Clock",
+      "value": 2,
+      "max": 6,
+      "state_text": "Visible pressure exists, but the region has not tipped into open panic.",
+      "source_path": "../05_dm_ops/starting_state/day-zero-board-state.md"
+    },
+    {
+      "id": "chh-unrest",
+      "label": "CHH Civil Unrest / Legitimacy",
+      "value": 3,
+      "max": 6,
+      "state_text": "The state still functions, but several districts are one bad day from defiance.",
+      "source_path": "../05_dm_ops/starting_state/day-zero-board-state.md"
+    },
+    {
+      "id": "infrastructure",
+      "label": "Infrastructure Disruption",
+      "value": 0,
+      "max": 6,
+      "state_text": "Core routes still function before the convoy blast and bridge collapse.",
+      "source_path": "../05_dm_ops/starting_state/day-zero-board-state.md"
+    },
+    {
+      "id": "foreign-posture",
+      "label": "Foreign Intervention Posture",
+      "value": 1,
+      "max": 6,
+      "state_text": "Foreign observers are attentive, but formal mobilization has not started.",
+      "source_path": "../05_dm_ops/starting_state/day-zero-board-state.md"
+    },
+    {
+      "id": "wtc-readiness",
+      "label": "WTC Extraction Readiness",
+      "value": 3,
+      "max": 6,
+      "state_text": "WTC can still move under commercial cover if chokepoints remain open.",
+      "source_path": "../05_dm_ops/starting_state/day-zero-board-state.md"
+    },
+    {
+      "id": "beccin-progress",
+      "label": "Beccin Sabotage Progress",
+      "value": 2,
+      "max": 6,
+      "state_text": "Beccin is inside the paperwork chain, but not yet at decisive reach.",
+      "source_path": "../05_dm_ops/starting_state/day-zero-board-state.md"
+    },
+    {
+      "id": "iron-bash-readiness",
+      "label": "Iron Bash Invasion Readiness",
+      "value": 3,
+      "max": 6,
+      "state_text": "Iron Bash can act quickly if domestic breakdown gives it cover.",
+      "source_path": "../05_dm_ops/starting_state/day-zero-board-state.md"
+    }
+  ],
+  "player_statuses": [
+    {
+      "id": "kristina-chh",
+      "name": "Kristina",
+      "role": "CHH Government",
+      "readiness": "3/4",
+      "exposure": "1/4",
+      "summary": "Ready to act, but already politically visible."
+    },
+    {
+      "id": "jamie-rebellion",
+      "name": "Jamie",
+      "role": "Rebellion",
+      "readiness": "3/4",
+      "exposure": "1/4",
+      "summary": "Networks are warm, but the coalition is not unified."
+    },
+    {
+      "id": "scott-iron-bash",
+      "name": "Scott",
+      "role": "Iron Bash",
+      "readiness": "3/4",
+      "exposure": "0/4",
+      "summary": "Strong tempo, almost no public attribution yet."
+    },
+    {
+      "id": "tyler-beccin",
+      "name": "Tyler",
+      "role": "Beccin Empire",
+      "readiness": "2/4",
+      "exposure": "1/4",
+      "summary": "Cells are in place, but precision assets are brittle."
+    },
+    {
+      "id": "zavi-wtc",
+      "name": "Zavi",
+      "role": "WTC / Wolgari",
+      "readiness": "3/4",
+      "exposure": "1/4",
+      "summary": "Logistics are strong, though too many people know routes exist."
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-sunspan",
+      "severity": "critical",
+      "label": "Sunspan is one shock away from becoming a locked crisis chokepoint.",
+      "links": [
+        "district:D6",
+        "site:S1",
+        "asset:CHH-02"
+      ]
+    },
+    {
+      "id": "alert-harrow",
+      "severity": "warn",
+      "label": "Iven Harrow and the port reserve could create martyrs if pushed too early.",
+      "links": [
+        "asset:CHH-05",
+        "npc:Iven Harrow",
+        "district:D8"
+      ]
+    },
+    {
+      "id": "alert-corrupted-archive",
+      "severity": "critical",
+      "label": "A2 and A3 are already the most likely corrupted components to escape the city.",
+      "links": [
+        "archive:A2",
+        "archive:A3",
+        "site:S3"
+      ]
+    },
+    {
+      "id": "alert-route",
+      "severity": "warn",
+      "label": "The eastern quay route is already compromised by unknown eyes.",
+      "links": [
+        "asset:WTC-05",
+        "district:D8",
+        "site:S4"
+      ]
+    },
+    {
+      "id": "alert-courier",
+      "severity": "warn",
+      "label": "Sabin Rell is a debt-compromised cutout inside Tyler's courier chain.",
+      "links": [
+        "asset:BEC-04",
+        "npc:Sabin Rell",
+        "district:D7"
+      ]
+    }
+  ]
+}

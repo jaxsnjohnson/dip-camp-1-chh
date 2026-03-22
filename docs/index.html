@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prelude to Iron Control Board</title>
+    <meta
+      name="description"
+      content="GM-only control board for Prelude to Iron. Hidden campaign data is exposed in the browser."
+    />
+    <link rel="stylesheet" href="assets/app.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <p class="eyebrow">GM Console</p>
+          <h1>Prelude to Iron</h1>
+          <p class="brand-subtitle">Control board for the hidden campaign state.</p>
+        </div>
+
+        <nav class="nav-list" aria-label="Primary">
+          <button class="nav-button" data-view="dashboard">Dashboard</button>
+          <button class="nav-button" data-view="map">Map</button>
+          <button class="nav-button" data-view="districts">Districts</button>
+          <button class="nav-button" data-view="assets">Assets</button>
+          <button class="nav-button" data-view="players">Players</button>
+          <button class="nav-button" data-view="factions">Factions</button>
+          <button class="nav-button" data-view="sites">Sites</button>
+          <button class="nav-button" data-view="archive">Archive</button>
+          <button class="nav-button" data-view="npcs">NPCs</button>
+          <button class="nav-button" data-view="docs">Docs</button>
+        </nav>
+
+        <div class="sidebar-card warning-card">
+          <span class="warning-pill">Hidden Data</span>
+          <p>This interface is GM-only. Any JSON delivered to the browser is visible to the client.</p>
+        </div>
+
+        <div class="sidebar-card">
+          <p class="sidebar-label">Preview</p>
+          <p>Serve the repo over a local static server and open <code>/docs/</code>.</p>
+        </div>
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div class="topbar-left">
+            <p class="topbar-label">Campaign State</p>
+            <div id="status-strip" class="status-strip"></div>
+          </div>
+
+          <div class="topbar-right">
+            <label class="search-shell" for="global-search">
+              <span>Search</span>
+              <input
+                id="global-search"
+                type="search"
+                placeholder="Search Nightglass, S13, Tyler, A3..."
+                autocomplete="off"
+              />
+            </label>
+            <button id="clear-search" class="ghost-button" type="button">Clear</button>
+          </div>
+        </header>
+
+        <main class="main-pane">
+          <div class="warning-banner">
+            <strong>Operational Warning:</strong> This board is not safe for public hosting during live play.
+          </div>
+          <section id="main-content" class="main-content" aria-live="polite"></section>
+        </main>
+      </div>
+
+      <aside id="detail-drawer" class="detail-drawer" aria-label="Detail drawer">
+        <div class="drawer-empty">
+          <p class="drawer-eyebrow">Detail Drawer</p>
+          <h2>Select a district, site, asset, player, faction, archive component, NPC, or doc.</h2>
+          <p>The drawer will keep linked information visible while you move through the board.</p>
+        </div>
+      </aside>
+    </div>
+
+    <script type="module" src="assets/app.js"></script>
+  </body>
+</html>

@@ -2,7 +2,7 @@
 
 - Status: active
 - Owner: dm
-- Last Updated: 80 BEC, Prelude Week / 2026-03-20
+- Last Updated: 80 BEC, Prelude Week / 2026-03-21
 
 ## Working Date Convention
 The custom calendar is not fully named yet, so use operational date stamps until the final month/day names are locked.
@@ -28,3 +28,8 @@ Example:
 - `dm`: backstage operational use
 - `hidden`: contains truths that players must not see
 - `player-facing`: safe to copy or adapt into a briefing
+
+## Calendar Integration Note
+- Keep `Prelude Week` and `Crisis Day` as placeholder date strings until the final calendar arrives.
+- Do not build folder names, IDs, or site labels around temporary day names.
+- Future calendar insertion should be a content replacement pass, not a structural rewrite.

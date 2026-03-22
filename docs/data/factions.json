@@ -1,0 +1,87 @@
+[
+  {
+    "id": "chh-government",
+    "name": "CHH Government",
+    "primary_districts": ["D1", "D2", "D3", "D6"],
+    "priority_sites": ["S1", "S5", "S7", "S4"],
+    "active_assets": ["CHH-01", "CHH-02", "CHH-03", "CHH-04", "CHH-05"],
+    "active_operations": [
+      "Normalize checkpoint presence around S1 through CHH-02.",
+      "Use CHH-03 and Miren Vale to watch permits and manifests in D4.",
+      "Keep Septima Rooke warm enough for allied language without formally ceding initiative."
+    ],
+    "escalation_pressures": [
+      "Martial law overreach in D6-D8 makes Jamie stronger instead of weaker.",
+      "Visible coordination with WTC assets turns CHH into a puppet in public eyes."
+    ],
+    "source_path": "../03_factions/chh-government/brief.md"
+  },
+  {
+    "id": "rebellion",
+    "name": "Rebellion",
+    "primary_districts": ["D7", "D8", "D6"],
+    "priority_sites": ["S6", "S12", "S1", "S4"],
+    "active_assets": ["REB-01", "REB-02", "REB-03", "REB-04", "REB-05"],
+    "active_operations": [
+      "Keep REB-03 moving through D6 without exposing who is shaping the story.",
+      "Use REB-04 to shelter couriers, wounded allies, and deniable meetings.",
+      "Hold REB-02 in reserve until a crackdown or Haze day can justify activation."
+    ],
+    "escalation_pressures": [
+      "A badly timed riot at S1 gives Kristina the excuse she needs.",
+      "Violence in D9 can make the docks look like a foreign beachhead."
+    ],
+    "source_path": "../03_factions/rebellion/brief.md"
+  },
+  {
+    "id": "iron-bash",
+    "name": "Iron Bash",
+    "primary_districts": ["D9", "D2", "D4"],
+    "priority_sites": ["S8", "S9", "S7"],
+    "active_assets": ["IRB-01", "IRB-02", "IRB-03", "IRB-04", "IRB-05"],
+    "active_operations": [
+      "Monitor harbor tempo through IRB-02 without exposing the larger fleet.",
+      "Use IRB-03 and Lysandra Vale to soften elite opinion toward the reclamation claim.",
+      "Keep IRB-04 restrained until the city visibly breaks."
+    ],
+    "escalation_pressures": [
+      "A premature raid near D9 transforms Scott into an obvious aggressor.",
+      "Embassy panic at S7 can activate foreign posture before Scott is ready."
+    ],
+    "source_path": "../03_factions/iron-bash/brief.md"
+  },
+  {
+    "id": "beccin-empire",
+    "name": "Beccin Empire",
+    "primary_districts": ["D4", "D5", "D2"],
+    "priority_sites": ["S3", "S10", "S11", "S2"],
+    "active_assets": ["BEC-01", "BEC-02", "BEC-03", "BEC-04", "BEC-05"],
+    "active_operations": [
+      "Preserve BEC-03 inside S3 long enough to track component movement.",
+      "Use BEC-02 to reach either S3 or the WTC-03 courier path during confusion.",
+      "Feed Wolgari the corrupted future by protecting the flawed components from premature discovery."
+    ],
+    "escalation_pressures": [
+      "Destroying visible files while leaving genuine backup paths intact is not enough.",
+      "Exposure of BEC-01 or BEC-03 can raise foreign intervention posture faster than Beccin can exploit the chaos."
+    ],
+    "source_path": "../03_factions/beccin-empire/brief.md"
+  },
+  {
+    "id": "wtc-wolgari",
+    "name": "WTC / Wolgari",
+    "primary_districts": ["D5", "D4", "D8", "D9"],
+    "priority_sites": ["S2", "S3", "S11", "S13", "S4"],
+    "active_assets": ["WTC-01", "WTC-02", "WTC-03", "WTC-04", "WTC-05"],
+    "active_operations": [
+      "Keep WTC-01 focused on S2 without letting S3 become an afterthought.",
+      "Use WTC-03 and WTC-05 to preserve normal commercial cover as long as possible.",
+      "Protect S13 as the off-book answer if D5 becomes too visible or too hot."
+    ],
+    "escalation_pressures": [
+      "Losing D6 turns every extraction plan into an emergency maritime problem.",
+      "Extracting the wrong package can look like success until the next war begins."
+    ],
+    "source_path": "../03_factions/wtc-wolgari/brief.md"
+  }
+]

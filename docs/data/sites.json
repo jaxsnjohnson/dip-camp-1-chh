@@ -1,0 +1,106 @@
+[
+  {
+    "id": "S1",
+    "name": "Sunspan Grand Bridge",
+    "district_id": "D6",
+    "controller": "CHH transit authority",
+    "operational_value": "Main upper-lower crossing; becomes the bridge ruins after the convoy blast.",
+    "source_path": "../01_setting/key-sites.md"
+  },
+  {
+    "id": "S2",
+    "name": "WTC Grand Office",
+    "district_id": "D5",
+    "controller": "Wolgari Trading Company",
+    "operational_value": "Corporate command, secure vaults, archive custody, and internal barracks.",
+    "source_path": "../01_setting/key-sites.md"
+  },
+  {
+    "id": "S3",
+    "name": "Brassleaf Drafting Annex",
+    "district_id": "D4",
+    "controller": "WTC engineering bureau",
+    "operational_value": "Drafting rooms, prototype notes, false paperwork, and a vulnerable archive component site.",
+    "source_path": "../01_setting/key-sites.md"
+  },
+  {
+    "id": "S4",
+    "name": "South Customs Hall",
+    "district_id": "D8",
+    "controller": "CHH customs with WTC influence",
+    "operational_value": "Manifests, bribe chokepoint, convoy inspection, and falsified export papers.",
+    "source_path": "../01_setting/key-sites.md"
+  },
+  {
+    "id": "S5",
+    "name": "Constabulary Hall",
+    "district_id": "D3",
+    "controller": "CHH government",
+    "operational_value": "Police headquarters, detention orders, and riot deployment hub.",
+    "source_path": "../01_setting/key-sites.md"
+  },
+  {
+    "id": "S6",
+    "name": "Greywake Union House",
+    "district_id": "D7",
+    "controller": "Dock labor leadership",
+    "operational_value": "Rebel agitation center, strike organizing, and rumor amplifier.",
+    "source_path": "../01_setting/key-sites.md"
+  },
+  {
+    "id": "S7",
+    "name": "Embassy Signal Tower",
+    "district_id": "D2",
+    "controller": "Joint diplomatic trust",
+    "operational_value": "Cable relay, foreign observations, and prestige-sensitive communications node.",
+    "source_path": "../01_setting/key-sites.md"
+  },
+  {
+    "id": "S8",
+    "name": "Breakwater Lighthouse",
+    "district_id": "D9",
+    "controller": "Harbor authority",
+    "operational_value": "Signals, maritime visibility, and a covert meeting landmark.",
+    "source_path": "../01_setting/key-sites.md"
+  },
+  {
+    "id": "S9",
+    "name": "Blackwake Listening House",
+    "district_id": "D9",
+    "controller": "Chandlery front",
+    "operational_value": "Iron Bash watch site disguised as a coastal supplier.",
+    "source_path": "../01_setting/key-sites.md"
+  },
+  {
+    "id": "S10",
+    "name": "Glass Key Locker",
+    "district_id": "D4",
+    "controller": "Private bank annex",
+    "operational_value": "Beccin dead-drop site hidden behind commercial lockboxes.",
+    "source_path": "../01_setting/key-sites.md"
+  },
+  {
+    "id": "S11",
+    "name": "Red Ledger House",
+    "district_id": "D4",
+    "controller": "Shell freight office",
+    "operational_value": "WTC courier handoff house and covert records shelter.",
+    "source_path": "../01_setting/key-sites.md"
+  },
+  {
+    "id": "S12",
+    "name": "Candleline Clinic",
+    "district_id": "D7",
+    "controller": "Charitable mission",
+    "operational_value": "Rebel refuge, treatment site, and discreet meetings under medical cover.",
+    "source_path": "../01_setting/key-sites.md"
+  },
+  {
+    "id": "S13",
+    "name": "Nightglass Storehouse",
+    "district_id": "D9",
+    "controller": "Unlisted warehouse shell",
+    "operational_value": "Off-book Wolgari fallback cache and hidden archive reserve.",
+    "source_path": "../01_setting/key-sites.md"
+  }
+]
