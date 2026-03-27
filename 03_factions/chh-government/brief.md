@@ -26,6 +26,8 @@ The Confederacy of Half Height is a century-old constitutional commonwealth and 
 - Visible dependence on WTC logistics weakens every show of sovereignty
 - Cabinet pressure is permanent because interior-order and harbor-defense institutions compete for primacy
 - Merchant-house influence can stabilize the ministries or quietly strangle reform, depending on who feels threatened
+- If Kristina is politically or practically absent, contradictory orders become more dangerous than open silence
+- Quiet pre-contact with the Guilded Nations can buy future leverage while making CHH look half-conquered if it leaks too early
 
 ## Relationships
 - Rebels: domestic legitimacy threat
@@ -44,14 +46,27 @@ The Confederacy of Half Height is a century-old constitutional commonwealth and 
 - Fragile districts: `D7`, `D8`
 - Priority sites: `S1`, `S5`, `S7`, `S4`
 
+## Kristina Drop Default
+- Keep the Chancellor formally in office but increasingly offstage through "Private Office" directives and delayed appearances
+- Let Caldus Vane and Olya Sorn harden `D3-D6` around continuity and order
+- Let Miren Vale and Lucera Bellido quietly prepare duplicate seals, protected records, emergency legal language, and fallback loyalist identities
+- Let Septima Rooke make cautious procedural feelers toward the Guilded Nations without securing real commitments yet
+- Let Toma Vellor prepare harbor continuity corridors and relocation logic if the ministry core becomes unusable
+- Let Iven Harrow become the unstable short-term instrument everyone reaches for when the center does not speak clearly
+
 ## Active Operations
 - Use `CHH-02` to normalize checkpoint presence around `S1`
 - Use `CHH-03` and Miren Vale to watch permits, manifests, and forged authority in `D4`
 - Keep Septima Rooke warm enough for allied language without formally ceding initiative
 - Prevent Iven Harrow from creating a martyr event in `D8` before the crisis even begins
 - Keep the cabinet split between reform language and elite reassurance from becoming visible paralysis
+- Preserve enough ambiguity around the Chancellor's direct involvement that cabinet fracture does not instantly become public proof of state failure
+- Keep Rooke's feelers procedural and deniable until a visible trigger justifies stronger language
+- Make Vellor's continuity corridors and Miren's record-protection work look like prudence rather than exile preparation
 
 ## Likely Escalations
 - Martial law overreach in `D6-D8` makes Jamie stronger instead of weaker
 - Visible coordination with `WTC-01` or `WTC-05` turns CHH into a puppet in public eyes
 - A bridge crisis forces Kristina to choose between mobility and legitimacy within hours
+- A leak of preemptive Guilded contact makes elites hear surrender and radicals hear foreign capture
+- Contradictory orders from interior and harbor offices can turn `S4` into a self-authored martyr event

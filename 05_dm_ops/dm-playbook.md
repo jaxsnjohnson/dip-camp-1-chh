@@ -60,6 +60,7 @@ One, several, or none may trigger on a given Prelude day. When a flashpoint trig
 
 ## Failure-State Handling
 - Kristina collapse: transition to continuity government, emergency cabinet, or exile politics
+- If Kristina collapses before any real Day 1 order is canonized, default first to cabinet fracture and continuity-state preparation rather than instant exile; let interior, court, harbor, and diplomatic offices improvise in conflict
 - Jamie collapse: hand over a replacement labor front, insurgent remnant, or neighborhood resistance
 - Tes early success: expand into damage control, internal blame, cover-up, and post-extraction leverage play
 - Exposed operative or burned faction move: turn failure into heat, rumor, diplomatic consequence, or retaliatory opportunity rather than narrative death
