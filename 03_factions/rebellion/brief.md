@@ -5,7 +5,7 @@
 - Last Updated: 80 BEC, Prelude Week / 2026-03-21
 
 ## Overview
-The rebellion is a volatile coalition of dockworkers, radicals, neighborhood protectors, and opportunists who share resentment long before they share doctrine.
+The rebellion is a volatile coalition of dockworkers, radicals, neighborhood protectors, and opportunists rising inside a halfling commonwealth whose free-port miracle has always landed unevenly.
 
 ## Goals
 - Break elite control of Apsley
@@ -24,6 +24,7 @@ The rebellion is a volatile coalition of dockworkers, radicals, neighborhood pro
 - Joss Halver can split violence away from Jamie's political line
 - The movement thrives on mood and pace, not disciplined staying power
 - Foreign actors can turn legitimate unrest into invasion cover
+- Jamie's own circle is split between idealists who want a better city and hard men who only trust force
 
 ## Relationships
 - Government: oppressive and brittle

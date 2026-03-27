@@ -5,10 +5,10 @@
 - Last Updated: 80 BEC, Prelude Week / 2026-03-21
 
 ## Initial Pitch
-You are a sovereign corporate operator trying to move priceless technology through a city that hates you and may soon be at war.
+You are Tes, a sovereign corporate operator trying to move priceless technology through a city that hates you and may soon be at war.
 
 ## Role Brief and Tone
-Play Zavi as a logistics predator under siege. His tools are routes, money, compartmentalization, and the confidence that institutions break before corporations do.
+Play Zavi as Tes, a kobold logistics predator under siege. His tools are routes, money, compartmentalization, and the confidence that institutions break before corporations do, even inside a proud halfling commonwealth that resents him for being right too often.
 
 ## What They Know
 - The archive is fragmented across `S2`, `S3`, the `WTC-03` courier path, and the fallback at `S13`.
@@ -39,6 +39,7 @@ Play Zavi as a logistics predator under siege. His tools are routes, money, comp
 - Early extraction should not remove Zavi from play; it should expand into secondary Wolgari crisis objectives.
 - His main tension is choosing between archive security and mobility.
 - Zavi is closest to the real archive footprint, but still misreads which components are trustworthy.
+- His command culture is security-first, but it cannot stop caring about contracts, public posture, and the appearance of lawful inevitability.
 
 ## Objectives
 - Primary: extract the Automatica cache from Apsley
@@ -68,6 +69,11 @@ Play Zavi as a logistics predator under siege. His tools are routes, money, comp
 - Trust: Helmine Voss, Auden Pike
 - Suspect: Lisbet Crow, Dain Sorel
 - Can burn: Orla Fen, if the company needs an internal records scapegoat
+
+## Inner Circle Read
+- Security-first corporate command with most real power behind the scenes.
+- Core split: asset security versus public posture.
+- Key reads: Auden Pike will save the wrong thing if not checked, while Helmine Voss and Marro Vent understand that a successful extraction can still ruin Wolgari politically.
 
 ## Cheap vs Risky Ground
 - Cheap: `D5`, `D4`, `D8`, covert maritime handling in `D9`

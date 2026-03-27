@@ -24,6 +24,14 @@
     "recent": false
   },
   {
+    "id": "player-packet-export",
+    "title": "Player Packet Export",
+    "category": "Admin",
+    "path": "../00_admin/player-packet-export.md",
+    "summary": "Pandoc-based packet-to-HTML export path and manual PDF step.",
+    "recent": true
+  },
+  {
     "id": "districts-doc",
     "title": "Apsley District Network",
     "category": "Setting",
@@ -37,6 +45,14 @@
     "category": "Setting",
     "path": "../01_setting/key-sites.md",
     "summary": "Stable site IDs S1-S13 and their operational value.",
+    "recent": true
+  },
+  {
+    "id": "apsley-chh-doc",
+    "title": "Apsley and the Commonwealth of Half Height",
+    "category": "Setting",
+    "path": "../01_setting/apsley-and-chh.md",
+    "summary": "City identity, halfling commonwealth culture, class geography, and civic myth.",
     "recent": true
   },
   {
@@ -68,7 +84,7 @@
     "title": "Master Timeline",
     "category": "Campaign",
     "path": "../02_campaign/master-timeline.md",
-    "summary": "Prelude week, inciting incident, crisis cadence, and failure handling.",
+    "summary": "Prelude week, emergent crisis-braid logic, crisis cadence, and failure handling.",
     "recent": false
   },
   {
@@ -77,6 +93,14 @@
     "category": "Faction",
     "path": "../03_factions/chh-government/brief.md",
     "summary": "State assets, operational ground, and escalation risks.",
+    "recent": true
+  },
+  {
+    "id": "faction-chh-government-profile",
+    "title": "CHH Government Profile",
+    "category": "Faction",
+    "path": "../03_factions/chh-government/government-profile.md",
+    "summary": "Constitutional commonwealth structure, cabinet logic, and institutional competition.",
     "recent": true
   },
   {
@@ -120,12 +144,44 @@
     "recent": false
   },
   {
+    "id": "player-kristina-packet",
+    "title": "Kristina Planning Week Packet",
+    "category": "Player Packet",
+    "path": "../04_players/kristina-chh/day-one-packet.md",
+    "summary": "Standalone Day 1 player-facing brief with rules, state view, and opening priorities.",
+    "recent": true
+  },
+  {
+    "id": "player-kristina-circle",
+    "title": "Kristina Inner Circle",
+    "category": "Player",
+    "path": "../04_players/kristina-chh/inner-circle.md",
+    "summary": "Formal governing cabinet, reform split, and public-facing pressure points.",
+    "recent": true
+  },
+  {
     "id": "player-jamie",
     "title": "Jamie Dossier",
     "category": "Player",
     "path": "../04_players/jamie-rebellion/dossier.md",
     "summary": "Dockside agitation, coalition risks, and leverage options.",
     "recent": false
+  },
+  {
+    "id": "player-jamie-packet",
+    "title": "Lower Harbor Movement Brief",
+    "category": "Player Packet",
+    "path": "../04_players/jamie-rebellion/day-one-packet.md",
+    "summary": "Standalone Day 1 rebellion packet with coalition methods, lower-city framing, and attached movement notes.",
+    "recent": true
+  },
+  {
+    "id": "player-jamie-circle",
+    "title": "Jamie Inner Circle",
+    "category": "Player",
+    "path": "../04_players/jamie-rebellion/inner-circle.md",
+    "summary": "Patchwork leadership, idealist-hard man split, and movement liabilities.",
+    "recent": true
   },
   {
     "id": "player-scott",
@@ -136,12 +192,44 @@
     "recent": false
   },
   {
+    "id": "player-scott-packet",
+    "title": "Privy Brief for the Iron Empress",
+    "category": "Player Packet",
+    "path": "../04_players/scott-iron-bash/day-one-packet.md",
+    "summary": "Standalone Day 1 court-and-fleet brief for Empress Mael Muire with channel strategy and court attachments.",
+    "recent": true
+  },
+  {
+    "id": "player-scott-circle",
+    "title": "Scott Inner Circle",
+    "category": "Player",
+    "path": "../04_players/scott-iron-bash/inner-circle.md",
+    "summary": "Court-and-fleet argument over prestige, timing, and postwar control.",
+    "recent": true
+  },
+  {
     "id": "player-tyler",
     "title": "Tyler Dossier",
     "category": "Player",
     "path": "../04_players/tyler-beccin/dossier.md",
     "summary": "Archive sabotage game, blind spots, and precision openings.",
     "recent": false
+  },
+  {
+    "id": "player-tyler-packet",
+    "title": "Beccin Western Theater Orientation File",
+    "category": "Player Packet",
+    "path": "../04_players/tyler-beccin/day-one-packet.md",
+    "summary": "Standalone Day 1 Beccin packet with dispatch rules, theater estimate, and annexed internal memoranda.",
+    "recent": true
+  },
+  {
+    "id": "player-tyler-circle",
+    "title": "Tyler Inner Circle",
+    "category": "Player",
+    "path": "../04_players/tyler-beccin/inner-circle.md",
+    "summary": "Bureau apparatus, black-cell pressure, and pace-of-operation split.",
+    "recent": true
   },
   {
     "id": "player-zavi",
@@ -152,6 +240,22 @@
     "recent": false
   },
   {
+    "id": "player-zavi-packet",
+    "title": "WTC Continuity and Security Binder",
+    "category": "Player Packet",
+    "path": "../04_players/zavi-wtc/day-one-packet.md",
+    "summary": "Standalone Day 1 Wolgari packet focused on continuity, route security, and internal extraction logic.",
+    "recent": true
+  },
+  {
+    "id": "player-zavi-circle",
+    "title": "Zavi Inner Circle",
+    "category": "Player",
+    "path": "../04_players/zavi-wtc/inner-circle.md",
+    "summary": "Security-first command, corporate optics, and extraction pressure points.",
+    "recent": true
+  },
+  {
     "id": "playbook",
     "title": "DM Playbook",
     "category": "Ops",
@@ -160,11 +264,43 @@
     "recent": true
   },
   {
+    "id": "template-player-packet",
+    "title": "Player Packet Template",
+    "category": "Template",
+    "path": "../templates/player-packet-template.md",
+    "summary": "Shared standalone layout for Day 1 player-facing handouts.",
+    "recent": true
+  },
+  {
+    "id": "template-player-packet-print-css",
+    "title": "Player Packet Print Stylesheet",
+    "category": "Template",
+    "path": "../templates/player-packet-print.css",
+    "summary": "EB Garamond-first print styling for exported player packets.",
+    "recent": true
+  },
+  {
+    "id": "template-player-packet-html",
+    "title": "Player Packet HTML Template",
+    "category": "Template",
+    "path": "../templates/player-packet-html-template.html",
+    "summary": "Print wrapper used by the packet export script.",
+    "recent": true
+  },
+  {
     "id": "resolution-doc",
     "title": "Resolution and Communications",
     "category": "Ops",
     "path": "../05_dm_ops/resolution-and-communications.md",
-    "summary": "Balanced adjudication rubric, delay bands, and Static modifiers.",
+    "summary": "Scene-bucket workflow, local-to-distant weighting, briefing labels, and communication bands.",
+    "recent": true
+  },
+  {
+    "id": "roll-engine-doc",
+    "title": "Roll Tables and Source Engine",
+    "category": "Ops",
+    "path": "../05_dm_ops/roll-tables-and-source-engine.md",
+    "summary": "Scene, rumor, witness, source, collateral, and world-chaos rolls for the DM backend.",
     "recent": true
   },
   {
@@ -172,7 +308,7 @@
     "title": "Day-Zero Board State",
     "category": "Ops",
     "path": "../05_dm_ops/starting_state/day-zero-board-state.md",
-    "summary": "Current trackers, district control, player readiness, and blast consequences.",
+    "summary": "Current trackers, district local states, player readiness, and emergent crisis pressure.",
     "recent": true
   },
   {
@@ -204,7 +340,7 @@
     "title": "Tracker Specs",
     "category": "Ops",
     "path": "../05_dm_ops/trackers/tracker-specs.md",
-    "summary": "Thresholds, movement guidance, and briefing language for all trackers.",
+    "summary": "Global trackers, flashpoint pressure, district local trackers, and briefing guidance.",
     "recent": false
   },
   {
@@ -214,5 +350,13 @@
     "path": "../05_dm_ops/validation-scenarios.md",
     "summary": "Scenario checks for overlap resolution, search clarity, and day-zero agency.",
     "recent": false
+  },
+  {
+    "id": "scratchpad-city-record",
+    "title": "City and CHH Discovery Record",
+    "category": "Scratchpad",
+    "path": "../06_scratchpads/city-and-chh-discovery-record.md",
+    "summary": "Design rationale for Apsley, CHH identity, and per-player cabinet faultlines.",
+    "recent": true
   }
 ]

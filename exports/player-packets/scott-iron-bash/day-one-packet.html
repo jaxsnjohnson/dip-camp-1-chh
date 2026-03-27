@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Privy Brief for the Iron Empress</title>
+  <style>
+@page {
+margin: 0.8in 0.75in 0.9in;
+}
+html {
+font-size: 16px;
+background: #ece7df;
+}
+body.player-packet {
+margin: 0;
+color: #1f1a16;
+background: #ece7df;
+font-family: "EB Garamond", Baskerville, Palatino, Georgia, serif;
+line-height: 1.38;
+text-rendering: optimizeLegibility;
+}
+.packet-shell {
+width: min(8.5in, calc(100% - 2rem));
+margin: 1.25rem auto;
+padding: 0.85in 0.8in 1in;
+background: #fffdfa;
+box-shadow: 0 10px 30px rgba(32, 24, 18, 0.12);
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+li,
+blockquote,
+table {
+margin-top: 0;
+}
+h1 {
+margin-bottom: 0.45rem;
+font-size: 1.9rem;
+font-weight: 600;
+letter-spacing: 0.01em;
+line-height: 1.05;
+}
+h2 {
+margin-top: 1.5rem;
+margin-bottom: 0.35rem;
+padding-top: 0.55rem;
+border-top: 1px solid #c6b9a6;
+font-size: 1.18rem;
+font-weight: 600;
+letter-spacing: 0.025em;
+page-break-after: avoid;
+break-after: avoid-page;
+}
+h3 {
+margin-top: 0.95rem;
+margin-bottom: 0.2rem;
+font-size: 1rem;
+font-weight: 600;
+page-break-after: avoid;
+break-after: avoid-page;
+}
+p,
+ul,
+ol {
+margin-bottom: 0.62rem;
+}
+p {
+text-indent: 1.35rem;
+}
+h1 + ul + p,
+li > p,
+.packet-footer p,
+p.classification-rule,
+p.memo-line,
+.classification-block p,
+.memo-meta p,
+.annex-divider p,
+p > img:only-child,
+.packet-shell > p:first-of-type {
+text-indent: 0;
+}
+ul,
+ol {
+padding-left: 1.2rem;
+}
+li + li {
+margin-top: 0.12rem;
+}
+code {
+font-size: 0.88em;
+font-family: "SF Mono", Menlo, Monaco, Consolas, monospace;
+color: #3e3122;
+background: rgba(122, 97, 61, 0.08);
+padding: 0.02rem 0.18rem;
+border-radius: 0.14rem;
+}
+strong {
+font-weight: 700;
+}
+em {
+font-style: italic;
+}
+hr {
+border: 0;
+border-top: 1px solid #c6b9a6;
+margin: 1rem 0;
+}
+h1 + ul {
+list-style: none;
+padding: 0;
+margin: 0 0 1rem;
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 0.22rem 0.75rem;
+font-size: 0.86rem;
+color: #4b3b2b;
+}
+h1 + ul li {
+margin: 0;
+}
+h1 + ul li::before {
+content: "";
+}
+h1 + ul + p {
+margin-bottom: 1rem;
+font-size: 0.95rem;
+color: #4c4138;
+font-style: italic;
+}
+.packet-shell > p:first-of-type {
+color: #4c4138;
+}
+ol {
+padding-left: 1.35rem;
+}
+blockquote {
+margin: 0.8rem 0;
+padding-left: 0.9rem;
+border-left: 3px solid #c6b9a6;
+color: #4f4339;
+}
+.classification-block,
+.memo-meta,
+.annex-divider {
+margin: 0 0 1rem;
+padding: 0.45rem 0.6rem 0.5rem;
+border: 1px solid #b9ab95;
+background: #f6f1e8;
+}
+.classification-block {
+border-top: 3px double #88735b;
+border-bottom: 3px double #88735b;
+}
+.classification-block p,
+.memo-meta p,
+.annex-divider p {
+margin-bottom: 0.25rem;
+}
+.classification-block p:last-child,
+.memo-meta p:last-child,
+.annex-divider p:last-child {
+margin-bottom: 0;
+}
+.classification-label,
+.memo-label,
+.annex-label {
+font-variant: small-caps;
+letter-spacing: 0.06em;
+font-weight: 700;
+color: #4a3524;
+}
+.classification-rule {
+font-size: 0.93rem;
+color: #4d4032;
+}
+.memo-meta {
+font-size: 0.94rem;
+background: #faf6ef;
+}
+.memo-meta + p,
+.annex-divider + p {
+text-indent: 0;
+}
+.memo-line,
+.classification-rule {
+font-size: 0.94rem;
+}
+.memo-line strong,
+.classification-rule strong {
+font-variant: small-caps;
+letter-spacing: 0.05em;
+}
+.annex-divider {
+margin-top: 1.3rem;
+background: #f2ece2;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+margin-bottom: 0.85rem;
+font-size: 0.96rem;
+}
+img,
+svg {
+display: block;
+max-width: 100%;
+height: auto;
+}
+p > img:only-child {
+margin: 0.55rem auto 0.85rem;
+padding: 0.35rem;
+border: 1px solid #d8ccb8;
+background: #fcfaf6;
+}
+th,
+td {
+padding: 0.3rem 0.35rem;
+border-bottom: 1px solid #ddd1bf;
+text-align: left;
+vertical-align: top;
+}
+thead th {
+font-weight: 700;
+border-bottom: 1px solid #bcae98;
+}
+ul,
+ol,
+table,
+blockquote {
+break-inside: avoid-page;
+}
+.packet-footer {
+margin-top: 1.3rem;
+padding-top: 0.45rem;
+border-top: 1px solid #d9ccb8;
+font-size: 0.76rem;
+color: #5b4d3f;
+}
+@media screen {
+body.player-packet {
+padding: 1rem 0;
+}
+}
+@media print {
+html,
+body.player-packet {
+background: #ffffff;
+}
+.packet-shell {
+width: auto;
+margin: 0;
+padding: 0;
+box-shadow: none;
+background: #ffffff;
+}
+a {
+color: inherit;
+text-decoration: none;
+}
+p > img:only-child {
+border: 1px solid #d3c7b5;
+background: #ffffff;
+}
+}
+</style>
+</head>
+<body class="player-packet">
+  <main class="packet-shell">
+<h1 id="privy-brief-for-the-iron-empress">Privy Brief for the Iron
+Empress</h1>
+<ul>
+<li>Status: active</li>
+<li>Owner: player-facing</li>
+<li>Last Updated: 80 BEC, Prelude Week, Day 1 / 2026-03-22</li>
+</ul>
+<p>Prepared for sovereign circulation by the Chamber of Southern Claims
+and the Forward Fleet Secretariat.</p>
+<div class="classification-block">
+<p class="classification-rule"><strong>Classification:</strong> Privy and Sovereign Eyes</p>
+<p class="classification-rule"><strong>Routing:</strong> Her Immortal Majesty, Empress Mael Muire</p>
+<p class="classification-rule"><strong>File Reference:</strong> NIV-CHH-PW1-THRONE</p>
+<p class="classification-rule"><strong>Subject:</strong> Reclamation posture, channel timing, and court-fleet recommendations for Prelude Week</p>
+</div>
+
+<h2 id="privy-brief-for-the-iron-empress-1">Privy Brief for the Iron
+Empress</h2>
+<p>Your Majesty, this brief concerns the Confederacy of Half Height and
+the sequence by which its decline may be made to resemble historical
+inevitability rather than opportunistic aggression. The city-state
+remains externally protected, internally brittle, commercially
+compromised, and morally certain of itself in ways that no longer match
+its actual condition.</p>
+<p>You are not being asked whether the inheritance is yours. That
+question is settled at court. You are being asked what kind of moment
+will best permit reclamation, and what combination of pressure,
+spectacle, distance, and patience will let Nivus move through the
+channel under the most favorable interpretation.</p>
+<p>Prelude Week is therefore not a pause before action. It is the
+interval in which action becomes narratable.</p>
+<h2 id="how-play-works">How Play Works</h2>
+<p>This campaign is run as an asynchronous play-by-post political and
+espionage game.</p>
+<ul>
+<li>You will send one substantial message each day during active
+play.</li>
+<li>Prelude Week is your preparation phase. Use it to refine timing,
+deepen maritime reads, shape elite perception, and decide how openly the
+reclamation should begin to take form.</li>
+<li>Once the public crisis begins, one real day will equal one in-game
+day.</li>
+<li>You may issue naval, diplomatic, propagandistic, legal-commercial,
+intelligence, or political orders. You are not confined to fleet
+movement.</li>
+<li>I will adjudicate timing, enemy behavior, public reaction,
+international interpretation, incomplete information, and the actions of
+other factions behind the screen.</li>
+<li>You will receive tailored updates based on what the Niviran court,
+fleet, and forward watchers could plausibly know, not a full board-state
+reveal.</li>
+<li>Not every order will resolve cleanly. Delays, rumor, legal
+complications, overeager subordinates, and foreign observation are part
+of play.</li>
+<li>If you miss a day, tell me if possible. If no orders arrive, I may
+preserve your current posture, let existing directives stand, or briefly
+pause to preserve continuity.</li>
+</ul>
+<p>Tone expectations:</p>
+<ul>
+<li>Play strategically and imperially.</li>
+<li>Justification matters almost as much as force.</li>
+<li>Character death is possible but uncommon. More likely dangers are
+political isolation, premature war, narrative failure, or winning
+tactically while creating an ungovernable occupation.</li>
+<li>Your court will flatter you. It is still your responsibility to
+distinguish flattery from useful timing.</li>
+</ul>
+<h2 id="the-person-of-the-empress">The Person of the Empress</h2>
+<p>Empress Mael Muire is the immortal sovereign of Nivus, a ruler whose
+longevity has made her at once the living guarantee of continuity and
+the central instability inside her own myth. Foreigners call her mad
+because they cannot decide whether long memory and violent conviction
+are forms of derangement or sovereignty. Her own people have more
+complicated feelings. She has defended them, fed them, avenged them, and
+frightened them in nearly equal measure.</p>
+<p>She is not a mere conqueror. She sees herself as custodian of a
+broken inheritance, one who must sometimes reach for wrath because
+lesser hands lack the nerve to finish history. That conviction has given
+Nivus durability and also a habit of believing destiny can substitute
+for logistics if the court speaks loudly enough. The wiser servants
+around her know this. They therefore try to present timing and supply as
+forms of devotion rather than restraint.</p>
+<p>For play purposes, think of Mael Muire as a sovereign who is
+genuinely feared, genuinely loved, occasionally unstable, and absolutely
+capable of holding contradictory truths in her hand at once: care for
+her people, contempt for weakness, and a belief that old thefts do not
+soften with age.</p>
+<h2 id="the-reclamation-question">The Reclamation Question</h2>
+<p>CHH is not merely a nearby port. It is, in Niviran court language, an
+amputated inheritance preserved by foreign convenience and commercial
+cowardice. The commonwealth&#39;s halfling constitutional myth has given it
+international sympathy, which is exactly why direct, early war would
+unify too many people too quickly against you.</p>
+<p>The better opening is internal fracture first, formal movement
+second. If CHH appears unable to govern, unable to secure its harbor,
+and unable to keep foreign capital from humiliating its own sovereignty,
+the channel begins to argue for you.</p>
+<h3 id="external-actors-in-the-reclamation-problem">External Actors in
+the Reclamation Problem</h3>
+<ul>
+<li>CHH Government: real, proud, brittle under class pressure, and still
+capable of sudden coherence if frightened properly.</li>
+<li>Wolgari / WTC: a sovereignty insult wrapped in money; useful as
+hostage, scapegoat, obstacle, or bargaining surface depending on
+tempo.</li>
+<li>Guilded Nations: procedural shield for CHH; dangerous if given too
+obvious an aggressor.</li>
+<li>Beccin Empire: possible fellow spoiler, but never a trustworthy
+partner.</li>
+<li>Lower-city unrest: valuable if it weakens CHH legitimacy; dangerous
+if it begins to smell occupation before you are ready.</li>
+</ul>
+<h2 id="the-channel-theater">The Channel Theater</h2>
+<p>Apsley is not a battlefield in the conventional sense. It is a
+point-crawl theater in which maritime tempo, elite perception, and urban
+collapse interlock.</p>
+<h3 id="apsley-channel-map">Apsley Channel Map</h3>
+<p><img role="img" aria-label="Apsley district network" src="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB2aWV3Qm94PSIwIDAgOTgwIDY4MCIKICByb2xlPSJpbWciCiAgYXJpYS1sYWJlbD0iQXBzbGV5IGRpc3RyaWN0IG5ldHdvcmsiCj4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNvZnQtZ2xvdyIgeD0iLTQwJSIgeT0iLTQwJSIgd2lkdGg9IjE4MCUiIGhlaWdodD0iMTgwJSI+CiAgICAgIDxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjgiIHJlc3VsdD0iYmx1ciIgLz4KICAgICAgPGZlTWVyZ2U+CiAgICAgICAgPGZlTWVyZ2VOb2RlIGluPSJibHVyIiAvPgogICAgICAgIDxmZU1lcmdlTm9kZSBpbj0iU291cmNlR3JhcGhpYyIgLz4KICAgICAgPC9mZU1lcmdlPgogICAgPC9maWx0ZXI+CiAgICA8c3R5bGU+CiAgICAgIC5tYXAtY29ubmVjdGlvbiB7CiAgICAgICAgc3Ryb2tlOiByZ2JhKDE5NiwgMTcxLCAxMjIsIDAuMik7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiA0cHg7CiAgICAgIH0KCiAgICAgIC5kaXN0cmljdC1jb3JlIHsKICAgICAgICBzdHJva2U6IHJnYmEoMTk2LCAxNzEsIDEyMiwgMC4yOCk7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiAzcHg7CiAgICAgIH0KCiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJEMSJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzMxNDg1YzsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDIiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICMyZDUyNjY7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQzIl0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjMzQ1NDY5OyB9CiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJENCJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzZiNTYzMjsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDUiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICMyZjM5NDc7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQ2Il0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjNzg2MDMyOyB9CiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJENyJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzM1NjE1NzsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDgiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICM2ZDQ1Mzc7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQ5Il0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjM2M1ZDZhOyB9CgogICAgICAubWFwLWxhYmVsIHsKICAgICAgICBmaWxsOiAjZWRmMWVjOwogICAgICAgIGZvbnQtZmFtaWx5OiAiU0YgTW9ubyIsIE1lbmxvLCBNb25hY28sIENvbnNvbGFzLCBtb25vc3BhY2U7CiAgICAgICAgZm9udC1zaXplOiAxNXB4OwogICAgICAgIGxldHRlci1zcGFjaW5nOiAwLjA4ZW07CiAgICAgICAgdGV4dC10cmFuc2Zvcm06IHVwcGVyY2FzZTsKICAgICAgfQoKICAgICAgLm1hcC1uYW1lIHsKICAgICAgICBmaWxsOiAjYTdiOGJlOwogICAgICAgIGZvbnQtZmFtaWx5OiAiRUIgR2FyYW1vbmQiLCBCYXNrZXJ2aWxsZSwgUGFsYXRpbm8sIEdlb3JnaWEsIHNlcmlmOwogICAgICAgIGZvbnQtc2l6ZTogMThweDsKICAgICAgfQoKICAgICAgLnNpdGUtbWFya2VyIHBvbHlnb24sCiAgICAgIC5zaXRlLW1hcmtlciBjaXJjbGUgewogICAgICAgIGZpbGw6IHJnYmEoMTk2LCAxNzEsIDEyMiwgMC44OCk7CiAgICAgICAgc3Ryb2tlOiByZ2JhKDksIDE5LCAyOSwgMC44NSk7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiAycHg7CiAgICAgIH0KCiAgICAgIC5zaXRlLWlkIHsKICAgICAgICBmaWxsOiAjMDkxMzFkOwogICAgICAgIGZvbnQtZmFtaWx5OiAiU0YgTW9ubyIsIE1lbmxvLCBNb25hY28sIENvbnNvbGFzLCBtb25vc3BhY2U7CiAgICAgICAgZm9udC1zaXplOiAxMXB4OwogICAgICAgIGZvbnQtd2VpZ2h0OiA3MDA7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgoKICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iOTgwIiBoZWlnaHQ9IjY4MCIgcng9IjIwIiBmaWxsPSIjMDkxMzFkIiAvPgoKICA8ZyBjbGFzcz0iY29ubmVjdGlvbnMiPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjIwIiB5MT0iMTAwIiB4Mj0iNDMwIiB5Mj0iMTA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjIwIiB5MT0iMTAwIiB4Mj0iMzAwIiB5Mj0iMjQyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDMwIiB5MT0iMTA0IiB4Mj0iMzAwIiB5Mj0iMjQyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDMwIiB5MT0iMTA0IiB4Mj0iNTE4IiB5Mj0iMjU2IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMzAwIiB5MT0iMjQyIiB4Mj0iNTE4IiB5Mj0iMjU2IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMzAwIiB5MT0iMjQyIiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNjkwIiB5Mj0iMjYyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDIwIiB5MT0iNDA0IiB4Mj0iMjgwIiB5Mj0iNTUyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDIwIiB5MT0iNDA0IiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjgwIiB5MT0iNTUyIiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjgwIiB5MT0iNTUyIiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTY2IiB5MT0iNTU0IiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQxIiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iMjIwIiBjeT0iMTAwIiByPSI1OCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjIyMCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQxPC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSIyMjAiIHk9IjEyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q3Jvd24gVGVycmFjZTwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJEMiIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjQzMCIgY3k9IjEwNCIgcj0iNTQiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSI0MzAiIHk9Ijk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EMjwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNDMwIiB5PSIxMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVtYmFzc3kgSGlsbDwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJEMyIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjMwMCIgY3k9IjI0MiIgcj0iNTgiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSIzMDAiIHk9IjIzNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RDM8L3RleHQ+CiAgICA8dGV4dCBjbGFzcz0ibWFwLW5hbWUiIHg9IjMwMCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5NaW5pc3RyeSBTdGVwczwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJENCIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjUxOCIgY3k9IjI1NiIgcj0iNTgiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSI1MTgiIHk9IjI1MSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RDQ8L3RleHQ+CiAgICA8dGV4dCBjbGFzcz0ibWFwLW5hbWUiIHg9IjUxOCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5MZWRnZXIgUm93PC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ1IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNjkwIiBjeT0iMjYyIiByPSI2MCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjY5MCIgeT0iMjU3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5ENTwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNjkwIiB5PSIyODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPldUQyBXYXJkPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ2IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNDIwIiBjeT0iNDA0IiByPSI2MiIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjQyMCIgeT0iMzk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5ENjwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNDIwIiB5PSI0MjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlN1bnNwYW48L3RleHQ+CiAgPC9nPgoKICA8ZyBjbGFzcz0iZGlzdHJpY3Qtbm9kZSIgZGF0YS1kaXN0cmljdC1pZD0iRDciIGZpbHRlcj0idXJsKCNzb2Z0LWdsb3cpIj4KICAgIDxjaXJjbGUgY2xhc3M9ImRpc3RyaWN0LWNvcmUiIGN4PSIyODAiIGN5PSI1NTIiIHI9IjYyIiAvPgogICAgPHRleHQgY2xhc3M9Im1hcC1sYWJlbCIgeD0iMjgwIiB5PSI1NDciIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ3PC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSIyODAiIHk9IjU3NCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+R3JleXdha2UgRG9ja3M8L3RleHQ+CiAgPC9nPgoKICA8ZyBjbGFzcz0iZGlzdHJpY3Qtbm9kZSIgZGF0YS1kaXN0cmljdC1pZD0iRDgiIGZpbHRlcj0idXJsKCNzb2Z0LWdsb3cpIj4KICAgIDxjaXJjbGUgY2xhc3M9ImRpc3RyaWN0LWNvcmUiIGN4PSI1NjYiIGN5PSI1NTQiIHI9IjY4IiAvPgogICAgPHRleHQgY2xhc3M9Im1hcC1sYWJlbCIgeD0iNTY2IiB5PSI1NDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ4PC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSI1NjYiIHk9IjU3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U2FsdHdvcmtzIFJlYWNoPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ5IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNzg0IiBjeT0iNDkyIiByPSI2NCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9Ijc4NCIgeT0iNDg3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EOTwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNzg0IiB5PSI1MTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJyZWFrd2F0ZXIgRnJpbmdlPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlMxIj4KICAgIDxwb2x5Z29uIHBvaW50cz0iNDIwLDMxOCA0MzIsMzMwIDQyMCwzNDIgNDA4LDMzMCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI0MjAiIHk9IjMzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UzE8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMiI+CiAgICA8cG9seWdvbiBwb2ludHM9IjY5MCwxODQgNzAyLDE5NiA2OTAsMjA4IDY3OCwxOTYiIC8+CiAgICA8dGV4dCBjbGFzcz0ic2l0ZS1pZCIgeD0iNjkwIiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlMyPC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzMiPgogICAgPHBvbHlnb24gcG9pbnRzPSI1NjQsMjA2IDU3NiwyMTggNTY0LDIzMCA1NTIsMjE4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjU2NCIgeT0iMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMzwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM0Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iNjI0LDU5OCA2MzYsNjEwIDYyNCw2MjIgNjEyLDYxMCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI2MjQiIHk9IjYxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UzQ8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTNSI+CiAgICA8cG9seWdvbiBwb2ludHM9IjI1MCwxOTYgMjYyLDIwOCAyNTAsMjIwIDIzOCwyMDgiIC8+CiAgICA8dGV4dCBjbGFzcz0ic2l0ZS1pZCIgeD0iMjUwIiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM1PC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzYiPgogICAgPHBvbHlnb24gcG9pbnRzPSIyMTQsNTMwIDIyNiw1NDIgMjE0LDU1NCAyMDIsNTQyIiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjIxNCIgeT0iNTQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TNjwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM3Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iNTAwLDYwIDUxMiw3MiA1MDAsODQgNDg4LDcyIiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjUwMCIgeT0iNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM3PC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzgiPgogICAgPHBvbHlnb24gcG9pbnRzPSI4NTQsNTM2IDg2Niw1NDggODU0LDU2MCA4NDIsNTQ4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9Ijg1NCIgeT0iNTUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TODwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM5Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iODIyLDQzOCA4MzQsNDUwIDgyMiw0NjIgODEwLDQ1MCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI4MjIiIHk9IjQ1NCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Uzk8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTAiPgogICAgPHBvbHlnb24gcG9pbnRzPSI0NTYsMjEyIDQ2OCwyMjQgNDU2LDIzNiA0NDQsMjI0IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjQ1NiIgeT0iMjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTA8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTEiPgogICAgPHBvbHlnb24gcG9pbnRzPSI1MjAsMTgyIDUzMiwxOTQgNTIwLDIwNiA1MDgsMTk0IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjUyMCIgeT0iMTk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTE8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTIiPgogICAgPHBvbHlnb24gcG9pbnRzPSIzNDYsNTk2IDM1OCw2MDggMzQ2LDYyMCAzMzQsNjA4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjM0NiIgeT0iNjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTI8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTMiPgogICAgPHBvbHlnb24gcG9pbnRzPSI3NDIsNTg0IDc1NCw1OTYgNzQyLDYwOCA3MzAsNTk2IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9Ijc0MiIgeT0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTM8L3RleHQ+CiAgPC9nPgo8L3N2Zz4K" alt="Apsley district network" /></p>
+<p>You should read the city as a network of narrative and operational
+thresholds, not as a grid of streets.</p>
+<p>The most relevant ground to Nivus is:</p>
+<ul>
+<li>Breakwater Fringe (<code>D9</code>): maritime read, covert
+observation, and the cleanest early measure of channel tempo</li>
+<li>Embassy Hill (<code>D2</code>): where alarm becomes formal
+posture</li>
+<li>Ledger Row (<code>D4</code>): where commercial anxiety can be
+converted into political permission</li>
+<li>Sunspan (<code>D6</code>): the hinge where internal fracture becomes
+visible as citywide instability</li>
+</ul>
+<p>The question is not merely where you can strike. It is where the city
+can be made to look already lost before you cross the line between
+threat and intervention.</p>
+<h3 id="what-the-theater-rewards">What the Theater Rewards</h3>
+<ul>
+<li>patience over premature glory</li>
+<li>evidence of CHH instability over naked aggression</li>
+<li>elite fear, commercial uncertainty, and maritime ambiguity</li>
+<li>the appearance that Nivus is answering a disorder rather than
+authoring one</li>
+</ul>
+<h2 id="instruments-of-court-and-fleet">Instruments of Court and
+Fleet</h2>
+<p>Nivus does not begin with free movement in Apsley, but it does begin
+with the ability to observe, posture, distort, and time.</p>
+<h3 id="assets-already-in-play">Assets Already in Play</h3>
+<ul>
+<li><code>IRB-01</code> Channel Pickets offshore <code>D9</code></li>
+<li><code>IRB-02</code> Blackwake Listeners at <code>D9 / S9</code></li>
+<li><code>IRB-03</code> Vale Cartographers in <code>D2</code></li>
+<li><code>IRB-04</code> Talon Launch offshore <code>D9</code></li>
+<li><code>IRB-05</code> Creed Network in <code>D4</code></li>
+</ul>
+<h3 id="what-the-throne-can-move-on-day-1">What the Throne Can Move on
+Day 1</h3>
+<p>On the first day of Prelude Week, Your Majesty can credibly:</p>
+<ul>
+<li>adjust naval posture and observation emphasis offshore</li>
+<li>deepen court-facing and commercial narratives around ancestral claim
+and CHH weakness</li>
+<li>refine legal-commercial pretexts for later intervention</li>
+<li>decide whether covert influence should feel sympathetic, inevitable,
+or threatening</li>
+<li>restrain or encourage hawkish subordinates</li>
+<li>determine how much of the coming campaign must look glorious, and
+how much must merely work</li>
+</ul>
+<h2 id="voices-before-the-throne">Voices Before the Throne</h2>
+<p>The following figures matter because they define the main arguments
+now circling your decision.</p>
+<h3 id="commodore-halvek-rime">Commodore Halvek Rime</h3>
+<p class="memo-line"><strong>Office:</strong> Forward Naval Commander</p>
+<p class="memo-line"><strong>Court/Fleet Function:</strong> disciplined fleet conscience and first reader of channel timing</p>
+<p class="memo-line"><strong>Current Petition Before the Throne:</strong> wait until the city gives you a clean opening worthy of the fleet</p>
+
+<p>Rime is the officer most likely to tell you the truth even when the
+truth sounds insufficiently glorious. He understands the channel, hates
+filthy occupations, and mistrusts any courtier who thinks poetry can
+feed a lodgment once it lands.</p>
+<h3 id="lysandra-vale">Lysandra Vale</h3>
+<p class="memo-line"><strong>Office:</strong> Court Historian of Claims</p>
+<p class="memo-line"><strong>Court/Fleet Function:</strong> propagandist, salon operator, and curator of the ancestral argument</p>
+<p class="memo-line"><strong>Current Petition Before the Throne:</strong> let elite opinion soften before the first visible step, so reclamation feels fated rather than abrupt</p>
+
+<p>Lysandra&#39;s value is that she can make theft sound old and
+rectification sound elegant. Her danger is that courtly mythmaking can
+overstep into forgery if allowed to outrun careful staging.</p>
+<h3 id="torren-bale">Torren Bale</h3>
+<p class="memo-line"><strong>Office:</strong> Harbor Intelligence Factor</p>
+<p class="memo-line"><strong>Court/Fleet Function:</strong> deniable maritime watcher and reader of harbor pattern</p>
+<p class="memo-line"><strong>Current Petition Before the Throne:</strong> keep the throne&#39;s picture of the harbor sharper than everyone else&#39;s confidence</p>
+
+<p>Torren is not grand, which is why he remains useful. He tells you
+when traffic changes, when fear enters the harbor quietly, and when
+observers are seeing what they want instead of what is actually
+happening.</p>
+<h3 id="damas-creed">Damas Creed</h3>
+<p class="memo-line"><strong>Office:</strong> Tariff and Insurance Counsel</p>
+<p class="memo-line"><strong>Court/Fleet Function:</strong> commercial-law engineer and pretext architect</p>
+<p class="memo-line"><strong>Current Petition Before the Throne:</strong> let necessity and commerce prepare the moral runway for force</p>
+
+<p>Creed believes war should arrive disguised as contract failure,
+shipping insecurity, and commercial rescue. He is often right, and
+nearly always distasteful.</p>
+<h3 id="captain-ilya-dane">Captain Ilya Dane</h3>
+<p class="memo-line"><strong>Office:</strong> Raider Captain</p>
+<p class="memo-line"><strong>Court/Fleet Function:</strong> hawkish exemplar of martial impatience</p>
+<p class="memo-line"><strong>Current Petition Before the Throne:</strong> strike early, force the issue, and let victory define legality after the fact</p>
+
+<p>Dane is dangerous because he is not wholly wrong. Speed can create
+truth if nobody is ready. It can also create the wrong war on the wrong
+day and leave the court explaining why haste was mistaken for
+destiny.</p>
+<h3 id="serafine-talvora">Serafine Talvora</h3>
+<p class="memo-line"><strong>Office:</strong> Chamberlain of Southern Claims</p>
+<p class="memo-line"><strong>Court/Fleet Function:</strong> prestige monitor, dynastic interpreter, and guardian of visible triumph</p>
+<p class="memo-line"><strong>Current Petition Before the Throne:</strong> the reclamation must be seen as imperial splendor, not merely administrative success</p>
+
+<p>Serafine understands court appetite better than most admirals ever
+will. She also believes history only remembers victories that look
+magnificent from a balcony, which is a useful instinct until it becomes
+operational advice.</p>
+<h3 id="oren-calvez">Oren Calvez</h3>
+<p class="memo-line"><strong>Office:</strong> Prefect of Stores and Landing Plans</p>
+<p class="memo-line"><strong>Court/Fleet Function:</strong> logistics realist and post-landing survival planner</p>
+<p class="memo-line"><strong>Current Petition Before the Throne:</strong> do not seize what cannot be supplied, pacified, or narrated into governability</p>
+
+<p>Calvez is the least romantic major voice in the room. That is another
+way of saying he is usually the last honest man left after an ambitious
+meeting.</p>
+<h2 id="current-liabilities">Current Liabilities</h2>
+<p>The throne&#39;s opportunity is real, but so are its risks.</p>
+<ul>
+<li>A premature show of force can unify CHH and its allies faster than
+the city can fall apart.</li>
+<li>Lower-city disorder is useful only if it weakens CHH more than it
+hardens the harbor against foreign rule.</li>
+<li>WTC assets are tempting targets, but mishandling them can make Nivus
+look predatory instead of restorative.</li>
+<li>Embassy Hill (<code>D2</code>) can turn rumor into international
+posture very quickly.</li>
+<li>Court appetite for glory can outrun the slower truth of supply and
+occupation.</li>
+<li>The Empress&#39;s certainty is an asset until flatterers start using it
+to hurry the wrong timetable.</li>
+</ul>
+<h2 id="sovereign-directives">Sovereign Directives</h2>
+<p>The following principles should govern Prelude Week and the opening
+campaign.</p>
+<ol type="1">
+<li>Let CHH appear brittle before Nivus appears inevitable.</li>
+<li>Strengthen the channel read and preserve the option of intervention
+without prematurely spending it.</li>
+<li>Shape elite and commercial perception so that intervention can later
+be described as rescue, rectification, or necessity.</li>
+<li>Refuse any opening that wins the harbor and loses the
+narrative.</li>
+<li>Decide whether the campaign is aiming at annexation, vassalization,
+or an intermediate dependency before glory demands an answer for
+you.</li>
+</ol>
+<h2 id="how-to-send-orders">How to Send Orders</h2>
+<p>Each day, send a message that makes clear what the Empress is trying
+to achieve, which instruments she is using, and what level of risk or
+visibility she is willing to accept.</p>
+<p>Useful daily orders usually include:</p>
+<ul>
+<li>your main strategic aim for the day</li>
+<li>which court or fleet voices you are empowering</li>
+<li>which districts, sites, routes, or diplomatic channels matter
+most</li>
+<li>any narrative, legal, or intelligence shaping you want advanced</li>
+<li>whether you are leaning toward patience, pretext-building, quiet
+pressure, or overt preparation</li>
+<li>any lines that would make you delay intervention rather than hasten
+it</li>
+<li>the outcome you most need to avoid if the city breaks earlier than
+expected</li>
+</ul>
+<p>What matters most is clear imperial intent.</p>
+<h2 id="prelude-week-considerations">Prelude Week Considerations</h2>
+<p>Use the opening of Prelude Week to answer the following:</p>
+<ol type="1">
+<li>What kind of opening would make intervention look deserved rather
+than opportunistic?</li>
+<li>How much disorder inside CHH is useful before it becomes politically
+ugly for Nivus too?</li>
+<li>Which matters more first: maritime certainty, elite persuasion, or
+commercial pretext?</li>
+<li>Which court voice is telling you the truth, and which one is only
+telling you what sounds most flattering?</li>
+<li>If the city suffers one major disruption in the next several days,
+what must already be true before you let that disruption become your
+moment?</li>
+<li>Do you want CHH taken, corrected, humbled, or governed through a
+dependent shell once the banner crosses the water?</li>
+</ol>
+<h2 id="court-attachments">Court Attachments</h2>
+<div class="annex-divider">
+<p><span class="annex-label">Attachment I</span>: Memorandum from Commodore Halvek Rime</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Commodore Halvek Rime</p>
+<p><span class="memo-label">To:</span> Her Immortal Majesty, Empress Mael Muire</p>
+<p><span class="memo-label">Channel:</span> fleet copy, personal seal</p>
+<p><span class="memo-label">Subject:</span> Clean openings are rarer than brave speeches</p>
+</div>
+
+<p>Your Majesty, the fleet will move when commanded and win what it can
+reach. I only beg that it be asked to win the correct war. A harbor
+seized one day too early becomes a ditch into which states throw good
+sailors for pride&#39;s sake.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Attachment II</span>: Court Note from Lysandra Vale</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Lysandra Vale</p>
+<p><span class="memo-label">To:</span> Her Immortal Majesty, Empress Mael Muire</p>
+<p><span class="memo-label">Channel:</span> chamber copy</p>
+<p><span class="memo-label">Subject:</span> The city must first be taught how to misremember itself</p>
+</div>
+
+<p>Majesty, a city that begins doubting its own right to stand alone is
+halfway conquered before the fleet raises anchor. Let them hear their
+own compromise described back to them often enough and the ancestral
+claim begins sounding less like invasion than correction.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Attachment III</span>: Legal-Commercial Note from Damas Creed</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Damas Creed</p>
+<p><span class="memo-label">To:</span> Her Immortal Majesty, Empress Mael Muire</p>
+<p><span class="memo-label">Channel:</span> counsel copy</p>
+<p><span class="memo-label">Subject:</span> Intervention wears silk best when commerce puts it on first</p>
+</div>
+
+<p>If the harbor can be made to look unsafe for insurers, uncertain for
+freighters, and humiliating for investors, half the respectable world
+will start composing its own excuses for why someone stronger ought to
+step in. Better still if that someone is already waiting.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Attachment IV</span>: Petition from Captain Ilya Dane</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Captain Ilya Dane</p>
+<p><span class="memo-label">To:</span> Her Immortal Majesty, Empress Mael Muire</p>
+<p><span class="memo-label">Channel:</span> forward command copy</p>
+<p><span class="memo-label">Subject:</span> Delay teaches prey to gather its friends</p>
+</div>
+
+<p>Majesty, every day spent waiting is a day spent trusting cowards to
+make your war convenient. Give the word before the harbor grows
+disciplined and the city will call your decisiveness destiny by the time
+the smoke clears.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Attachment V</span>: Chamber Note from Serafine Talvora</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Serafine Talvora</p>
+<p><span class="memo-label">To:</span> Her Immortal Majesty, Empress Mael Muire</p>
+<p><span class="memo-label">Channel:</span> chamberlain&#39;s copy</p>
+<p><span class="memo-label">Subject:</span> Utility alone is too small a garment for a throne</p>
+</div>
+
+<p>No one questions that a lesser government might be outmaneuvered.
+What the court must ensure is that the world remembers Nivus acting as
+empire, not merely as an efficient band of opportunists. The act must
+work, yes. It must also look worthy of you.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Attachment VI</span>: Stores Minute from Oren Calvez</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Oren Calvez</p>
+<p><span class="memo-label">To:</span> Her Immortal Majesty, Empress Mael Muire</p>
+<p><span class="memo-label">Channel:</span> stores office copy</p>
+<p><span class="memo-label">Subject:</span> On the difference between taking ground and holding it</p>
+</div>
+
+<p>Majesty, a channel crossing is an event; governance is an appetite.
+If the question before us is truly inheritance, then we should not seize
+what cannot be fed, policed, supplied, and narrated afterward without
+bleeding the fleet white.</p>
+  </main>
+</body>
+</html>

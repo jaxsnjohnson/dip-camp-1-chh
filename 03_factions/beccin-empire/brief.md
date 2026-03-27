@@ -5,7 +5,7 @@
 - Last Updated: 80 BEC, Prelude Week / 2026-03-21
 
 ## Overview
-Beccin is the distant architect of strategic misdirection in this theater. It wants advantage in the next war more than it wants local ownership of Apsley.
+Beccin is the distant architect of strategic misdirection in this theater. It wants advantage in the next war more than it wants local ownership of Apsley, and its local apparatus is split between patient bureau logic and darker black-cell pressure.
 
 ## Goals
 - Ensure the genuine Automatica designs are destroyed
@@ -24,6 +24,7 @@ Beccin is the distant architect of strategic misdirection in this theater. It wa
 - Tyler's best precision tools degrade sharply on Shroud days
 - Beccin does not fully understand Wolgari's off-book fallback architecture
 - Exposure inside `D4-D5` would turn rumor into international evidence very quickly
+- The bureau's public anti-Wolgari stance hides a quieter strategic preference for a dependent and misled Wolgari outcome
 
 ## Relationships
 - WTC: rival target to be misled, not merely robbed

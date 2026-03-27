@@ -5,10 +5,10 @@
 - Last Updated: 80 BEC, Prelude Week / 2026-03-21
 
 ## Initial Pitch
-You are the Director of State for a distant superpower, shaping a city crisis so your rival steals the wrong future.
+You are the Minister of State for a distant superpower, shaping a city crisis so your rival steals the wrong future.
 
 ## Role Brief and Tone
-Play Tyler as a disciplined intelligence director operating through layers of deniability. He is not here to conquer Apsley. He is here to determine which version of tomorrow leaves the city.
+Play Tyler as Minister of State Ilyan Korovin, a disciplined imperial-security operator working through layers of deniability. He is not here to conquer Apsley. He is here to determine which version of tomorrow leaves the city and in whose hands the wrong future survives.
 
 ## What They Know
 - The Automatica package is distributed across `S2`, `S3`, and the `WTC-03` courier lane, with at least one deeper fallback path unconfirmed.
@@ -40,6 +40,7 @@ Play Tyler as a disciplined intelligence director operating through layers of de
 - The convoy blast is his best access window but also the point where too much chaos can erase his own precision.
 - Shroud days are especially dangerous for Beccin tradecraft because precision matters more to him than to the riot actors.
 - Tyler knows more than anyone else about the deception, but less than he thinks about Wolgari redundancy.
+- His apparatus is split between slow-boil bureau manipulation and faster black-cell solutions that can save the op while poisoning the larger strategy.
 
 ## Objectives
 - Primary: eliminate the genuine Automatica files inside the WTC system
@@ -66,9 +67,14 @@ Play Tyler as a disciplined intelligence director operating through layers of de
 - He assumes Scott will not risk a serious early maritime complication before the city is clearly breaking.
 
 ## Named NPCs
-- Trust: Liora Mesk, Neris Quill, Vara Ess
+- Trust: Lidiya Mesk, Neris Quill, Varra Eskov
 - Suspect: Petren Kade, Damas Creed
 - Can burn: Sabin Rell, if Tyler needs a dead-end cutout
+
+## Inner Circle Read
+- Formal bureau with black-cell pull underneath.
+- Core split: fast intervention versus slow-boil manipulation while maintaining public anti-Wolgari posture and private strategic dependence on Wolgari taking the wrong package.
+- Key reads: Lidiya and Neris are precision assets, Yelena Morcant represents the version of success that leaves fewer survivors, and Director Verrick wants the western file noisy enough to protect more valuable work elsewhere.
 
 ## Cheap vs Risky Ground
 - Cheap: `D4`, covert entry into `D5`, relay play in `D2`

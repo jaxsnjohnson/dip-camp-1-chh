@@ -36,11 +36,11 @@ Each entry lists where the NPC matters, what they look loyal to, and what pressu
 ## Beccin / Tyler Lane
 | Name | Role | District | Public Loyalty | Hidden Leverage | Plausible Start Access |
 | --- | --- | --- | --- | --- | --- |
-| Liora Mesk | urban cell lead | `D4` | import office clerical work | answers to Tyler alone and hoards compartmentalized intel | Tyler |
+| Lidiya Mesk | urban cell lead | `D4` | import office clerical work | answers to Tyler alone and hoards compartmentalized intel | Tyler |
 | Petren Kade | machinist-saboteur | `D4-D5` | contract toolmaker | Greyleaf dependence makes him fragile under pressure | Tyler, Zavi as contractor |
 | Neris Quill | embedded archive watcher | `D4 / S3` | WTC paper flow | carries part of the genuine `A3` sequence in memory | Tyler, Zavi lightly |
 | Sabin Rell | courier cutout | `D7-D4` | undertaker's assistant | in debt to a dockside bookmaker | Tyler, Jamie |
-| Vara Ess | relay clerk | `D2` | diplomatic copy work | filters which foreign rumors reach Beccin first | Tyler, Kristina as a clerk face |
+| Varra Eskov | relay clerk | `D2` | diplomatic copy work | filters which foreign rumors reach Beccin first | Tyler, Kristina as a clerk face |
 
 ## WTC / Zavi Lane
 | Name | Role | District | Public Loyalty | Hidden Leverage | Plausible Start Access |

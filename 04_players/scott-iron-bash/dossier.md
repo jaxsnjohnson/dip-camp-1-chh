@@ -5,10 +5,10 @@
 - Last Updated: 80 BEC, Prelude Week / 2026-03-21
 
 ## Initial Pitch
-You are engineering the conditions that let a reclamation war look like destiny instead of aggression.
+You are Empress Mael Muire, engineering the conditions that let a reclamation war look like destiny instead of aggression.
 
 ## Role Brief and Tone
-Play Scott as an imperial strategist convinced history is on his side. He should think in channels, timetables, and justifications.
+Play Scott as Empress Mael Muire, the immortal sovereign of the southern island empire foreigners call Iron Bash. She should think in channels, timetables, justifications, dynastic memory, and the image of conquest as much as conquest itself.
 
 ## What They Know
 - The Guilded Nations need visible cause before their strongest response posture arrives.
@@ -36,9 +36,10 @@ Play Scott as an imperial strategist convinced history is on his side. He should
 - The precise state of the Automatica archive
 
 ## Hidden Truths for DM
-- Scott succeeds by patience. Reward restraint with better timing windows.
-- He should feel tempted by the bridge incident but still need internal collapse cues.
-- Scott has better strategic timing than tactical ground understanding.
+- Mael Muire succeeds by patience. Reward restraint with better timing windows.
+- She should feel tempted by the bridge incident but still need internal collapse cues.
+- The Empress has better strategic timing than tactical ground understanding.
+- Her own circle is not unified around what victory looks like. Prestige, timing, and postwar control all compete inside the same project.
 
 ## Objectives
 - Primary: prepare the channel for intervention under favorable political conditions
@@ -59,15 +60,20 @@ Play Scott as an imperial strategist convinced history is on his side. He should
 - Blind spot: the real condition and fragmentation of the Automatica archive
 
 ## False Beliefs and Blind Spots
-- Scott believes the rebellion is easier to steer than it truly is.
+- Mael Muire believes the rebellion is easier to steer than it truly is.
 - He assumes WTC's most important archive material is concentrated enough to be seized or bargained for in one operation.
-- He underrates how quickly Embassy Hill can turn alarm into formal posture through `S7`.
-- He believes a limited early strike could remain deniable longer than it actually could.
+- She underrates how quickly Embassy Hill can turn alarm into formal posture through `S7`.
+- She believes a limited early strike could remain deniable longer than it actually could.
 
 ## Named NPCs
 - Trust: Commodore Halvek Rime, Torren Bale, Damas Creed
 - Suspect: Lysandra Vale, because forged history can get sloppy under stress
-- Can burn: Captain Ilya Dane, if Scott needs a rogue-hawk explanation
+- Can burn: Captain Ilya Dane, if the Empress needs a rogue-hawk explanation
+
+## Inner Circle Read
+- Court-and-fleet mix with more public figures than covert ones.
+- Core split: glorious timing versus correct timing, and annexation theater versus indirect rule.
+- Key reads: Halvek Rime is the best military conscience in the room, while Ilya Dane is the cleanest excuse if the Empress needs to explain premature aggression.
 
 ## Cheap vs Risky Ground
 - Cheap: offshore `D9`, covert influence in `D4`, salon politics in `D2`

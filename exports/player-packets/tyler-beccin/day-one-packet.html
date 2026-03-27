@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Beccin Western Theater Orientation File</title>
+  <style>
+@page {
+margin: 0.8in 0.75in 0.9in;
+}
+html {
+font-size: 16px;
+background: #ece7df;
+}
+body.player-packet {
+margin: 0;
+color: #1f1a16;
+background: #ece7df;
+font-family: "EB Garamond", Baskerville, Palatino, Georgia, serif;
+line-height: 1.38;
+text-rendering: optimizeLegibility;
+}
+.packet-shell {
+width: min(8.5in, calc(100% - 2rem));
+margin: 1.25rem auto;
+padding: 0.85in 0.8in 1in;
+background: #fffdfa;
+box-shadow: 0 10px 30px rgba(32, 24, 18, 0.12);
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+li,
+blockquote,
+table {
+margin-top: 0;
+}
+h1 {
+margin-bottom: 0.45rem;
+font-size: 1.9rem;
+font-weight: 600;
+letter-spacing: 0.01em;
+line-height: 1.05;
+}
+h2 {
+margin-top: 1.5rem;
+margin-bottom: 0.35rem;
+padding-top: 0.55rem;
+border-top: 1px solid #c6b9a6;
+font-size: 1.18rem;
+font-weight: 600;
+letter-spacing: 0.025em;
+page-break-after: avoid;
+break-after: avoid-page;
+}
+h3 {
+margin-top: 0.95rem;
+margin-bottom: 0.2rem;
+font-size: 1rem;
+font-weight: 600;
+page-break-after: avoid;
+break-after: avoid-page;
+}
+p,
+ul,
+ol {
+margin-bottom: 0.62rem;
+}
+p {
+text-indent: 1.35rem;
+}
+h1 + ul + p,
+li > p,
+.packet-footer p,
+p.classification-rule,
+p.memo-line,
+.classification-block p,
+.memo-meta p,
+.annex-divider p,
+p > img:only-child,
+.packet-shell > p:first-of-type {
+text-indent: 0;
+}
+ul,
+ol {
+padding-left: 1.2rem;
+}
+li + li {
+margin-top: 0.12rem;
+}
+code {
+font-size: 0.88em;
+font-family: "SF Mono", Menlo, Monaco, Consolas, monospace;
+color: #3e3122;
+background: rgba(122, 97, 61, 0.08);
+padding: 0.02rem 0.18rem;
+border-radius: 0.14rem;
+}
+strong {
+font-weight: 700;
+}
+em {
+font-style: italic;
+}
+hr {
+border: 0;
+border-top: 1px solid #c6b9a6;
+margin: 1rem 0;
+}
+h1 + ul {
+list-style: none;
+padding: 0;
+margin: 0 0 1rem;
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 0.22rem 0.75rem;
+font-size: 0.86rem;
+color: #4b3b2b;
+}
+h1 + ul li {
+margin: 0;
+}
+h1 + ul li::before {
+content: "";
+}
+h1 + ul + p {
+margin-bottom: 1rem;
+font-size: 0.95rem;
+color: #4c4138;
+font-style: italic;
+}
+.packet-shell > p:first-of-type {
+color: #4c4138;
+}
+ol {
+padding-left: 1.35rem;
+}
+blockquote {
+margin: 0.8rem 0;
+padding-left: 0.9rem;
+border-left: 3px solid #c6b9a6;
+color: #4f4339;
+}
+.classification-block,
+.memo-meta,
+.annex-divider {
+margin: 0 0 1rem;
+padding: 0.45rem 0.6rem 0.5rem;
+border: 1px solid #b9ab95;
+background: #f6f1e8;
+}
+.classification-block {
+border-top: 3px double #88735b;
+border-bottom: 3px double #88735b;
+}
+.classification-block p,
+.memo-meta p,
+.annex-divider p {
+margin-bottom: 0.25rem;
+}
+.classification-block p:last-child,
+.memo-meta p:last-child,
+.annex-divider p:last-child {
+margin-bottom: 0;
+}
+.classification-label,
+.memo-label,
+.annex-label {
+font-variant: small-caps;
+letter-spacing: 0.06em;
+font-weight: 700;
+color: #4a3524;
+}
+.classification-rule {
+font-size: 0.93rem;
+color: #4d4032;
+}
+.memo-meta {
+font-size: 0.94rem;
+background: #faf6ef;
+}
+.memo-meta + p,
+.annex-divider + p {
+text-indent: 0;
+}
+.memo-line,
+.classification-rule {
+font-size: 0.94rem;
+}
+.memo-line strong,
+.classification-rule strong {
+font-variant: small-caps;
+letter-spacing: 0.05em;
+}
+.annex-divider {
+margin-top: 1.3rem;
+background: #f2ece2;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+margin-bottom: 0.85rem;
+font-size: 0.96rem;
+}
+img,
+svg {
+display: block;
+max-width: 100%;
+height: auto;
+}
+p > img:only-child {
+margin: 0.55rem auto 0.85rem;
+padding: 0.35rem;
+border: 1px solid #d8ccb8;
+background: #fcfaf6;
+}
+th,
+td {
+padding: 0.3rem 0.35rem;
+border-bottom: 1px solid #ddd1bf;
+text-align: left;
+vertical-align: top;
+}
+thead th {
+font-weight: 700;
+border-bottom: 1px solid #bcae98;
+}
+ul,
+ol,
+table,
+blockquote {
+break-inside: avoid-page;
+}
+.packet-footer {
+margin-top: 1.3rem;
+padding-top: 0.45rem;
+border-top: 1px solid #d9ccb8;
+font-size: 0.76rem;
+color: #5b4d3f;
+}
+@media screen {
+body.player-packet {
+padding: 1rem 0;
+}
+}
+@media print {
+html,
+body.player-packet {
+background: #ffffff;
+}
+.packet-shell {
+width: auto;
+margin: 0;
+padding: 0;
+box-shadow: none;
+background: #ffffff;
+}
+a {
+color: inherit;
+text-decoration: none;
+}
+p > img:only-child {
+border: 1px solid #d3c7b5;
+background: #ffffff;
+}
+}
+</style>
+</head>
+<body class="player-packet">
+  <main class="packet-shell">
+<h1 id="beccin-western-theater-orientation-file">Beccin Western Theater
+Orientation File</h1>
+<ul>
+<li>Status: active</li>
+<li>Owner: player-facing</li>
+<li>Last Updated: 80 BEC, Prelude Week, Day 1 / 2026-03-22</li>
+</ul>
+<p>Prepared for restricted circulation within the Office of the Minister
+of State.</p>
+<div class="classification-block">
+<p class="classification-rule"><strong>Classification:</strong> Interior Directorate Restricted / Theater Compartment Sigma</p>
+<p class="classification-rule"><strong>Routing:</strong> Minister of State Ilyan Korovin</p>
+<p class="classification-rule"><strong>File Reference:</strong> BEC-WEST-PW1-ORIENTATION</p>
+<p class="classification-rule"><strong>Subject:</strong> Apsley theater posture, dispatch procedure, and preliminary directives for Prelude Week</p>
+</div>
+
+<h2 id="orientation-file">Orientation File</h2>
+<p>You are Minister of State Ilyan Korovin, charged with the Beccin
+western theater problem at the moment when a distant island commonwealth
+has become strategically useful, commercially exposed, and politically
+susceptible to pressure. You are not the governor of a province and not
+the commander of an army in open field. You are the state function
+charged with arranging that a fragile situation matures into an
+advantageous one without yielding clean proof of Beccin authorship.</p>
+<p>The immediate theater is the Confederacy of Half Height and its
+capital, Apsley. The deeper theater is the coming war. What occurs in
+Apsley matters because archives, rivals, shipping corridors, and future
+alignments are converging there under degraded magical conditions. The
+city is too far from the imperial center to be ruled directly and too
+important to be ignored.</p>
+<p>During Prelude Week your task is to improve Beccin&#39;s reach, sharpen
+its understanding, and lay down channels of influence and interference
+before the public crisis begins.</p>
+<h2 id="method-of-play-and-dispatch-rhythm">Method of Play and Dispatch
+Rhythm</h2>
+<p>This campaign is run as an asynchronous play-by-post political and
+espionage game. In practical terms, you will operate by dispatch.</p>
+<ul>
+<li>You will send one substantial message each day during active
+play.</li>
+<li>Prelude Week is the preparatory interval. Use it to place assets,
+refine cover, harden courier lanes, reposition support, and decide what
+kind of operation you intend to run once the visible crisis begins.</li>
+<li>Once the public crisis starts, one real day will equal one in-game
+day.</li>
+<li>You may issue intelligence, sabotage, courier, diplomatic,
+propaganda, counterintelligence, logistical, or political shaping
+orders. You are not confined to covert strikes.</li>
+<li>I will adjudicate timing, opposition, limited knowledge, public
+reaction, foreign interpretation, and the behavior of other actors
+behind the screen.</li>
+<li>You will receive tailored daily reporting, not omniscient updates.
+Some reports will be partial, late, or wrong in emphasis, especially
+when the Static is high.</li>
+<li>Not every action will resolve cleanly. Delay, distortion, missing
+subordinates, and collateral political consequences are built into the
+game.</li>
+<li>If you miss a day, tell me if possible. If no dispatch arrives, I
+may hold your existing posture, execute already-signaled standing
+intent, or briefly pause to preserve continuity.</li>
+</ul>
+<p>Tone expectations:</p>
+<ul>
+<li>Play strategically and coldly.</li>
+<li>Preserve deniability unless you choose to spend it.</li>
+<li>Expect information discipline, narrative control, and
+chain-of-command management to matter as much as direct action.</li>
+<li>Character death is possible but uncommon. Exposure, political
+failure, operational loss, and strategic contamination are more likely
+threats.</li>
+</ul>
+<h2 id="office-of-the-minister-of-state">Office of the Minister of
+State</h2>
+<p>The Minister of State is a political-security office, not merely an
+intelligence billet. The role sits at the seam between doctrine, foreign
+pressure, clandestine action, and bureau competition. It exists to
+convert distance into leverage and ambiguity into structured
+advantage.</p>
+<h3 id="minister-of-state-ilyan-korovin">Minister of State Ilyan
+Korovin</h3>
+<p>Ilyan Korovin is a senior Beccin state functionary formed by
+administrative severity rather than battlefield glamour. He is regarded
+as reliable in the imperial sense of the word: he produces results that
+can be defended upward and disowned outward. He rose not by theatrical
+brilliance but by demonstrating that he could keep several contradictory
+demands in motion at once without allowing any one sponsor to mistake
+him for a creature of their private faction.</p>
+<p>Korovin&#39;s reputation inside the apparatus rests on method. He prefers
+layered channels, patient pressure, forged inevitabilities, and
+operations that become legible only in retrospect. He does not mistake
+noise for power. That same discipline, however, places him under
+recurring pressure from faster and uglier instruments within the state
+that believe strategic subtlety is merely hesitancy wearing better
+clothes.</p>
+<p>In this packet, you should think of Korovin as a distant imperial
+minister managing a live but secondary theater whose local outcome
+matters chiefly because of what it will do to larger rivals later.</p>
+<h2 id="western-theater-estimate">Western Theater Estimate</h2>
+<p>The Confederacy of Half Height is a century-old halfling
+constitutional commonwealth, not a temporary trade fiction. It possesses
+ministries, courts, customs authority, diplomatic recognition, and a
+civic identity strong enough to frustrate its neighbors precisely
+because it is real. Its ruling myth is the free-port miracle: the belief
+that lawful openness and mercantile discipline transformed a vulnerable
+island into a durable state.</p>
+<p>That myth has become structurally useful to foreign capital and
+increasingly fragile at home. Apsley, the capital, is a white-stone
+cliff city of upper terraces, ministries, embassies, and merchant
+households suspended over labor docks, freight shelves, customs lanes,
+and industrial fatigue. The city is elegant above and overburdened
+below. The divide is not decorative. It is administrative, economic, and
+moral.</p>
+<p>CHH&#39;s most important strength is that it still presents itself as
+legitimate. Its most important weakness is that legitimacy depends on
+systems increasingly entangled with outside capital, especially Wolgari
+shipping and corporate immunity. The state can still speak in the
+language of law. Whether it can act fast enough for that language to
+remain persuasive is another matter.</p>
+<h3 id="apsley-theater-diagram">Apsley Theater Diagram</h3>
+<p><img role="img" aria-label="Apsley district network" src="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB2aWV3Qm94PSIwIDAgOTgwIDY4MCIKICByb2xlPSJpbWciCiAgYXJpYS1sYWJlbD0iQXBzbGV5IGRpc3RyaWN0IG5ldHdvcmsiCj4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNvZnQtZ2xvdyIgeD0iLTQwJSIgeT0iLTQwJSIgd2lkdGg9IjE4MCUiIGhlaWdodD0iMTgwJSI+CiAgICAgIDxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjgiIHJlc3VsdD0iYmx1ciIgLz4KICAgICAgPGZlTWVyZ2U+CiAgICAgICAgPGZlTWVyZ2VOb2RlIGluPSJibHVyIiAvPgogICAgICAgIDxmZU1lcmdlTm9kZSBpbj0iU291cmNlR3JhcGhpYyIgLz4KICAgICAgPC9mZU1lcmdlPgogICAgPC9maWx0ZXI+CiAgICA8c3R5bGU+CiAgICAgIC5tYXAtY29ubmVjdGlvbiB7CiAgICAgICAgc3Ryb2tlOiByZ2JhKDE5NiwgMTcxLCAxMjIsIDAuMik7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiA0cHg7CiAgICAgIH0KCiAgICAgIC5kaXN0cmljdC1jb3JlIHsKICAgICAgICBzdHJva2U6IHJnYmEoMTk2LCAxNzEsIDEyMiwgMC4yOCk7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiAzcHg7CiAgICAgIH0KCiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJEMSJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzMxNDg1YzsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDIiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICMyZDUyNjY7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQzIl0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjMzQ1NDY5OyB9CiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJENCJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzZiNTYzMjsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDUiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICMyZjM5NDc7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQ2Il0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjNzg2MDMyOyB9CiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJENyJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzM1NjE1NzsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDgiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICM2ZDQ1Mzc7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQ5Il0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjM2M1ZDZhOyB9CgogICAgICAubWFwLWxhYmVsIHsKICAgICAgICBmaWxsOiAjZWRmMWVjOwogICAgICAgIGZvbnQtZmFtaWx5OiAiU0YgTW9ubyIsIE1lbmxvLCBNb25hY28sIENvbnNvbGFzLCBtb25vc3BhY2U7CiAgICAgICAgZm9udC1zaXplOiAxNXB4OwogICAgICAgIGxldHRlci1zcGFjaW5nOiAwLjA4ZW07CiAgICAgICAgdGV4dC10cmFuc2Zvcm06IHVwcGVyY2FzZTsKICAgICAgfQoKICAgICAgLm1hcC1uYW1lIHsKICAgICAgICBmaWxsOiAjYTdiOGJlOwogICAgICAgIGZvbnQtZmFtaWx5OiAiRUIgR2FyYW1vbmQiLCBCYXNrZXJ2aWxsZSwgUGFsYXRpbm8sIEdlb3JnaWEsIHNlcmlmOwogICAgICAgIGZvbnQtc2l6ZTogMThweDsKICAgICAgfQoKICAgICAgLnNpdGUtbWFya2VyIHBvbHlnb24sCiAgICAgIC5zaXRlLW1hcmtlciBjaXJjbGUgewogICAgICAgIGZpbGw6IHJnYmEoMTk2LCAxNzEsIDEyMiwgMC44OCk7CiAgICAgICAgc3Ryb2tlOiByZ2JhKDksIDE5LCAyOSwgMC44NSk7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiAycHg7CiAgICAgIH0KCiAgICAgIC5zaXRlLWlkIHsKICAgICAgICBmaWxsOiAjMDkxMzFkOwogICAgICAgIGZvbnQtZmFtaWx5OiAiU0YgTW9ubyIsIE1lbmxvLCBNb25hY28sIENvbnNvbGFzLCBtb25vc3BhY2U7CiAgICAgICAgZm9udC1zaXplOiAxMXB4OwogICAgICAgIGZvbnQtd2VpZ2h0OiA3MDA7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgoKICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iOTgwIiBoZWlnaHQ9IjY4MCIgcng9IjIwIiBmaWxsPSIjMDkxMzFkIiAvPgoKICA8ZyBjbGFzcz0iY29ubmVjdGlvbnMiPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjIwIiB5MT0iMTAwIiB4Mj0iNDMwIiB5Mj0iMTA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjIwIiB5MT0iMTAwIiB4Mj0iMzAwIiB5Mj0iMjQyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDMwIiB5MT0iMTA0IiB4Mj0iMzAwIiB5Mj0iMjQyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDMwIiB5MT0iMTA0IiB4Mj0iNTE4IiB5Mj0iMjU2IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMzAwIiB5MT0iMjQyIiB4Mj0iNTE4IiB5Mj0iMjU2IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMzAwIiB5MT0iMjQyIiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNjkwIiB5Mj0iMjYyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDIwIiB5MT0iNDA0IiB4Mj0iMjgwIiB5Mj0iNTUyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDIwIiB5MT0iNDA0IiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjgwIiB5MT0iNTUyIiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjgwIiB5MT0iNTUyIiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTY2IiB5MT0iNTU0IiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQxIiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iMjIwIiBjeT0iMTAwIiByPSI1OCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjIyMCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQxPC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSIyMjAiIHk9IjEyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q3Jvd24gVGVycmFjZTwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJEMiIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjQzMCIgY3k9IjEwNCIgcj0iNTQiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSI0MzAiIHk9Ijk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EMjwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNDMwIiB5PSIxMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVtYmFzc3kgSGlsbDwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJEMyIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjMwMCIgY3k9IjI0MiIgcj0iNTgiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSIzMDAiIHk9IjIzNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RDM8L3RleHQ+CiAgICA8dGV4dCBjbGFzcz0ibWFwLW5hbWUiIHg9IjMwMCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5NaW5pc3RyeSBTdGVwczwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJENCIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjUxOCIgY3k9IjI1NiIgcj0iNTgiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSI1MTgiIHk9IjI1MSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RDQ8L3RleHQ+CiAgICA8dGV4dCBjbGFzcz0ibWFwLW5hbWUiIHg9IjUxOCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5MZWRnZXIgUm93PC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ1IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNjkwIiBjeT0iMjYyIiByPSI2MCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjY5MCIgeT0iMjU3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5ENTwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNjkwIiB5PSIyODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPldUQyBXYXJkPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ2IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNDIwIiBjeT0iNDA0IiByPSI2MiIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjQyMCIgeT0iMzk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5ENjwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNDIwIiB5PSI0MjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlN1bnNwYW48L3RleHQ+CiAgPC9nPgoKICA8ZyBjbGFzcz0iZGlzdHJpY3Qtbm9kZSIgZGF0YS1kaXN0cmljdC1pZD0iRDciIGZpbHRlcj0idXJsKCNzb2Z0LWdsb3cpIj4KICAgIDxjaXJjbGUgY2xhc3M9ImRpc3RyaWN0LWNvcmUiIGN4PSIyODAiIGN5PSI1NTIiIHI9IjYyIiAvPgogICAgPHRleHQgY2xhc3M9Im1hcC1sYWJlbCIgeD0iMjgwIiB5PSI1NDciIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ3PC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSIyODAiIHk9IjU3NCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+R3JleXdha2UgRG9ja3M8L3RleHQ+CiAgPC9nPgoKICA8ZyBjbGFzcz0iZGlzdHJpY3Qtbm9kZSIgZGF0YS1kaXN0cmljdC1pZD0iRDgiIGZpbHRlcj0idXJsKCNzb2Z0LWdsb3cpIj4KICAgIDxjaXJjbGUgY2xhc3M9ImRpc3RyaWN0LWNvcmUiIGN4PSI1NjYiIGN5PSI1NTQiIHI9IjY4IiAvPgogICAgPHRleHQgY2xhc3M9Im1hcC1sYWJlbCIgeD0iNTY2IiB5PSI1NDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ4PC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSI1NjYiIHk9IjU3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U2FsdHdvcmtzIFJlYWNoPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ5IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNzg0IiBjeT0iNDkyIiByPSI2NCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9Ijc4NCIgeT0iNDg3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EOTwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNzg0IiB5PSI1MTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJyZWFrd2F0ZXIgRnJpbmdlPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlMxIj4KICAgIDxwb2x5Z29uIHBvaW50cz0iNDIwLDMxOCA0MzIsMzMwIDQyMCwzNDIgNDA4LDMzMCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI0MjAiIHk9IjMzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UzE8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMiI+CiAgICA8cG9seWdvbiBwb2ludHM9IjY5MCwxODQgNzAyLDE5NiA2OTAsMjA4IDY3OCwxOTYiIC8+CiAgICA8dGV4dCBjbGFzcz0ic2l0ZS1pZCIgeD0iNjkwIiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlMyPC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzMiPgogICAgPHBvbHlnb24gcG9pbnRzPSI1NjQsMjA2IDU3NiwyMTggNTY0LDIzMCA1NTIsMjE4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjU2NCIgeT0iMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMzwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM0Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iNjI0LDU5OCA2MzYsNjEwIDYyNCw2MjIgNjEyLDYxMCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI2MjQiIHk9IjYxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UzQ8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTNSI+CiAgICA8cG9seWdvbiBwb2ludHM9IjI1MCwxOTYgMjYyLDIwOCAyNTAsMjIwIDIzOCwyMDgiIC8+CiAgICA8dGV4dCBjbGFzcz0ic2l0ZS1pZCIgeD0iMjUwIiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM1PC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzYiPgogICAgPHBvbHlnb24gcG9pbnRzPSIyMTQsNTMwIDIyNiw1NDIgMjE0LDU1NCAyMDIsNTQyIiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjIxNCIgeT0iNTQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TNjwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM3Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iNTAwLDYwIDUxMiw3MiA1MDAsODQgNDg4LDcyIiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjUwMCIgeT0iNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM3PC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzgiPgogICAgPHBvbHlnb24gcG9pbnRzPSI4NTQsNTM2IDg2Niw1NDggODU0LDU2MCA4NDIsNTQ4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9Ijg1NCIgeT0iNTUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TODwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM5Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iODIyLDQzOCA4MzQsNDUwIDgyMiw0NjIgODEwLDQ1MCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI4MjIiIHk9IjQ1NCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Uzk8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTAiPgogICAgPHBvbHlnb24gcG9pbnRzPSI0NTYsMjEyIDQ2OCwyMjQgNDU2LDIzNiA0NDQsMjI0IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjQ1NiIgeT0iMjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTA8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTEiPgogICAgPHBvbHlnb24gcG9pbnRzPSI1MjAsMTgyIDUzMiwxOTQgNTIwLDIwNiA1MDgsMTk0IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjUyMCIgeT0iMTk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTE8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTIiPgogICAgPHBvbHlnb24gcG9pbnRzPSIzNDYsNTk2IDM1OCw2MDggMzQ2LDYyMCAzMzQsNjA4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjM0NiIgeT0iNjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTI8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTMiPgogICAgPHBvbHlnb24gcG9pbnRzPSI3NDIsNTg0IDc1NCw1OTYgNzQyLDYwOCA3MzAsNTk2IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9Ijc0MiIgeT0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTM8L3RleHQ+CiAgPC9nPgo8L3N2Zz4K" alt="Apsley district network" /></p>
+<p>Apsley should be read as a point-crawl operational theater rather
+than a street-by-street tactical grid. The meaningful units of action
+are districts, sites, and the routes between them. When you issue
+orders, think in terms of node control, route exposure, courier
+movement, surveillance windows, and what kinds of actions become
+noticeable when they cross from one district into another.</p>
+<p>The principal hinge ground for Beccin is:</p>
+<ul>
+<li>Ledger Row (<code>D4</code>): the best cover terrain available to
+your apparatus; brokers, paperwork, commercial noise, and routine
+traffic create room for careful work</li>
+<li>WTC Ward (<code>D5</code>): the target zone; valuable, difficult,
+and dangerous to touch clumsily</li>
+<li>Sunspan (<code>D6</code>): transit choke and legitimacy hinge; panic
+here travels upward and downward at once</li>
+<li>Embassy Hill (<code>D2</code>): relay, interpretation, and
+diplomatic masking ground</li>
+<li>Greywake Docks (<code>D7</code>): courier improvisation, labor
+unrest, and expendable deniable movement</li>
+</ul>
+<p>If you shape the routes between these nodes, you shape the pace at
+which the city realizes it has a problem.</p>
+<h3 id="political-environment-of-the-theater">Political Environment of
+the Theater</h3>
+<ul>
+<li>CHH Government: more durable than foreign observers like to admit,
+but split between elite stability and visible fairness to the lower
+city.</li>
+<li>Wolgari / WTC: rival power center embedded in the city. Commercially
+necessary, politically inflammatory, and in possession of material that
+should not leave theater intact.</li>
+<li>Guilded Nations: external shield for CHH, but slow, procedural, and
+vulnerable to misreading the speed of a local crisis.</li>
+<li>Southern revisionists: useful insofar as they create pressure on CHH
+and narrow its room for sovereign recovery. They are not to be trusted,
+only anticipated.</li>
+</ul>
+<h2 id="conditions-of-distance-and-static">Conditions of Distance and
+Static</h2>
+<p>The Beccin Empire begins this operation at a structural disadvantage.
+It is not local to Apsley, does not possess open military reach into the
+city, and cannot rely on clean magical certainty across the theater.</p>
+<h3 id="baseline-theater-disadvantages">Baseline Theater
+Disadvantages</h3>
+<ul>
+<li>Authority arrives more slowly than intention. A local actor can
+decide and move inside the city before your distant approval loops
+complete.</li>
+<li>Reporting decays in transit. The Static does not merely delay
+signals; it alters confidence, sequencing, and interpretation.</li>
+<li>Tempo belongs first to those already on the ground. Until you
+improve your position, you will often be operating on partial or
+already-aging information.</li>
+<li>Precision failures hurt you more than they hurt louder actors.
+Beccin&#39;s strength in this theater is not weight. It is sequence.</li>
+</ul>
+<h3 id="how-prelude-week-reduces-the-disadvantage">How Prelude Week
+Reduces the Disadvantage</h3>
+<p>Prelude Week is your opportunity to make distance less decisive
+without pretending it disappears.</p>
+<ul>
+<li>move more operatives into Apsley under civilian, mercantile,
+clerical, or relay cover</li>
+<li>harden courier and dead-drop channels so that degraded reporting
+still arrives in useful order</li>
+<li>pre-position archive-watch, sabotage, and contamination assets
+before panic closes clean windows</li>
+<li>improve your standing read on district mood so you stop reacting to
+CHH&#39;s city and begin using it</li>
+<li>bring higher-value reserve authority closer to theater if you decide
+the coming crisis will require a louder hand</li>
+</ul>
+<h3 id="reserve-authority-commissar-nadya-valesk">Reserve Authority:
+Commissar Nadya Valesk</h3>
+<p>Commissar Nadya Valesk is not in Apsley at the opening of Prelude
+Week. She is, however, close enough by imperial standards that she can
+be repositioned into more immediate reach if you spend the political and
+operational capital to do so. Her value is plain: she is effective,
+decisive, and personally capable of forcing movement where paper, delay,
+or hesitation would otherwise thicken.</p>
+<p>Her cost is equally plain. Valesk does not move quietly. She brings
+scrutiny, harder methods, and the kind of institutional wake that can
+solve a theater problem while making it much more difficult to describe
+the result as accidental. Calling her closer is therefore a choice to
+improve capability at the price of heat.</p>
+<h2 id="available-instruments">Available Instruments</h2>
+<p>You begin with a limited but meaningful forward apparatus.</p>
+<h3 id="forward-assets-already-in-theater">Forward Assets Already in
+Theater</h3>
+<ul>
+<li><code>BEC-01</code> Mesk Cell: dead-drop and urban-cover cell
+working through Ledger Row (<code>D4</code>) and the Glass Key Locker
+(<code>S10</code>)</li>
+<li><code>BEC-02</code> Brass Needle Team: sabotage-capable team
+operating across Ledger Row (<code>D4</code>) and WTC Ward
+(<code>D5</code>)</li>
+<li><code>BEC-03</code> Quill Ledger: embedded archive-watch line
+maintaining sight on document flow tied to the drafting annex
+(<code>S3</code>)</li>
+<li><code>BEC-04</code> Grey Courier Pair: debt-bound courier lane
+running through Greywake Docks (<code>D7</code>) into the commercial
+seam</li>
+<li><code>BEC-05</code> Coldhouse Relay: diplomatic-copy and
+rumor-filter channel operating from Embassy Hill (<code>D2</code>)</li>
+</ul>
+<h3 id="additional-instruments-under-your-reach">Additional Instruments
+Under Your Reach</h3>
+<ul>
+<li>bureau authority to expand or narrow the theater&#39;s active footprint
+during Prelude Week</li>
+<li>relay and censorship control over what reaches distant superiors in
+coherent form</li>
+<li>forged paperwork, commercial cover, and deniable intermediary
+channels</li>
+<li>reserve intervention authority in the person of Commissar Nadya
+Valesk</li>
+<li>strategic transport projection and staging advice through General
+Soren Kalvek&#39;s office</li>
+</ul>
+<h3 id="what-you-can-move-on-day-1">What You Can Move on Day 1</h3>
+<p>On the first day of Prelude Week, you can credibly:</p>
+<ul>
+<li>insert additional operatives or cover personnel into selected
+districts</li>
+<li>harden or reroute courier chains and dead drops</li>
+<li>intensify archive-watch and movement tracking inside the commercial
+core</li>
+<li>begin slow destabilization measures that complicate CHH&#39;s confidence
+without openly detonating the theater</li>
+<li>decide whether reserve authority should remain remote or begin
+drawing nearer</li>
+<li>establish which voices in your apparatus are being empowered first:
+patient bureau logic, faster coercive logic, or a controlled blend of
+both</li>
+</ul>
+<h2 id="attached-principals-and-reporting-voices">Attached Principals
+and Reporting Voices</h2>
+<p>The following figures matter at the beginning of Prelude Week because
+they either shape your access to the theater or represent one of the
+state&#39;s preferred ways of solving it.</p>
+<h3 id="ilyan-korovin">Ilyan Korovin</h3>
+<p class="memo-line"><strong>Office:</strong> Minister of State</p>
+<p class="memo-line"><strong>Bureau Function:</strong> theater coordinator, strategic synthesist, and final civilian authority for Beccin&#39;s western covert posture</p>
+<p class="memo-line"><strong>Current Line in the Theater:</strong> shape the city without owning it; preserve deniability without surrendering the result</p>
+
+<p>Korovin is the point at which incompatible imperial appetites are
+expected to become a coherent method. He is neither the most feared
+figure in the file nor the loudest, which is precisely why the file
+belongs to him. He is expected to read, compare, and decide which pieces
+of advice are actionable and which are merely institutional
+self-advertisement.</p>
+<h3 id="arkady-vorin">Arkady Vorin</h3>
+<p class="memo-line"><strong>Office:</strong> Bureau Liaison for Western Operations</p>
+<p class="memo-line"><strong>Bureau Function:</strong> doctrinal sponsor, policy interpreter, and guardian of long-war alignment</p>
+<p class="memo-line"><strong>Current Line in the Theater:</strong> the theater matters only insofar as it leaves rivals weaker and imperial posture cleaner</p>
+
+<p>Vorin represents the capital&#39;s patience. He dislikes provincial
+improvisation, theatrical violence, and any action that solves a local
+problem while damaging imperial positioning three months later. When he
+writes at length, it is because he believes the temptation to act
+quickly is already rising somewhere nearby.</p>
+<h3 id="lidiya-mesk">Lidiya Mesk</h3>
+<p class="memo-line"><strong>Office:</strong> Field Section Chief</p>
+<p class="memo-line"><strong>Bureau Function:</strong> urban cover management, live cell direction, and local precision work</p>
+<p class="memo-line"><strong>Current Line in the Theater:</strong> only what is observed at close range should govern destructive decisions</p>
+
+<p>Mesk is your sharpest local instrument. She trusts patient
+verification more than headquarters certainty and treats grand theory
+with polite suspicion unless it survives contact with streets, clerks,
+and schedules. In Apsley she is the closest thing you have to ground
+truth that is still recognizably yours.</p>
+<h3 id="varra-eskov">Varra Eskov</h3>
+<p class="memo-line"><strong>Office:</strong> Relay and Censorship Director</p>
+<p class="memo-line"><strong>Bureau Function:</strong> message filtration, signal sequencing, and controlled distortion across distance</p>
+<p class="memo-line"><strong>Current Line in the Theater:</strong> the empire acts on the report that survives transit, not the event as it originally occurred</p>
+
+<p>Eskov is less interested in raw truth than in usable truth. She
+governs tempo at range by deciding what becomes legible upward, what
+arrives late, and what reaches the theater already framed. In Static
+conditions that power becomes more practical than almost any speech
+about clarity.</p>
+<h3 id="yelena-morcant">Yelena Morcant</h3>
+<p class="memo-line"><strong>Office:</strong> Black-Cell Adjudicator</p>
+<p class="memo-line"><strong>Bureau Function:</strong> escalation authority, contamination approval, and terminal corrective measures</p>
+<p class="memo-line"><strong>Current Line in the Theater:</strong> if the clean solution narrows, uglier solutions must already be waiting</p>
+
+<p>Morcant speaks for the version of the state that considers subtlety
+useful but never sacred. She rarely argues at length. She does not need
+to. Her presence in the file is itself a reminder that patience is
+tolerated only while it still appears to be producing a controllable
+future.</p>
+<h3 id="commissar-nadya-valesk">Commissar Nadya Valesk</h3>
+<p class="memo-line"><strong>Office:</strong> Reserve Intervention Authority</p>
+<p class="memo-line"><strong>Bureau Function:</strong> rapid coercive correction, hard-theater stabilization, and pressure generation</p>
+<p class="memo-line"><strong>Current Line in the Theater:</strong> a problem not solved quietly may still be solved decisively</p>
+
+<p>Valesk is not attached to this theater by default because she is too
+visible in institutional terms and too consequential in personal ones.
+She is used when the state decides that superior competence and superior
+intimidation are worth the price of intensified scrutiny. Her shadow
+lengthens a file long before her arrival does.</p>
+<h3 id="general-soren-kalvek">General Soren Kalvek</h3>
+<p class="memo-line"><strong>Office:</strong> Theater Logistics and Transit Projection Command</p>
+<p class="memo-line"><strong>Bureau Function:</strong> transport staging, covert insertion feasibility, and reserve movement planning</p>
+<p class="memo-line"><strong>Current Line in the Theater:</strong> operations fail less often from lack of courage than from badly staged distance</p>
+
+<p>Kalvek does not think like a street operative or a political
+theorist. He thinks in corridors, availability, embarkation timing, and
+what it costs to make a remote theater feel less remote. When he appears
+in a dossier, it usually means someone is beginning to contemplate a
+more substantial footprint.</p>
+<h3 id="director-verrick">Director Verrick</h3>
+<p class="memo-line"><strong>Office:</strong> Strategic Works Directorate</p>
+<p class="memo-line"><strong>Bureau Function:</strong> protected development patron, allocation claimant, and interdepartmental pressure source</p>
+<p class="memo-line"><strong>Current Line in the Theater:</strong> the western file is useful so long as it absorbs foreign attention without competing for truly valuable assets</p>
+
+<p>Verrick is not responsible for Apsley in any direct chain-of-command
+sense, which is exactly why his interventions are irritating. He speaks
+for a directorate whose inland works prefer obscurity, controlled
+budgets, and other people&#39;s crises. He therefore supports sustained
+western noise, provided the theater remains an instrument of distraction
+rather than an appetite that begins claiming better staff, cleaner
+facilities, or higher-priority material.</p>
+<h3 id="auditor-pavel-rendik">Auditor Pavel Rendik</h3>
+<p class="memo-line"><strong>Office:</strong> Political-Doctrinal Oversight</p>
+<p class="memo-line"><strong>Bureau Function:</strong> ideological interpretation, loyalty audit, and historical justification</p>
+<p class="memo-line"><strong>Current Line in the Theater:</strong> local operations must produce a future that remains narratable as imperial prudence</p>
+
+<p>Rendik is neither a soldier nor a field handler. He is dangerous for
+another reason. He is skilled at turning tactical ambiguities into
+judgments about seriousness, orthodoxy, and political reliability. Files
+that attract his attention often become larger than the theater that
+first produced them.</p>
+<h2 id="current-liabilities">Current Liabilities</h2>
+<p>Your file does not open from a position of comfort.</p>
+<ul>
+<li>The city is distant enough that every clean plan risks arriving one
+stage late.</li>
+<li>The Static degrades sequence and confidence, which means well-built
+operations can still fracture at the point of relay.</li>
+<li><code>D5</code> remains the most valuable ground in the theater and
+the least forgiving place to be discovered.</li>
+<li>CHH&#39;s lower-city instability is useful only if it matures in a
+direction you can still read.</li>
+<li>Wolgari&#39;s redundancy is not fully mapped. A visible strike against
+one archive lane may simply force consolidation elsewhere.</li>
+<li>Some voices in the imperial apparatus want the western file active,
+but not important enough to compete with protected work elsewhere.</li>
+<li>A louder solution can rescue the theater while also creating the
+very evidence your subtler work exists to avoid.</li>
+</ul>
+<h2 id="standing-directives">Standing Directives</h2>
+<p>The following directives should govern your reading of the theater
+from Day 1 onward.</p>
+<ol type="1">
+<li>Extend Beccin&#39;s practical reach into Apsley before the public crisis
+forces hurried improvisation.</li>
+<li>Increase CHH&#39;s difficulty in governing the city cleanly without
+furnishing clear proof of foreign design.</li>
+<li>Preserve observation over archive movement until a genuine
+corrective window appears.</li>
+<li>Ensure that no recoverable package leaves theater in a condition
+that materially benefits a rival power in pristine form.</li>
+<li>Maintain deniability as an operational resource, not as a moral
+preference.</li>
+<li>Treat any advantage gained by southern opportunists as acceptable
+only insofar as it remains indirect, deniable, and strategically
+useful.</li>
+</ol>
+<p>The file will not state everything in one sentence. It does not need
+to. A rival may depart with something that still appears valuable. That
+does not make the rival&#39;s future sound.</p>
+<h2 id="daily-dispatch-guidance">Daily Dispatch Guidance</h2>
+<p>Each day, send a dispatch that makes clear what Korovin is trying to
+achieve, which instruments he is using, and how aggressively he intends
+to spend risk.</p>
+<p>Useful daily dispatches usually include:</p>
+<ul>
+<li>your primary objective for the day</li>
+<li>which assets, channels, or named figures you are activating</li>
+<li>which districts, sites, or routes you are focusing on</li>
+<li>any deception, sabotage, courier, censorship, or diplomatic shaping
+you are attempting</li>
+<li>whether you are preserving deniability, spending it, or preparing to
+spend it later</li>
+<li>any reserve measures you want held back, staged closer, or made
+ready</li>
+<li>the outcome you most need to avoid if the city moves faster than
+expected</li>
+</ul>
+<p>You do not need to follow a rigid form. Clear intention and
+chain-of-command clarity matter more than formatting.</p>
+<h2 id="prelude-week-taskings">Prelude Week Taskings</h2>
+<p>Use Day 1 and the early Prelude Week interval to answer the following
+questions for yourself:</p>
+<ol type="1">
+<li>Which districts must cease being distant abstractions and become
+live Beccin ground before the crisis opens?</li>
+<li>How much of your initial effort goes into archive certainty versus
+broader destabilization of CHH confidence?</li>
+<li>Which existing channels do you trust enough to carry degraded truth,
+and which require reinforcement immediately?</li>
+<li>When does it become worthwhile to move Commissar Valesk closer, and
+what future are you accepting if you do?</li>
+<li>What version of Wolgari movement is tolerable, and what version
+becomes strategically unacceptable?</li>
+<li>If Apsley suffers one major public disruption in the next several
+days, what do you need to have positioned already so that confusion
+helps rather than blinds you?</li>
+</ol>
+<h2 id="annexes">Annexes</h2>
+<div class="annex-divider">
+<p><span class="annex-label">Annex I</span>: Memorandum from Arkady Vorin</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Arkady Vorin, Bureau Liaison for Western Operations</p>
+<p><span class="memo-label">To:</span> Minister of State Ilyan Korovin</p>
+<p><span class="memo-label">Classification:</span> Restricted / Policy Guidance</p>
+<p><span class="memo-label">Channel:</span> delayed relay, clean copy reconstructed</p>
+<p><span class="memo-label">Subject:</span> Correct scale of the Apsley problem</p>
+</div>
+
+<p>The persistent mistake in western peripheral files is to begin
+admiring the local theater for its own noise. Do not repeat it. Apsley
+is not important because it is dramatic. It is important because several
+larger actors have become dependent on it for different reasons and do
+not agree on what it is for.</p>
+<p>You are therefore instructed to evaluate every proposed action
+against the post-theater question rather than the local appetite for
+action. Will the commonwealth emerge more governable, less governable,
+more dependent, more suspicious, more salvageable to rivals, or more
+likely to force others into visible commitment? Those are the relevant
+outputs. Street disturbances, ministerial embarrassments, and commercial
+shocks are only meaningful insofar as they move one of those larger
+conditions.</p>
+<p>It is not necessary that every rival leave the theater empty-handed.
+It is necessary that no rival leave it strengthened in the way it
+presently expects. Maintain this distinction. Lesser officers repeatedly
+fail to understand it.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Annex II</span>: Field Brief from Lidiya Mesk</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Lidiya Mesk, Field Section Chief</p>
+<p><span class="memo-label">To:</span> Minister of State Ilyan Korovin</p>
+<p><span class="memo-label">Classification:</span> Restricted / Operational</p>
+<p><span class="memo-label">Channel:</span> courier chain with duplicate verbal confirmation</p>
+<p><span class="memo-label">Subject:</span> Ground truth before any corrective action</p>
+</div>
+
+<p>Ledger Row remains workable. WTC Ward remains profitable only to
+people who believe a target is the same thing as an opening. It is not.
+If headquarters wants a clean result, it must tolerate another few days
+of patient watching.</p>
+<p>The city can be made less coherent without touching the archive
+directly. Customs scrutiny, transit stress, and labor rumor will do more
+to shake movement loose than premature violence in <code>D5</code>. If
+you want certainty, let me keep it alive long enough to become
+useful.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Annex III</span>: Relay Note from Varra Eskov</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Varra Eskov, Relay and Censorship Director</p>
+<p><span class="memo-label">To:</span> Minister of State Ilyan Korovin</p>
+<p><span class="memo-label">Classification:</span> Interior / Signal Handling</p>
+<p><span class="memo-label">Channel:</span> static-assisted burst, partially reconstructed</p>
+<p><span class="memo-label">Subject:</span> On usable truth under current interference conditions</p>
+</div>
+
+<p>You should assume that distance will continue to manufacture
+confidence errors. Messages will arrive late, arrive in the wrong order,
+or arrive with more conviction than accuracy. The correct response is
+not frustration. The correct response is channel layering and narrative
+discipline.</p>
+<p>Recommend immediate reinforcement of all relay chains tied to Embassy
+Hill. Recommend also that public anti-Wolgari phrasing be kept
+consistent in any outward-facing line. Coherence of posture will matter
+when internal realities necessarily diverge.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Annex IV</span>: Addendum from Yelena Morcant</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Yelena Morcant, Black-Cell Adjudicator</p>
+<p><span class="memo-label">To:</span> Minister of State Ilyan Korovin</p>
+<p><span class="memo-label">Classification:</span> Black Compartment</p>
+<p><span class="memo-label">Channel:</span> sealed hand copy</p>
+<p><span class="memo-label">Subject:</span> Narrowing windows</p>
+</div>
+
+<p>If the clean destruction window narrows beyond recovery,
+contamination, substitution, or terminal witness correction remain
+available. Strategic fastidiousness should not be allowed to mature into
+sentimentalism.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Annex V</span>: Reserve Intervention Notice from Commissar Nadya Valesk</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Commissar Nadya Valesk</p>
+<p><span class="memo-label">To:</span> Minister of State Ilyan Korovin</p>
+<p><span class="memo-label">Classification:</span> Restricted / Reserve Authority</p>
+<p><span class="memo-label">Channel:</span> courier-sealed, direct</p>
+<p><span class="memo-label">Subject:</span> Availability upon reposition order</p>
+</div>
+
+<p>If summoned nearer, I will come with a staff small enough to deny
+ceremony and large enough to impose sequence. You are not to request me
+merely because lesser officers have grown nervous. Request me when you
+have concluded that the theater is more endangered by hesitation than by
+scrutiny.</p>
+<p>You should also be precise with your own mind before sending such an
+order. Once I am in motion, the question of whether the file has become
+hotter will no longer be a question.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Annex VI</span>: Allocation Note from Director Verrick</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Director Verrick, Strategic Works Directorate</p>
+<p><span class="memo-label">To:</span> Minister of State Ilyan Korovin</p>
+<p><span class="memo-label">Classification:</span> Restricted / Allocation</p>
+<p><span class="memo-label">Channel:</span> capital priority attachment</p>
+<p><span class="memo-label">Subject:</span> Western theater draw on protected assets</p>
+</div>
+
+<p>The western file is authorized to remain noisy, active, and
+interpretively expensive for rival observers. It is not authorized to
+become a claimant on personnel, facilities, or developmental support
+presently assigned to inland strategic work. If the commonwealth can be
+kept unstable enough to consume foreign scrutiny without expanding its
+claim on higher-priority allocations, the theater will have justified
+itself.</p>
+<p>Do not mistake this note for indifference. Controlled distraction is
+a productive use of a frontier file. Uncontrolled appetite is not.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Annex VII</span>: Oversight Minute from Auditor Pavel Rendik</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Auditor Pavel Rendik</p>
+<p><span class="memo-label">To:</span> Minister of State Ilyan Korovin</p>
+<p><span class="memo-label">Classification:</span> Interior / Doctrinal</p>
+<p><span class="memo-label">Channel:</span> capital file attachment</p>
+<p><span class="memo-label">Subject:</span> Political narratability of the western file</p>
+</div>
+
+<p>The commonwealth&#39;s self-description as a lawful halfling success has
+acquired international sentimental value out of proportion to its actual
+utility. Any operation that leaves that sentiment broken but still
+untraceable to imperial authorship will have accomplished more than a
+merely local correction. See that the theater is handled in a manner
+history can later describe as inevitability rather than
+intervention.</p>
+  </main>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 - Status: active
 - Owner: hidden
-- Last Updated: 80 BEC, Prelude Week / 2026-03-21
+- Last Updated: 80 BEC, Prelude Week / 2026-03-22
 
 The archive is not one vault. It is a fragmented four-part package with two operationally flawed components and hidden genuine backups.
 
@@ -24,7 +24,7 @@ Wolgari believes it can reconstruct the whole program if it secures any three of
 ## What Wolgari Believes
 - `A1`, `A2`, `A3`, and `A4` are all real enough to consolidate if recovered quickly
 - `S2` is the safest point, `S13` is the last-resort point, and `WTC-03` is risky but necessary
-- The convoy explosion would slow extraction, not fundamentally compromise the package
+- A public transit or dockside crisis would slow extraction, not fundamentally compromise the package
 
 ## What Beccin Actually Knows
 - `A2` and `A3` are the corrupted components most likely to escape first

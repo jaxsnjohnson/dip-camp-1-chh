@@ -2,7 +2,7 @@
 
 - Status: active
 - Owner: dm
-- Last Updated: 80 BEC, Prelude Week / 2026-03-21
+- Last Updated: 80 BEC, Prelude Week / 2026-03-22
 
 Use these checks whenever the hidden board logic starts feeling vague.
 
@@ -15,11 +15,13 @@ Use these checks whenever the hidden board logic starts feeling vague.
 
 Validation target:
 - every action maps to districts, sites, and asset IDs
-- at least one collision is visible and resolvable through the rubric
+- at least one bucket resolves through local-to-distant weighting rather than simple initiative
+- local tracker movement and flashpoint pressure both update cleanly
 
 ## Scenario 2: Shared Incident Visibility
-- run a bridge-adjacent incident at `S1`
+- run one scene bucket at `S1` or `S4`
 - determine who gets `immediate`, `same-day`, `next-day`, `relay`, or `static` awareness
+- produce at least three differently framed briefing items from different source logic
 
 Validation target:
 - no two players receive identical knowledge unless their networks truly overlap
@@ -37,7 +39,15 @@ Validation target:
 Validation target:
 - the same plan shape resolves differently because the day pressure differs
 
-## Scenario 5: Day-Zero Agency
+## Scenario 5: Crisis Braid
+- push transit catastrophe, dock/labor flashpoint, and corporate/archive breach all to `3`
+- run the world-chaos pass
+
+Validation target:
+- one, two, or three flashpoints can trigger without feeling arbitrary
+- each triggered flashpoint is explainable from pressure already on the board
+
+## Scenario 6: Day-Zero Agency
 - confirm each player has named assets, named contacts, cheap ground, risky ground, and a plausible opening move
 
 Validation target:

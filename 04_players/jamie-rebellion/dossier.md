@@ -5,10 +5,10 @@
 - Last Updated: 80 BEC, Prelude Week / 2026-03-21
 
 ## Initial Pitch
-You are trying to turn a rigged city into a place the powerful can no longer control from above.
+You are Mira Solven, trying to turn a rigged city into a place the powerful can no longer control from above.
 
 ## Role Brief and Tone
-Play Jamie as a volatile organizer balancing righteous anger, coalition management, and the constant risk of becoming someone else's tool.
+Play Jamie as Mira Solven, a volatile block-captain organizer rising inside a halfling commonwealth that feeds on dock labor while pretending prosperity is evenly shared. She balances righteous anger, coalition management, and the constant risk of becoming someone else's tool.
 
 ## What They Know
 - The city is softest where `D7`, `D8`, and `D6` touch.
@@ -39,6 +39,7 @@ Play Jamie as a volatile organizer balancing righteous anger, coalition manageme
 - Haze days significantly improve riot ignition and crowd boldness.
 - If the rebellion is crushed early, Jamie should inherit a fresh resistance or shadow-faction role.
 - Jamie has the best instinctive read on district mood, but not on foreign strategy.
+- Her greatest internal danger is not infiltration alone. It is the split between idealists building a future and hard men who only trust coercion.
 
 ## Objectives
 - Primary: make the lower city politically ungovernable for the old order
@@ -68,6 +69,11 @@ Play Jamie as a volatile organizer balancing righteous anger, coalition manageme
 - Trust: Maelin Rusk, Brother Teren Pell, Mother Ivena Kest
 - Suspect: Joss Halver, Dain Sorel
 - Can burn: Nera Flint, if the movement needs a deniable leak point
+
+## Inner Circle Read
+- Ragged revolutionary patchwork with real moral and tactical disagreement.
+- Core split: idealists versus hard men.
+- Key reads: Maelin and Teren make the movement politically credible, while Joss Halver can make it useful to the wrong people.
 
 ## Cheap vs Risky Ground
 - Cheap: `D7`, `D8`, crowd work in `D6`

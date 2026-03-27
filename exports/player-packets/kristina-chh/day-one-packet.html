@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Kristina Planning Week Packet</title>
+  <style>
+@page {
+margin: 0.8in 0.75in 0.9in;
+}
+html {
+font-size: 16px;
+background: #ece7df;
+}
+body.player-packet {
+margin: 0;
+color: #1f1a16;
+background: #ece7df;
+font-family: "EB Garamond", Baskerville, Palatino, Georgia, serif;
+line-height: 1.38;
+text-rendering: optimizeLegibility;
+}
+.packet-shell {
+width: min(8.5in, calc(100% - 2rem));
+margin: 1.25rem auto;
+padding: 0.85in 0.8in 1in;
+background: #fffdfa;
+box-shadow: 0 10px 30px rgba(32, 24, 18, 0.12);
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+li,
+blockquote,
+table {
+margin-top: 0;
+}
+h1 {
+margin-bottom: 0.45rem;
+font-size: 1.9rem;
+font-weight: 600;
+letter-spacing: 0.01em;
+line-height: 1.05;
+}
+h2 {
+margin-top: 1.5rem;
+margin-bottom: 0.35rem;
+padding-top: 0.55rem;
+border-top: 1px solid #c6b9a6;
+font-size: 1.18rem;
+font-weight: 600;
+letter-spacing: 0.025em;
+page-break-after: avoid;
+break-after: avoid-page;
+}
+h3 {
+margin-top: 0.95rem;
+margin-bottom: 0.2rem;
+font-size: 1rem;
+font-weight: 600;
+page-break-after: avoid;
+break-after: avoid-page;
+}
+p,
+ul,
+ol {
+margin-bottom: 0.62rem;
+}
+p {
+text-indent: 1.35rem;
+}
+h1 + ul + p,
+li > p,
+.packet-footer p,
+p.classification-rule,
+p.memo-line,
+.classification-block p,
+.memo-meta p,
+.annex-divider p,
+p > img:only-child,
+.packet-shell > p:first-of-type {
+text-indent: 0;
+}
+ul,
+ol {
+padding-left: 1.2rem;
+}
+li + li {
+margin-top: 0.12rem;
+}
+code {
+font-size: 0.88em;
+font-family: "SF Mono", Menlo, Monaco, Consolas, monospace;
+color: #3e3122;
+background: rgba(122, 97, 61, 0.08);
+padding: 0.02rem 0.18rem;
+border-radius: 0.14rem;
+}
+strong {
+font-weight: 700;
+}
+em {
+font-style: italic;
+}
+hr {
+border: 0;
+border-top: 1px solid #c6b9a6;
+margin: 1rem 0;
+}
+h1 + ul {
+list-style: none;
+padding: 0;
+margin: 0 0 1rem;
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 0.22rem 0.75rem;
+font-size: 0.86rem;
+color: #4b3b2b;
+}
+h1 + ul li {
+margin: 0;
+}
+h1 + ul li::before {
+content: "";
+}
+h1 + ul + p {
+margin-bottom: 1rem;
+font-size: 0.95rem;
+color: #4c4138;
+font-style: italic;
+}
+.packet-shell > p:first-of-type {
+color: #4c4138;
+}
+ol {
+padding-left: 1.35rem;
+}
+blockquote {
+margin: 0.8rem 0;
+padding-left: 0.9rem;
+border-left: 3px solid #c6b9a6;
+color: #4f4339;
+}
+.classification-block,
+.memo-meta,
+.annex-divider {
+margin: 0 0 1rem;
+padding: 0.45rem 0.6rem 0.5rem;
+border: 1px solid #b9ab95;
+background: #f6f1e8;
+}
+.classification-block {
+border-top: 3px double #88735b;
+border-bottom: 3px double #88735b;
+}
+.classification-block p,
+.memo-meta p,
+.annex-divider p {
+margin-bottom: 0.25rem;
+}
+.classification-block p:last-child,
+.memo-meta p:last-child,
+.annex-divider p:last-child {
+margin-bottom: 0;
+}
+.classification-label,
+.memo-label,
+.annex-label {
+font-variant: small-caps;
+letter-spacing: 0.06em;
+font-weight: 700;
+color: #4a3524;
+}
+.classification-rule {
+font-size: 0.93rem;
+color: #4d4032;
+}
+.memo-meta {
+font-size: 0.94rem;
+background: #faf6ef;
+}
+.memo-meta + p,
+.annex-divider + p {
+text-indent: 0;
+}
+.memo-line,
+.classification-rule {
+font-size: 0.94rem;
+}
+.memo-line strong,
+.classification-rule strong {
+font-variant: small-caps;
+letter-spacing: 0.05em;
+}
+.annex-divider {
+margin-top: 1.3rem;
+background: #f2ece2;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+margin-bottom: 0.85rem;
+font-size: 0.96rem;
+}
+img,
+svg {
+display: block;
+max-width: 100%;
+height: auto;
+}
+p > img:only-child {
+margin: 0.55rem auto 0.85rem;
+padding: 0.35rem;
+border: 1px solid #d8ccb8;
+background: #fcfaf6;
+}
+th,
+td {
+padding: 0.3rem 0.35rem;
+border-bottom: 1px solid #ddd1bf;
+text-align: left;
+vertical-align: top;
+}
+thead th {
+font-weight: 700;
+border-bottom: 1px solid #bcae98;
+}
+ul,
+ol,
+table,
+blockquote {
+break-inside: avoid-page;
+}
+.packet-footer {
+margin-top: 1.3rem;
+padding-top: 0.45rem;
+border-top: 1px solid #d9ccb8;
+font-size: 0.76rem;
+color: #5b4d3f;
+}
+@media screen {
+body.player-packet {
+padding: 1rem 0;
+}
+}
+@media print {
+html,
+body.player-packet {
+background: #ffffff;
+}
+.packet-shell {
+width: auto;
+margin: 0;
+padding: 0;
+box-shadow: none;
+background: #ffffff;
+}
+a {
+color: inherit;
+text-decoration: none;
+}
+p > img:only-child {
+border: 1px solid #d3c7b5;
+background: #ffffff;
+}
+}
+</style>
+</head>
+<body class="player-packet">
+  <main class="packet-shell">
+<h1 id="kristina-planning-week-packet">Kristina Planning Week
+Packet</h1>
+<ul>
+<li>Status: active</li>
+<li>Owner: player-facing</li>
+<li>Last Updated: 80 BEC, Prelude Week, Day 1 / 2026-03-22</li>
+</ul>
+<p>Prepared by the Chancellor&#39;s Private Office for immediate campaign
+planning.</p>
+<h2 id="overview">Overview</h2>
+<p>You are Kristina, Chancellor of the Confederacy of Half Height. You
+are not merely managing a city. You are holding together a century-old
+halfling constitutional commonwealth whose prosperity, legitimacy, and
+sovereignty are all under pressure at the same time.</p>
+<p>This game will ask you to think like a head of government under
+mounting strain. Your problems are political before they are military.
+Your strongest weapons are tempo, legitimacy, administration, and the
+ability to decide which dangers must be managed quietly and which must
+be confronted in daylight.</p>
+<p>Your task during Planning Week is to prepare the state before the
+visible crisis arrives.</p>
+<h2 id="how-play-works">How Play Works</h2>
+<p>This campaign is run as an asynchronous play-by-post political and
+espionage game.</p>
+<ul>
+<li>You will send one substantial post or message each day during active
+play.</li>
+<li>Planning Week is a setup phase. Use it to position assets, test
+assumptions, open channels, and prepare institutions.</li>
+<li>Once the public crisis begins, one real day will equal one in-game
+day.</li>
+<li>You may issue political, administrative, security, intelligence,
+diplomatic, or propaganda directives. You are not limited to combat or
+policing.</li>
+<li>I will adjudicate opposition, uncertainty, timing, other actors,
+public reaction, and limited information behind the screen.</li>
+<li>You will receive tailored briefings based on what your government
+could plausibly know, not a full board-state reveal.</li>
+<li>Not every order will resolve cleanly. Friction, delay, rumor, and
+incomplete control are part of play.</li>
+<li>You may communicate with foreign governments, intermediaries, and
+domestic actors through formal instructions, private channels, and
+relayed messages.</li>
+<li>If you miss a day, tell me if possible. If no orders arrive, I may
+hold your existing posture or briefly pause for sync depending on
+circumstances.</li>
+</ul>
+<p>Tone expectations:</p>
+<ul>
+<li>Play seriously and strategically.</li>
+<li>Expect political consequences to matter as much as overt
+violence.</li>
+<li>Character death is possible but uncommon. Political failure,
+exposure, or loss of state control are much more likely dangers.</li>
+<li>Secrecy, deniability, and public narrative all matter.</li>
+</ul>
+<h2 id="command-role">Command Role</h2>
+<p>You are the sitting Chancellor of the Confederacy of Half Height. You
+are responsible for the continuity of the state, the legitimacy of its
+institutions, and the survival of its sovereignty under pressure from
+domestic fracture and foreign opportunism.</p>
+<h3 id="chancellor-isela-vareda">Chancellor Isela Vareda</h3>
+<p>Isela Vareda is a halfling stateswoman shaped by the upper-city
+institutions of Apsley but not fully trusted by their oldest families.
+She rose through the commonwealth&#39;s legal and administrative apparatus
+with a reputation for seriousness, discipline, and a refusal to
+embarrass the state in public. Her allies see her as the kind of
+executive CHH produces when it still believes competence can hold back
+catastrophe. Her critics see a careful reformer who speaks the language
+of principle but still protects a system built on unequal comfort.</p>
+<p>She is not a war leader by temperament, nor a radical by instinct.
+Her strength is coherence. She understands how legitimacy is built
+through paperwork, public calm, and the appearance that the state still
+knows what it is doing. That makes her dangerous in quiet ways. It also
+means that if the city breaks loudly enough, she may be forced into
+methods that do not come naturally.</p>
+<h3 id="chh-state-form-and-legitimacy">CHH State Form and
+Legitimacy</h3>
+<p>The Confederacy of Half Height is a century-old constitutional
+commonwealth and a halfling plurality homeland. It is not a temporary
+trade office pretending to be a country. It has ministries, courts,
+charter law, customs authority, diplomatic recognition, and a civic
+identity strong enough that larger powers still find it easier to
+manipulate than to ignore.</p>
+<p>Its public myth is the free-port miracle: the belief that disciplined
+openness, commercial skill, and lawful governance turned a vulnerable
+island economy into a durable state. That myth still has force. It is
+also under strain. Merchant houses, foreign capital, and unequal
+prosperity have made many citizens doubt whether the commonwealth serves
+the whole city equally.</p>
+<p>Your political challenge is not only to keep CHH alive. It is to keep
+it recognizably CHH while doing so.</p>
+<h2 id="situation-brief">Situation Brief</h2>
+<p>The capital, Apsley, is the hinge of the commonwealth. It is a
+white-stone cliff city of upper terraces, harbor shelves, markets,
+ministries, and lower freight quarters tied together by the grand
+gondola-funicular spine. The city is elegant above and laboring below.
+That class geography is not cosmetic. It is the shape of the current
+crisis.</p>
+<p>The upper tiers hold ministries, courts, embassies, old families, and
+the visible language of legitimacy. The lower city holds warehouses,
+customs lanes, union strength, smuggling routes, industrial fatigue, and
+most of the grievances that can become unrest.</p>
+<h3 id="apsley-map-and-movement">Apsley Map and Movement</h3>
+<p><img role="img" aria-label="Apsley district network" src="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB2aWV3Qm94PSIwIDAgOTgwIDY4MCIKICByb2xlPSJpbWciCiAgYXJpYS1sYWJlbD0iQXBzbGV5IGRpc3RyaWN0IG5ldHdvcmsiCj4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNvZnQtZ2xvdyIgeD0iLTQwJSIgeT0iLTQwJSIgd2lkdGg9IjE4MCUiIGhlaWdodD0iMTgwJSI+CiAgICAgIDxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjgiIHJlc3VsdD0iYmx1ciIgLz4KICAgICAgPGZlTWVyZ2U+CiAgICAgICAgPGZlTWVyZ2VOb2RlIGluPSJibHVyIiAvPgogICAgICAgIDxmZU1lcmdlTm9kZSBpbj0iU291cmNlR3JhcGhpYyIgLz4KICAgICAgPC9mZU1lcmdlPgogICAgPC9maWx0ZXI+CiAgICA8c3R5bGU+CiAgICAgIC5tYXAtY29ubmVjdGlvbiB7CiAgICAgICAgc3Ryb2tlOiByZ2JhKDE5NiwgMTcxLCAxMjIsIDAuMik7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiA0cHg7CiAgICAgIH0KCiAgICAgIC5kaXN0cmljdC1jb3JlIHsKICAgICAgICBzdHJva2U6IHJnYmEoMTk2LCAxNzEsIDEyMiwgMC4yOCk7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiAzcHg7CiAgICAgIH0KCiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJEMSJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzMxNDg1YzsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDIiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICMyZDUyNjY7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQzIl0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjMzQ1NDY5OyB9CiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJENCJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzZiNTYzMjsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDUiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICMyZjM5NDc7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQ2Il0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjNzg2MDMyOyB9CiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJENyJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzM1NjE1NzsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDgiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICM2ZDQ1Mzc7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQ5Il0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjM2M1ZDZhOyB9CgogICAgICAubWFwLWxhYmVsIHsKICAgICAgICBmaWxsOiAjZWRmMWVjOwogICAgICAgIGZvbnQtZmFtaWx5OiAiU0YgTW9ubyIsIE1lbmxvLCBNb25hY28sIENvbnNvbGFzLCBtb25vc3BhY2U7CiAgICAgICAgZm9udC1zaXplOiAxNXB4OwogICAgICAgIGxldHRlci1zcGFjaW5nOiAwLjA4ZW07CiAgICAgICAgdGV4dC10cmFuc2Zvcm06IHVwcGVyY2FzZTsKICAgICAgfQoKICAgICAgLm1hcC1uYW1lIHsKICAgICAgICBmaWxsOiAjYTdiOGJlOwogICAgICAgIGZvbnQtZmFtaWx5OiAiRUIgR2FyYW1vbmQiLCBCYXNrZXJ2aWxsZSwgUGFsYXRpbm8sIEdlb3JnaWEsIHNlcmlmOwogICAgICAgIGZvbnQtc2l6ZTogMThweDsKICAgICAgfQoKICAgICAgLnNpdGUtbWFya2VyIHBvbHlnb24sCiAgICAgIC5zaXRlLW1hcmtlciBjaXJjbGUgewogICAgICAgIGZpbGw6IHJnYmEoMTk2LCAxNzEsIDEyMiwgMC44OCk7CiAgICAgICAgc3Ryb2tlOiByZ2JhKDksIDE5LCAyOSwgMC44NSk7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiAycHg7CiAgICAgIH0KCiAgICAgIC5zaXRlLWlkIHsKICAgICAgICBmaWxsOiAjMDkxMzFkOwogICAgICAgIGZvbnQtZmFtaWx5OiAiU0YgTW9ubyIsIE1lbmxvLCBNb25hY28sIENvbnNvbGFzLCBtb25vc3BhY2U7CiAgICAgICAgZm9udC1zaXplOiAxMXB4OwogICAgICAgIGZvbnQtd2VpZ2h0OiA3MDA7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgoKICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iOTgwIiBoZWlnaHQ9IjY4MCIgcng9IjIwIiBmaWxsPSIjMDkxMzFkIiAvPgoKICA8ZyBjbGFzcz0iY29ubmVjdGlvbnMiPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjIwIiB5MT0iMTAwIiB4Mj0iNDMwIiB5Mj0iMTA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjIwIiB5MT0iMTAwIiB4Mj0iMzAwIiB5Mj0iMjQyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDMwIiB5MT0iMTA0IiB4Mj0iMzAwIiB5Mj0iMjQyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDMwIiB5MT0iMTA0IiB4Mj0iNTE4IiB5Mj0iMjU2IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMzAwIiB5MT0iMjQyIiB4Mj0iNTE4IiB5Mj0iMjU2IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMzAwIiB5MT0iMjQyIiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNjkwIiB5Mj0iMjYyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDIwIiB5MT0iNDA0IiB4Mj0iMjgwIiB5Mj0iNTUyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDIwIiB5MT0iNDA0IiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjgwIiB5MT0iNTUyIiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjgwIiB5MT0iNTUyIiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTY2IiB5MT0iNTU0IiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQxIiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iMjIwIiBjeT0iMTAwIiByPSI1OCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjIyMCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQxPC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSIyMjAiIHk9IjEyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q3Jvd24gVGVycmFjZTwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJEMiIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjQzMCIgY3k9IjEwNCIgcj0iNTQiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSI0MzAiIHk9Ijk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EMjwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNDMwIiB5PSIxMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVtYmFzc3kgSGlsbDwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJEMyIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjMwMCIgY3k9IjI0MiIgcj0iNTgiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSIzMDAiIHk9IjIzNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RDM8L3RleHQ+CiAgICA8dGV4dCBjbGFzcz0ibWFwLW5hbWUiIHg9IjMwMCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5NaW5pc3RyeSBTdGVwczwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJENCIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjUxOCIgY3k9IjI1NiIgcj0iNTgiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSI1MTgiIHk9IjI1MSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RDQ8L3RleHQ+CiAgICA8dGV4dCBjbGFzcz0ibWFwLW5hbWUiIHg9IjUxOCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5MZWRnZXIgUm93PC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ1IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNjkwIiBjeT0iMjYyIiByPSI2MCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjY5MCIgeT0iMjU3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5ENTwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNjkwIiB5PSIyODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPldUQyBXYXJkPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ2IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNDIwIiBjeT0iNDA0IiByPSI2MiIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjQyMCIgeT0iMzk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5ENjwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNDIwIiB5PSI0MjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlN1bnNwYW48L3RleHQ+CiAgPC9nPgoKICA8ZyBjbGFzcz0iZGlzdHJpY3Qtbm9kZSIgZGF0YS1kaXN0cmljdC1pZD0iRDciIGZpbHRlcj0idXJsKCNzb2Z0LWdsb3cpIj4KICAgIDxjaXJjbGUgY2xhc3M9ImRpc3RyaWN0LWNvcmUiIGN4PSIyODAiIGN5PSI1NTIiIHI9IjYyIiAvPgogICAgPHRleHQgY2xhc3M9Im1hcC1sYWJlbCIgeD0iMjgwIiB5PSI1NDciIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ3PC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSIyODAiIHk9IjU3NCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+R3JleXdha2UgRG9ja3M8L3RleHQ+CiAgPC9nPgoKICA8ZyBjbGFzcz0iZGlzdHJpY3Qtbm9kZSIgZGF0YS1kaXN0cmljdC1pZD0iRDgiIGZpbHRlcj0idXJsKCNzb2Z0LWdsb3cpIj4KICAgIDxjaXJjbGUgY2xhc3M9ImRpc3RyaWN0LWNvcmUiIGN4PSI1NjYiIGN5PSI1NTQiIHI9IjY4IiAvPgogICAgPHRleHQgY2xhc3M9Im1hcC1sYWJlbCIgeD0iNTY2IiB5PSI1NDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ4PC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSI1NjYiIHk9IjU3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U2FsdHdvcmtzIFJlYWNoPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ5IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNzg0IiBjeT0iNDkyIiByPSI2NCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9Ijc4NCIgeT0iNDg3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EOTwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNzg0IiB5PSI1MTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJyZWFrd2F0ZXIgRnJpbmdlPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlMxIj4KICAgIDxwb2x5Z29uIHBvaW50cz0iNDIwLDMxOCA0MzIsMzMwIDQyMCwzNDIgNDA4LDMzMCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI0MjAiIHk9IjMzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UzE8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMiI+CiAgICA8cG9seWdvbiBwb2ludHM9IjY5MCwxODQgNzAyLDE5NiA2OTAsMjA4IDY3OCwxOTYiIC8+CiAgICA8dGV4dCBjbGFzcz0ic2l0ZS1pZCIgeD0iNjkwIiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlMyPC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzMiPgogICAgPHBvbHlnb24gcG9pbnRzPSI1NjQsMjA2IDU3NiwyMTggNTY0LDIzMCA1NTIsMjE4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjU2NCIgeT0iMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMzwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM0Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iNjI0LDU5OCA2MzYsNjEwIDYyNCw2MjIgNjEyLDYxMCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI2MjQiIHk9IjYxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UzQ8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTNSI+CiAgICA8cG9seWdvbiBwb2ludHM9IjI1MCwxOTYgMjYyLDIwOCAyNTAsMjIwIDIzOCwyMDgiIC8+CiAgICA8dGV4dCBjbGFzcz0ic2l0ZS1pZCIgeD0iMjUwIiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM1PC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzYiPgogICAgPHBvbHlnb24gcG9pbnRzPSIyMTQsNTMwIDIyNiw1NDIgMjE0LDU1NCAyMDIsNTQyIiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjIxNCIgeT0iNTQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TNjwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM3Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iNTAwLDYwIDUxMiw3MiA1MDAsODQgNDg4LDcyIiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjUwMCIgeT0iNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM3PC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzgiPgogICAgPHBvbHlnb24gcG9pbnRzPSI4NTQsNTM2IDg2Niw1NDggODU0LDU2MCA4NDIsNTQ4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9Ijg1NCIgeT0iNTUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TODwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM5Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iODIyLDQzOCA4MzQsNDUwIDgyMiw0NjIgODEwLDQ1MCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI4MjIiIHk9IjQ1NCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Uzk8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTAiPgogICAgPHBvbHlnb24gcG9pbnRzPSI0NTYsMjEyIDQ2OCwyMjQgNDU2LDIzNiA0NDQsMjI0IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjQ1NiIgeT0iMjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTA8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTEiPgogICAgPHBvbHlnb24gcG9pbnRzPSI1MjAsMTgyIDUzMiwxOTQgNTIwLDIwNiA1MDgsMTk0IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjUyMCIgeT0iMTk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTE8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTIiPgogICAgPHBvbHlnb24gcG9pbnRzPSIzNDYsNTk2IDM1OCw2MDggMzQ2LDYyMCAzMzQsNjA4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjM0NiIgeT0iNjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTI8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTMiPgogICAgPHBvbHlnb24gcG9pbnRzPSI3NDIsNTg0IDc1NCw1OTYgNzQyLDYwOCA3MzAsNTk2IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9Ijc0MiIgeT0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTM8L3RleHQ+CiAgPC9nPgo8L3N2Zz4K" alt="Apsley district network" /></p>
+<p>Apsley should be read as a point-crawl city rather than a
+street-by-street tactical grid. The districts are the meaningful nodes
+of action. When you give orders, you should usually think in terms of
+districts, major sites, and the routes connecting them, not individual
+alleys or building-by-building movement.</p>
+<p>The city breaks down into three broad layers:</p>
+<ul>
+<li>upper city: Crown Terrace (<code>D1</code>), Embassy Hill
+(<code>D2</code>), Ministry Steps (<code>D3</code>)</li>
+<li>commercial and transit hinge: Ledger Row (<code>D4</code>), WTC Ward
+(<code>D5</code>), Sunspan (<code>D6</code>)</li>
+<li>lower harbor and industrial rim: Greywake Docks (<code>D7</code>),
+Saltworks Reach (<code>D8</code>), Breakwater Fringe
+(<code>D9</code>)</li>
+</ul>
+<p>The most important movement truth is simple: no district stands
+alone. Sunspan is the hinge between upper and lower city. Ledger Row and
+WTC Ward shape the commercial center. Saltworks and Breakwater matter
+because they connect unrest, freight, customs, and maritime access. If
+you control movement between nodes, you control tempo. If you lose
+tempo, even strong districts can begin reacting instead of
+governing.</p>
+<h3 id="current-crisis-indicators-inside-apsley">Current Crisis
+Indicators Inside Apsley</h3>
+<ul>
+<li>Dockside frustration is real and increasingly organized, especially
+where labor, freight, and anti-corporate anger meet.</li>
+<li>Wolgari influence is politically corrosive even when it keeps
+systems functioning.</li>
+<li>Elite confidence is shallower than it looks. A sudden disruption to
+transit, customs, or public order could turn anxiety into visible panic
+quickly.</li>
+<li>Foreign powers are watching the island more closely than usual, even
+when they appear quiet.</li>
+<li>The Static continues to degrade long-range magical certainty, making
+message control, delay, and interpretation more important than
+usual.</li>
+</ul>
+<p>Planning Week begins before open crisis, but not before pressure. You
+should assume hostile positioning is already underway somewhere around
+you.</p>
+<h2 id="political-landscape">Political Landscape</h2>
+<p>The commonwealth is being squeezed by domestic grievance, foreign
+pressure, and the humiliating fact that some of its most important
+systems are entangled with outside capital.</p>
+<h3 id="cabinet-and-institutional-competition">Cabinet and Institutional
+Competition</h3>
+<p>Your government is not a unitary instrument. It is a coalition of
+offices, habits, and interests with different ideas about what must be
+saved first.</p>
+<ul>
+<li>The Ministry of Interior and Civic Order wants the city governable
+before it is admirable.</li>
+<li>Harbor and channel authorities want the port functioning before the
+ministries congratulate themselves on legality.</li>
+<li>Courts and charter-minded figures care whether emergency action
+leaves behind a recognizable constitution.</li>
+<li>Merchant-house pressure is unofficial but real. Old families do not
+need to hold office in order to shape what is considered feasible.</li>
+</ul>
+<p>Your cabinet&#39;s central split is elite stability versus popular
+reform. Some figures believe CHH survives by showing strength,
+continuity, and calm to the upper terraces and foreign partners. Others
+believe that if the state cannot demonstrate visible fairness to the
+lower city, every future show of strength will look like class
+protection rather than public order.</p>
+<h3 id="foreign-relations-posture">Foreign Relations Posture</h3>
+<p>You should treat the major external actors as follows:</p>
+<ul>
+<li>Guilded Nations: necessary external shield, but never a charitable
+one. They will help more readily if formally invited, and that help will
+come with leverage.</li>
+<li>Wolgari / WTC: essential economic actor and constant sovereignty
+problem. Their money stabilizes Apsley. Their immunity poisons public
+trust.</li>
+<li>Iron Bash: immediate military danger if the island appears weak,
+divided, or politically isolated.</li>
+<li>Beccin Empire: distant, contemptuous, and difficult to read
+directly. Even when absent, it should be assumed to be active through
+deniable means.</li>
+</ul>
+<h2 id="your-instruments-of-power">Your Instruments of Power</h2>
+<p>You do not command every corner of Apsley equally, but you do possess
+a serious state apparatus on Day 1.</p>
+<h3 id="district-control-and-state-reach">District Control and State
+Reach</h3>
+<ul>
+<li>Strong control: Crown Terrace (<code>D1</code>), Embassy Hill
+(<code>D2</code>), Ministry Steps (<code>D3</code>)</li>
+<li>Strong but fragile hinge: Sunspan (<code>D6</code>)</li>
+<li>Workable reach: Ledger Row (<code>D4</code>), Saltworks Reach
+(<code>D8</code>)</li>
+<li>Weak control: Greywake Docks (<code>D7</code>), Breakwater Fringe
+(<code>D9</code>)</li>
+<li>Politically compromised ground: WTC Ward (<code>D5</code>)</li>
+</ul>
+<p>In practice, this means the commonwealth governs confidently in the
+upper city, governs conditionally in the transit and commercial spine,
+and governs by negotiation, habit, and selective force in the lower
+harbor.</p>
+<h3 id="state-assets-available-at-the-opening-of-planning-week">State
+Assets Available at the Opening of Planning Week</h3>
+<ul>
+<li>First Stair Constables: your most reliable urban order formation,
+centered at Constabulary Hall in Ministry Steps (<code>D3</code>)</li>
+<li>Sunspan Cordon Unit: checkpoint and transit-control force positioned
+around the Grand Bridge in Sunspan (<code>D6</code>)</li>
+<li>Registry Ring: permit, manifest, and paper-control apparatus
+operating through the ministry-commercial seam in
+<code>D3-D4</code></li>
+<li>Rooke Channel: diplomatic and signal access tied to Embassy Hill
+(<code>D2</code>)</li>
+<li>Harrow Port Reserve: lower-harbor intervention force capable of hard
+action in Saltworks Reach (<code>D8</code>)</li>
+</ul>
+<h3 id="what-you-can-move-on-day-1">What You Can Move on Day 1</h3>
+<p>On the first day of Planning Week, you can credibly:</p>
+<ul>
+<li>reassign patrol emphasis and checkpoint scrutiny</li>
+<li>harden or soften manifest review and permit scrutiny</li>
+<li>begin quiet investigations or political audits</li>
+<li>shape whether the state speaks in the language of reassurance,
+warning, or concealed readiness</li>
+<li>pressure Wolgari quietly or publicly</li>
+<li>use diplomatic channels to prepare outside support, delay it, or
+reshape its terms</li>
+<li>position key ministers and commanders for a more coherent crisis
+response</li>
+</ul>
+<h2 id="key-figures">Key Figures</h2>
+<p>These are the most important senior figures around you at the
+beginning of Planning Week.</p>
+<h3 id="caldus-vane-minister-of-interior-and-civic-order">Caldus Vane,
+Minister of Interior and Civic Order</h3>
+<p>Caldus Vane is the senior cabinet voice for administrative
+continuity, ministerial discipline, and the confidence of the upper
+terraces. In public he appears measured, lawful, and composed. Within
+government he is one of the most consistent defenders of the idea that
+the state survives by looking orderly first and flexible second.</p>
+<p>At the beginning of Planning Week, he is one of the clearest anchors
+available to the administrative core. If the ministries continue to
+speak in one voice, much of the city will still believe the state is
+real.</p>
+<h3 id="olya-sorn-commissioner-of-the-first-stair-constabulary">Olya
+Sorn, Commissioner of the First Stair Constabulary</h3>
+<p>Olya Sorn is the public face of disciplined internal order in Apsley.
+She is respected because she understands the difference between using
+force and displaying it, and because the First Stair Constabulary still
+carries a reputation for competence under her direction.</p>
+<p>If the city begins to slip, she is one of the few figures capable of
+restoring confidence without immediately making the government look
+hysterical. Her presence signals professional continuity rather than
+political theater.</p>
+<h3 id="miren-vale-registrar-of-the-common-seal">Miren Vale, Registrar
+of the Common Seal</h3>
+<p>Miren Vale sits at the quiet heart of the state: records, permits,
+identity papers, registry flow, and the legal proof that a decision
+happened when the government says it did. She is not a public orator,
+but in a city like Apsley paper often becomes reality before force
+does.</p>
+<p>The commonwealth will need clean records, credible manifests, and
+confidence in its own administrative memory if pressure begins turning
+rumor into governance failure.</p>
+<h3 id="septima-rooke-external-signals-envoy">Septima Rooke, External
+Signals Envoy</h3>
+<p>Septima Rooke is the government&#39;s most important channel to formal
+reassurance, foreign interpretation, and external posture. She
+understands how quickly a badly phrased request can become dependency,
+and how easily silence can be mistaken for weakness.</p>
+<p>If outside actors begin testing CHH resolve, she will shape the
+language through which the commonwealth asks for patience, deterrence,
+or support.</p>
+<h3 id="iven-harrow-major-of-the-harbor-reserve">Iven Harrow, Major of
+the Harbor Reserve</h3>
+<p>Iven Harrow commands one of the most immediately forceful instruments
+available to the state in the lower harbor. He is identified with hard
+intervention, visible resolve, and the belief that hesitation in the
+docks invites disrespect everywhere else.</p>
+<p>The harbor districts may require a faster response than the upper
+ministries are comfortable authorizing. Whenever the state needs to show
+that it still has teeth below the terraces, Harrow becomes politically
+relevant.</p>
+<h3 id="lucera-bellido-president-of-the-court-of-steps">Lucera Bellido,
+President of the Court of Steps</h3>
+<p>Lucera Bellido is one of the clearest living symbols of charter
+legitimacy inside the commonwealth. She is associated with
+constitutional restraint, legal memory, and the argument that CHH ceases
+to be itself if emergency power becomes habit.</p>
+<p>Every serious state action taken under stress will be judged not only
+for effectiveness, but for whether it still looks like the act of a
+constitutional government.</p>
+<h3 id="toma-vellor-secretary-for-harbor-and-channel-defense">Toma
+Vellor, Secretary for Harbor and Channel Defense</h3>
+<p>Toma Vellor speaks for the harbor, the channel, and the hard maritime
+arithmetic of island survival. He is less interested in whether the city
+feels calm than in whether the routes, convoys, and defensive posture
+remain usable when pressure sharpens.</p>
+<p>Apsley&#39;s politics can deteriorate into a harbor emergency much faster
+than upper-city officials like to admit. If the commonwealth loses tempo
+at sea, many inland political choices become drastically narrower.</p>
+<h2 id="immediate-strategic-problems">Immediate Strategic Problems</h2>
+<p>Your opening problems are already visible, even if the public crisis
+has not yet broken.</p>
+<ul>
+<li>Sunspan is the city&#39;s legitimacy hinge. If transit control becomes
+visibly coercive, every later action will be read through that
+lens.</li>
+<li>Wolgari keeps too much of Apsley functioning while being too
+publicly immune to local law.</li>
+<li>The lower city has real grievances and enough organization to
+convert mood into disruption.</li>
+<li>Merchant houses want continuity, but many will support only the
+version of continuity that protects their own exposure.</li>
+<li>Your cabinet does not agree on what the first sacrifice should be if
+stability and reform become incompatible.</li>
+<li>Foreign powers do not need to invade openly in order to profit from
+a weaker commonwealth.</li>
+</ul>
+<p>You should assume the first visible crisis, whenever it comes, will
+test transit, public confidence, and the state&#39;s relationship with the
+lower harbor simultaneously.</p>
+<h2 id="objectives">Objectives</h2>
+<h3 id="planning-week-objectives">Planning Week Objectives</h3>
+<ul>
+<li>tighten the coherence of the state before the city is forced into
+public crisis</li>
+<li>decide where you will show visible strength and where you will
+conserve legitimacy</li>
+<li>prepare a foreign-relations posture that protects sovereignty
+instead of quietly surrendering it</li>
+<li>identify which cabinet voices you intend to empower first when
+events accelerate</li>
+</ul>
+<h3 id="campaign-objectives">Campaign Objectives</h3>
+<ul>
+<li>keep the commonwealth functional through the crisis</li>
+<li>preserve enough legitimacy that CHH can seek help without ceasing to
+look sovereign</li>
+<li>prevent Apsley from becoming the pretext for invasion, occupation,
+or foreign custodianship</li>
+</ul>
+<h2 id="submitting-daily-plans">Submitting Daily Plans</h2>
+<p>Each day, send a message that tells me what Kristina is trying to
+accomplish and how she intends to use the state to do it. You do not
+need to use a rigid template, but useful daily plans usually
+include:</p>
+<ul>
+<li>your top priorities for that day</li>
+<li>which offices, units, or named figures you are leaning on</li>
+<li>which districts, sites, or institutions you are focusing on</li>
+<li>any diplomatic outreach, political messaging, or public posture you
+want to establish</li>
+<li>any private instructions, investigations, or contingency measures
+you are setting in motion</li>
+<li>any red lines or outcomes you are specifically trying to avoid</li>
+</ul>
+<p>Concise is fine. Clear intent matters more than length.</p>
+<h2 id="planning-week-priorities">Planning Week Priorities</h2>
+<p>Use Day 1 to answer the following questions for yourself:</p>
+<ol type="1">
+<li>Which parts of the city do you intend to make visibly
+state-controlled before the crisis arrives?</li>
+<li>How much friction are you willing to create at Sunspan and in the
+customs chain before it begins to look like panic?</li>
+<li>What is your working posture toward Wolgari: cooperation,
+discipline, leverage, or containment?</li>
+<li>Which cabinet figures need to feel empowered immediately, and which
+need to be watched or boxed in?</li>
+<li>What do you want the Guilded Nations to believe about CHH readiness
+at the start of Planning Week?</li>
+<li>If Apsley suffers one major public disruption in the next several
+days, what do you most need the state to be able to do on the first
+response?</li>
+</ol>
+  </main>
+</body>
+</html>

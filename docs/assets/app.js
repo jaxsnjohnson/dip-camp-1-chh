@@ -832,17 +832,21 @@ function renderPlayerCard(player, compact) {
       <ul class="compact-list">
         <li><strong>Strong ground:</strong> ${player.strong_districts.map((districtId) => `<code>${districtId}</code>`).join(", ")}</li>
         <li><strong>Risky ground:</strong> ${player.risky_districts.map((districtId) => `<code>${districtId}</code>`).join(", ")}</li>
+        <li><strong>Faultline:</strong> ${escapeHtml(player.cabinet_faultline || "No cabinet faultline mirrored.")}</li>
         ${
           compact
             ? ""
             : `<li><strong>Trust:</strong> ${escapeHtml(player.trust_npcs.join(", "))}</li>
-               <li><strong>Suspect:</strong> ${escapeHtml(player.suspect_npcs.join(", "))}</li>`
+               <li><strong>Suspect:</strong> ${escapeHtml(player.suspect_npcs.join(", "))}</li>
+               <li><strong>Inner circle:</strong> ${escapeHtml(player.inner_circle_style || "No summary mirrored.")}</li>
+               <li><strong>Notable:</strong> ${escapeHtml((player.notable_figures || []).join(", "))}</li>`
         }
       </ul>
       <div class="card-footer">
         ${entityButton("player", player.id, "Open", "players")}
         ${entityButton("faction", factionIdForPlayer(player.id), "Faction", "factions")}
         ${sourceLink(player.source_path)}
+        ${player.inner_circle_path ? sourceLink(player.inner_circle_path, "Cabinet") : ""}
       </div>
     </article>
   `;
@@ -862,16 +866,19 @@ function renderFactionCard(faction, compact) {
       <ul class="compact-list">
         <li><strong>Priority sites:</strong> ${faction.priority_sites.map((siteId) => `<code>${siteId}</code>`).join(", ")}</li>
         <li><strong>Assets:</strong> ${faction.active_assets.map((assetId) => `<code>${assetId}</code>`).join(", ")}</li>
+        <li><strong>Faultline:</strong> ${escapeHtml(faction.cabinet_faultline || "No leadership faultline mirrored.")}</li>
         ${
           compact
             ? ""
-            : `<li><strong>Active ops:</strong> ${escapeHtml(faction.active_operations.join(" | "))}</li>
+            : `<li><strong>Leadership:</strong> ${escapeHtml(faction.leadership_summary || "No summary mirrored.")}</li>
+               <li><strong>Active ops:</strong> ${escapeHtml(faction.active_operations.join(" | "))}</li>
                <li><strong>Escalation:</strong> ${escapeHtml(faction.escalation_pressures.join(" | "))}</li>`
         }
       </ul>
       <div class="card-footer">
         ${entityButton("faction", faction.id, "Open", "factions")}
         ${sourceLink(faction.source_path)}
+        ${faction.leadership_path ? sourceLink(faction.leadership_path, "Leadership") : ""}
       </div>
     </article>
   `;
@@ -1181,6 +1188,26 @@ function renderPlayerDrawer(player) {
         `
       ),
       renderDrawerSection(
+        "Inner Circle",
+        `
+          <p><strong>Style:</strong> ${escapeHtml(player.inner_circle_style || "No summary mirrored.")}</p>
+          <p><strong>Faultline:</strong> ${escapeHtml(player.cabinet_faultline || "No cabinet faultline mirrored.")}</p>
+          ${
+            player.cabinet_members && player.cabinet_members.length
+              ? `<ul class="detail-list">${player.cabinet_members
+                  .map(
+                    (member) =>
+                      `<li><strong>${escapeHtml(member.name)}</strong> (${escapeHtml(member.seat)}) · ${escapeHtml(
+                        member.core_agenda
+                      )}</li>`
+                  )
+                  .join("")}</ul>`
+              : "<p>No cabinet roster mirrored.</p>"
+          }
+          ${player.inner_circle_path ? sourceLink(player.inner_circle_path, "Open cabinet doc") : ""}
+        `
+      ),
+      renderDrawerSection(
         "Opening Moves",
         `<ul class="detail-list">${player.opening_moves.map((move) => `<li>${escapeHtml(move)}</li>`).join("")}</ul>`
       ),
@@ -1202,6 +1229,15 @@ function renderFactionDrawer(faction) {
       renderDrawerSection(
         "Operational Ground",
         faction.primary_districts.map((districtId) => entityButton("district", districtId, districtId, "map")).join(" ")
+      ),
+      renderDrawerSection(
+        "Leadership Read",
+        `
+          <p><strong>Summary:</strong> ${escapeHtml(faction.leadership_summary || "No leadership summary mirrored.")}</p>
+          <p><strong>Faultline:</strong> ${escapeHtml(faction.cabinet_faultline || "No leadership faultline mirrored.")}</p>
+          <p><strong>Notable figures:</strong> ${escapeHtml((faction.notable_figures || []).join(", "))}</p>
+          ${faction.leadership_path ? sourceLink(faction.leadership_path, "Open leadership doc") : ""}
+        `
       ),
       renderDrawerSection(
         "Priority Sites",
@@ -1646,17 +1682,29 @@ function buildSearchGroups(query) {
     const haystack = [
       player.name,
       player.role,
+      player.inner_circle_style || "",
+      player.cabinet_faultline || "",
       ...player.strong_districts,
       ...player.risky_districts,
       ...player.trust_npcs,
       ...player.suspect_npcs,
-      ...player.opening_moves
+      ...player.opening_moves,
+      ...(player.notable_figures || []),
+      ...((player.cabinet_members || []).flatMap((member) => [
+        member.name,
+        member.seat,
+        member.public_role,
+        member.core_agenda,
+        member.faultline,
+        ...(member.arenas || []),
+        member.pressure_point
+      ]))
     ].join(" ");
     if (includes(haystack)) {
       push("Players", {
         group: "Player",
         title: `${player.name} · ${player.role}`,
-        summary: player.opening_moves[0],
+        summary: player.cabinet_faultline || player.opening_moves[0],
         action: entityButton("player", player.id, "Open", "players")
       });
     }
@@ -1665,6 +1713,9 @@ function buildSearchGroups(query) {
   app.data.factions.forEach((faction) => {
     const haystack = [
       faction.name,
+      faction.leadership_summary || "",
+      faction.cabinet_faultline || "",
+      ...(faction.notable_figures || []),
       ...faction.primary_districts,
       ...faction.priority_sites,
       ...faction.active_assets,
@@ -1675,7 +1726,7 @@ function buildSearchGroups(query) {
       push("Factions", {
         group: "Faction",
         title: faction.name,
-        summary: faction.active_operations[0],
+        summary: faction.leadership_summary || faction.active_operations[0],
         action: entityButton("faction", faction.id, "Open", "factions")
       });
     }

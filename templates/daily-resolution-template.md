@@ -1,60 +1,89 @@
-# Daily Resolution Template
+# Master Daily Control Sheet Template
 
 - Status: active
 - Owner: dm
-- Last Updated: 80 BEC, Prelude Week / 2026-03-21
+- Last Updated: 80 BEC, Prelude Week / 2026-03-22
 
 ## Date
 - In-world:
 - Real-world:
 - Static:
 
-## Scene Scope
-- Districts touched:
-- Sites touched:
-- Assets touched:
-
-## Submitted Orders
+## Player Order Summary
 - Kristina:
 - Jamie:
 - Scott:
 - Tyler:
 - Zavi:
 
-## Collisions
-- 
-
-## Advantage Factors
-- Position:
-- Cover:
+## Scene Buckets
+### Bucket `B1`
+- Districts / sites / assets touched:
+- Direct actors:
+- Indirect actors:
+- Locality tiers:
 - Local support:
-- Tempo:
-- Preparedness:
+- Route condition:
+- Visibility:
+- Rumor pressure:
+- Likely witnesses:
+- Resolution result:
 
-## Resolution Notes
+## Direct Collisions
 - 
 
-## Outcome Tier
-- Clean success / costly success / mixed result / setback / blowback:
+## Flashpoint Pressure Summary
+- Transit catastrophe:
+- Dock / labor flashpoint:
+- Corporate / archive breach:
+- Foreign / maritime escalation:
 
-## Tracker Changes
-- Global tension:
-- Civil unrest / legitimacy:
+## Global Trackers
+- Global tension / war clock:
+- CHH legitimacy / civil unrest:
 - Infrastructure disruption:
 - Foreign intervention posture:
 - WTC extraction readiness:
 - Beccin sabotage progress:
-- Iron Bash invasion readiness:
+- Iron Bash / Nivus invasion readiness:
+- Exposure: Kristina / Jamie / Scott / Tyler / Zavi:
 
-## Intel Packets to Send
-- 
+## District Tracker Grid
+| District | Unrest | Security | Route Integrity | Narrative Control | Notes |
+| --- | --- | --- | --- | --- | --- |
+| `D1` |  |  |  |  |  |
+| `D2` |  |  |  |  |  |
+| `D3` |  |  |  |  |  |
+| `D4` |  |  |  |  |  |
+| `D5` |  |  |  |  |  |
+| `D6` |  |  |  |  |  |
+| `D7` |  |  |  |  |  |
+| `D8` |  |  |  |  |  |
+| `D9` |  |  |  |  |  |
 
-## Communication Bands
+## Active Rumor Ledger
+| Rumor ID | Origin Bucket | Stage | Districts | Blamed Cause | Emotional Direction | Audiences | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |
+
+## NPC Report Queue
+| Source | Motive | Relationship | Fear / Glory | Truthfulness Result | Confidence | Likely Audience | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |
+
+## Communication Routing Notes
 - Immediate:
 - Same-day:
 - Next-day:
 - Relay:
 - Static:
+
+## Final Briefing Outputs
+- Kristina:
+- Jamie:
+- Scott:
+- Tyler:
+- Zavi:
 
 ## Follow-Up Hooks
 - 

@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Lower Harbor Movement Brief</title>
+  <style>
+@page {
+margin: 0.8in 0.75in 0.9in;
+}
+html {
+font-size: 16px;
+background: #ece7df;
+}
+body.player-packet {
+margin: 0;
+color: #1f1a16;
+background: #ece7df;
+font-family: "EB Garamond", Baskerville, Palatino, Georgia, serif;
+line-height: 1.38;
+text-rendering: optimizeLegibility;
+}
+.packet-shell {
+width: min(8.5in, calc(100% - 2rem));
+margin: 1.25rem auto;
+padding: 0.85in 0.8in 1in;
+background: #fffdfa;
+box-shadow: 0 10px 30px rgba(32, 24, 18, 0.12);
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+li,
+blockquote,
+table {
+margin-top: 0;
+}
+h1 {
+margin-bottom: 0.45rem;
+font-size: 1.9rem;
+font-weight: 600;
+letter-spacing: 0.01em;
+line-height: 1.05;
+}
+h2 {
+margin-top: 1.5rem;
+margin-bottom: 0.35rem;
+padding-top: 0.55rem;
+border-top: 1px solid #c6b9a6;
+font-size: 1.18rem;
+font-weight: 600;
+letter-spacing: 0.025em;
+page-break-after: avoid;
+break-after: avoid-page;
+}
+h3 {
+margin-top: 0.95rem;
+margin-bottom: 0.2rem;
+font-size: 1rem;
+font-weight: 600;
+page-break-after: avoid;
+break-after: avoid-page;
+}
+p,
+ul,
+ol {
+margin-bottom: 0.62rem;
+}
+p {
+text-indent: 1.35rem;
+}
+h1 + ul + p,
+li > p,
+.packet-footer p,
+p.classification-rule,
+p.memo-line,
+.classification-block p,
+.memo-meta p,
+.annex-divider p,
+p > img:only-child,
+.packet-shell > p:first-of-type {
+text-indent: 0;
+}
+ul,
+ol {
+padding-left: 1.2rem;
+}
+li + li {
+margin-top: 0.12rem;
+}
+code {
+font-size: 0.88em;
+font-family: "SF Mono", Menlo, Monaco, Consolas, monospace;
+color: #3e3122;
+background: rgba(122, 97, 61, 0.08);
+padding: 0.02rem 0.18rem;
+border-radius: 0.14rem;
+}
+strong {
+font-weight: 700;
+}
+em {
+font-style: italic;
+}
+hr {
+border: 0;
+border-top: 1px solid #c6b9a6;
+margin: 1rem 0;
+}
+h1 + ul {
+list-style: none;
+padding: 0;
+margin: 0 0 1rem;
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 0.22rem 0.75rem;
+font-size: 0.86rem;
+color: #4b3b2b;
+}
+h1 + ul li {
+margin: 0;
+}
+h1 + ul li::before {
+content: "";
+}
+h1 + ul + p {
+margin-bottom: 1rem;
+font-size: 0.95rem;
+color: #4c4138;
+font-style: italic;
+}
+.packet-shell > p:first-of-type {
+color: #4c4138;
+}
+ol {
+padding-left: 1.35rem;
+}
+blockquote {
+margin: 0.8rem 0;
+padding-left: 0.9rem;
+border-left: 3px solid #c6b9a6;
+color: #4f4339;
+}
+.classification-block,
+.memo-meta,
+.annex-divider {
+margin: 0 0 1rem;
+padding: 0.45rem 0.6rem 0.5rem;
+border: 1px solid #b9ab95;
+background: #f6f1e8;
+}
+.classification-block {
+border-top: 3px double #88735b;
+border-bottom: 3px double #88735b;
+}
+.classification-block p,
+.memo-meta p,
+.annex-divider p {
+margin-bottom: 0.25rem;
+}
+.classification-block p:last-child,
+.memo-meta p:last-child,
+.annex-divider p:last-child {
+margin-bottom: 0;
+}
+.classification-label,
+.memo-label,
+.annex-label {
+font-variant: small-caps;
+letter-spacing: 0.06em;
+font-weight: 700;
+color: #4a3524;
+}
+.classification-rule {
+font-size: 0.93rem;
+color: #4d4032;
+}
+.memo-meta {
+font-size: 0.94rem;
+background: #faf6ef;
+}
+.memo-meta + p,
+.annex-divider + p {
+text-indent: 0;
+}
+.memo-line,
+.classification-rule {
+font-size: 0.94rem;
+}
+.memo-line strong,
+.classification-rule strong {
+font-variant: small-caps;
+letter-spacing: 0.05em;
+}
+.annex-divider {
+margin-top: 1.3rem;
+background: #f2ece2;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+margin-bottom: 0.85rem;
+font-size: 0.96rem;
+}
+img,
+svg {
+display: block;
+max-width: 100%;
+height: auto;
+}
+p > img:only-child {
+margin: 0.55rem auto 0.85rem;
+padding: 0.35rem;
+border: 1px solid #d8ccb8;
+background: #fcfaf6;
+}
+th,
+td {
+padding: 0.3rem 0.35rem;
+border-bottom: 1px solid #ddd1bf;
+text-align: left;
+vertical-align: top;
+}
+thead th {
+font-weight: 700;
+border-bottom: 1px solid #bcae98;
+}
+ul,
+ol,
+table,
+blockquote {
+break-inside: avoid-page;
+}
+.packet-footer {
+margin-top: 1.3rem;
+padding-top: 0.45rem;
+border-top: 1px solid #d9ccb8;
+font-size: 0.76rem;
+color: #5b4d3f;
+}
+@media screen {
+body.player-packet {
+padding: 1rem 0;
+}
+}
+@media print {
+html,
+body.player-packet {
+background: #ffffff;
+}
+.packet-shell {
+width: auto;
+margin: 0;
+padding: 0;
+box-shadow: none;
+background: #ffffff;
+}
+a {
+color: inherit;
+text-decoration: none;
+}
+p > img:only-child {
+border: 1px solid #d3c7b5;
+background: #ffffff;
+}
+}
+</style>
+</head>
+<body class="player-packet">
+  <main class="packet-shell">
+<h1 id="lower-harbor-movement-brief">Lower Harbor Movement Brief</h1>
+<ul>
+<li>Status: active</li>
+<li>Owner: player-facing</li>
+<li>Last Updated: 80 BEC, Prelude Week, Day 1 / 2026-03-22</li>
+</ul>
+<p>Assembled from trusted committee copies, dockside notes, and
+safehouse summaries. Circulate by hand only.</p>
+<h2 id="movement-brief">Movement Brief</h2>
+<p>You are Mira Solven, a block captain and lower-city organizer trying
+to turn a rigged commonwealth into a place the powerful can no longer
+govern from balconies, ministries, and counting houses. You are not
+starting with an army and you are not the sole voice in the movement.
+You are starting with neighborhoods, committees, rumor lines, supply
+caches, strike muscle, and the stubborn belief that the city beneath the
+city does not have to stay obedient forever.</p>
+<p>This packet is not a polished state file. It is a working brief
+assembled by people who agree on the old order more than they agree on
+the future. During Prelude Week your task is to decide which methods the
+movement will privilege first, which voices will get to shape it, and
+what kind of rupture you are actually trying to build before the public
+crisis gives everyone else their excuse to move.</p>
+<h2 id="how-play-works">How Play Works</h2>
+<p>This campaign is run as an asynchronous play-by-post political and
+espionage game.</p>
+<ul>
+<li>You will send one substantial message each day during active
+play.</li>
+<li>Prelude Week is a preparation phase. Use it to place people, deepen
+rumor lines, test loyalties, bury supplies, and decide how visible or
+disciplined the movement will be when pressure spikes.</li>
+<li>Once the public crisis begins, one real day will equal one in-game
+day.</li>
+<li>You may issue orders about agitation, strikes, shelter, smuggling,
+sabotage, propaganda, coalition politics, negotiations, reprisals, and
+public narrative. You are not limited to riots.</li>
+<li>I will adjudicate state reaction, foreign interference, rumor, fear,
+timing, limited information, and the actions of other factions behind
+the screen.</li>
+<li>You will receive briefings based on what your people could plausibly
+know. Sometimes that will be sharp. Sometimes it will be wrong, late, or
+filtered by rumor.</li>
+<li>Not every order will resolve cleanly. Panic, betrayal, missed
+timing, divided priorities, and half-truths are part of play.</li>
+<li>If you miss a day, tell me if possible. If no orders arrive, I may
+hold your current posture, let your existing committee line continue, or
+briefly pause to preserve continuity.</li>
+</ul>
+<p>Tone expectations:</p>
+<ul>
+<li>Play seriously and politically.</li>
+<li>What people believe happened matters almost as much as what actually
+happened.</li>
+<li>Character death is possible but uncommon. More likely dangers are
+arrests, splits, betrayals, political irrelevance, and letting someone
+else use your anger for their war.</li>
+<li>The movement can survive mistakes, but it may not survive becoming
+the wrong kind of movement.</li>
+</ul>
+<h2 id="who-mira-solven-is">Who Mira Solven Is</h2>
+<p>Mira Solven is a lower-city block captain who became useful because
+she could keep frightened people, angry workers, and reckless younger
+radicals in the same room long enough to make an actual plan. She is not
+the oldest voice in Greywake and not the most violent. Her authority
+comes from being present when food runs short, when the constables push
+too hard, and when somebody has to decide whether a neighborhood stands,
+scatters, or bargains.</p>
+<p>She has learned to speak two languages at once: the language of
+people who want dignity, bread, and some proof that the city belongs to
+them, and the language of harder figures who only believe in power once
+it has frightened someone richer than they are. That makes her
+necessary. It also means every plan she makes risks becoming a
+compromise no one fully trusts.</p>
+<p>At the start of Prelude Week, Mira is best understood as a local
+leader with growing reach, not a crowned revolutionary. Whether she
+becomes the center of something wider or gets swallowed by louder
+methods depends on what she chooses to empower first.</p>
+<h2 id="the-city-underneath-the-city">The City Underneath the City</h2>
+<p>The Confederacy of Half Height likes to imagine itself as a lawful
+cliffside miracle. From below, it looks more like a machine that feeds
+on dock labor, warehouse fatigue, customs choke points, and selective
+forgetting. Apsley shines in the upper terraces because the lower city
+absorbs the smoke, bruises, and indignities.</p>
+<p>Greywake Docks (<code>D7</code>), Saltworks Reach (<code>D8</code>),
+and the approaches to Sunspan (<code>D6</code>) are where resentment can
+become leverage. That does not mean the movement lives only there. It
+means the lower city is where the old order is most brittle if enough
+people move at once and with the same story.</p>
+<h3 id="apsley-lower-city-map">Apsley Lower-City Map</h3>
+<p><img role="img" aria-label="Apsley district network" src="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB2aWV3Qm94PSIwIDAgOTgwIDY4MCIKICByb2xlPSJpbWciCiAgYXJpYS1sYWJlbD0iQXBzbGV5IGRpc3RyaWN0IG5ldHdvcmsiCj4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNvZnQtZ2xvdyIgeD0iLTQwJSIgeT0iLTQwJSIgd2lkdGg9IjE4MCUiIGhlaWdodD0iMTgwJSI+CiAgICAgIDxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjgiIHJlc3VsdD0iYmx1ciIgLz4KICAgICAgPGZlTWVyZ2U+CiAgICAgICAgPGZlTWVyZ2VOb2RlIGluPSJibHVyIiAvPgogICAgICAgIDxmZU1lcmdlTm9kZSBpbj0iU291cmNlR3JhcGhpYyIgLz4KICAgICAgPC9mZU1lcmdlPgogICAgPC9maWx0ZXI+CiAgICA8c3R5bGU+CiAgICAgIC5tYXAtY29ubmVjdGlvbiB7CiAgICAgICAgc3Ryb2tlOiByZ2JhKDE5NiwgMTcxLCAxMjIsIDAuMik7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiA0cHg7CiAgICAgIH0KCiAgICAgIC5kaXN0cmljdC1jb3JlIHsKICAgICAgICBzdHJva2U6IHJnYmEoMTk2LCAxNzEsIDEyMiwgMC4yOCk7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiAzcHg7CiAgICAgIH0KCiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJEMSJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzMxNDg1YzsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDIiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICMyZDUyNjY7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQzIl0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjMzQ1NDY5OyB9CiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJENCJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzZiNTYzMjsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDUiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICMyZjM5NDc7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQ2Il0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjNzg2MDMyOyB9CiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJENyJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzM1NjE1NzsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDgiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICM2ZDQ1Mzc7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQ5Il0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjM2M1ZDZhOyB9CgogICAgICAubWFwLWxhYmVsIHsKICAgICAgICBmaWxsOiAjZWRmMWVjOwogICAgICAgIGZvbnQtZmFtaWx5OiAiU0YgTW9ubyIsIE1lbmxvLCBNb25hY28sIENvbnNvbGFzLCBtb25vc3BhY2U7CiAgICAgICAgZm9udC1zaXplOiAxNXB4OwogICAgICAgIGxldHRlci1zcGFjaW5nOiAwLjA4ZW07CiAgICAgICAgdGV4dC10cmFuc2Zvcm06IHVwcGVyY2FzZTsKICAgICAgfQoKICAgICAgLm1hcC1uYW1lIHsKICAgICAgICBmaWxsOiAjYTdiOGJlOwogICAgICAgIGZvbnQtZmFtaWx5OiAiRUIgR2FyYW1vbmQiLCBCYXNrZXJ2aWxsZSwgUGFsYXRpbm8sIEdlb3JnaWEsIHNlcmlmOwogICAgICAgIGZvbnQtc2l6ZTogMThweDsKICAgICAgfQoKICAgICAgLnNpdGUtbWFya2VyIHBvbHlnb24sCiAgICAgIC5zaXRlLW1hcmtlciBjaXJjbGUgewogICAgICAgIGZpbGw6IHJnYmEoMTk2LCAxNzEsIDEyMiwgMC44OCk7CiAgICAgICAgc3Ryb2tlOiByZ2JhKDksIDE5LCAyOSwgMC44NSk7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiAycHg7CiAgICAgIH0KCiAgICAgIC5zaXRlLWlkIHsKICAgICAgICBmaWxsOiAjMDkxMzFkOwogICAgICAgIGZvbnQtZmFtaWx5OiAiU0YgTW9ubyIsIE1lbmxvLCBNb25hY28sIENvbnNvbGFzLCBtb25vc3BhY2U7CiAgICAgICAgZm9udC1zaXplOiAxMXB4OwogICAgICAgIGZvbnQtd2VpZ2h0OiA3MDA7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgoKICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iOTgwIiBoZWlnaHQ9IjY4MCIgcng9IjIwIiBmaWxsPSIjMDkxMzFkIiAvPgoKICA8ZyBjbGFzcz0iY29ubmVjdGlvbnMiPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjIwIiB5MT0iMTAwIiB4Mj0iNDMwIiB5Mj0iMTA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjIwIiB5MT0iMTAwIiB4Mj0iMzAwIiB5Mj0iMjQyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDMwIiB5MT0iMTA0IiB4Mj0iMzAwIiB5Mj0iMjQyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDMwIiB5MT0iMTA0IiB4Mj0iNTE4IiB5Mj0iMjU2IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMzAwIiB5MT0iMjQyIiB4Mj0iNTE4IiB5Mj0iMjU2IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMzAwIiB5MT0iMjQyIiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNjkwIiB5Mj0iMjYyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDIwIiB5MT0iNDA0IiB4Mj0iMjgwIiB5Mj0iNTUyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDIwIiB5MT0iNDA0IiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjgwIiB5MT0iNTUyIiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjgwIiB5MT0iNTUyIiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTY2IiB5MT0iNTU0IiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQxIiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iMjIwIiBjeT0iMTAwIiByPSI1OCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjIyMCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQxPC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSIyMjAiIHk9IjEyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q3Jvd24gVGVycmFjZTwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJEMiIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjQzMCIgY3k9IjEwNCIgcj0iNTQiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSI0MzAiIHk9Ijk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EMjwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNDMwIiB5PSIxMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVtYmFzc3kgSGlsbDwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJEMyIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjMwMCIgY3k9IjI0MiIgcj0iNTgiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSIzMDAiIHk9IjIzNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RDM8L3RleHQ+CiAgICA8dGV4dCBjbGFzcz0ibWFwLW5hbWUiIHg9IjMwMCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5NaW5pc3RyeSBTdGVwczwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJENCIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjUxOCIgY3k9IjI1NiIgcj0iNTgiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSI1MTgiIHk9IjI1MSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RDQ8L3RleHQ+CiAgICA8dGV4dCBjbGFzcz0ibWFwLW5hbWUiIHg9IjUxOCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5MZWRnZXIgUm93PC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ1IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNjkwIiBjeT0iMjYyIiByPSI2MCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjY5MCIgeT0iMjU3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5ENTwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNjkwIiB5PSIyODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPldUQyBXYXJkPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ2IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNDIwIiBjeT0iNDA0IiByPSI2MiIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjQyMCIgeT0iMzk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5ENjwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNDIwIiB5PSI0MjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlN1bnNwYW48L3RleHQ+CiAgPC9nPgoKICA8ZyBjbGFzcz0iZGlzdHJpY3Qtbm9kZSIgZGF0YS1kaXN0cmljdC1pZD0iRDciIGZpbHRlcj0idXJsKCNzb2Z0LWdsb3cpIj4KICAgIDxjaXJjbGUgY2xhc3M9ImRpc3RyaWN0LWNvcmUiIGN4PSIyODAiIGN5PSI1NTIiIHI9IjYyIiAvPgogICAgPHRleHQgY2xhc3M9Im1hcC1sYWJlbCIgeD0iMjgwIiB5PSI1NDciIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ3PC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSIyODAiIHk9IjU3NCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+R3JleXdha2UgRG9ja3M8L3RleHQ+CiAgPC9nPgoKICA8ZyBjbGFzcz0iZGlzdHJpY3Qtbm9kZSIgZGF0YS1kaXN0cmljdC1pZD0iRDgiIGZpbHRlcj0idXJsKCNzb2Z0LWdsb3cpIj4KICAgIDxjaXJjbGUgY2xhc3M9ImRpc3RyaWN0LWNvcmUiIGN4PSI1NjYiIGN5PSI1NTQiIHI9IjY4IiAvPgogICAgPHRleHQgY2xhc3M9Im1hcC1sYWJlbCIgeD0iNTY2IiB5PSI1NDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ4PC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSI1NjYiIHk9IjU3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U2FsdHdvcmtzIFJlYWNoPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ5IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNzg0IiBjeT0iNDkyIiByPSI2NCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9Ijc4NCIgeT0iNDg3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EOTwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNzg0IiB5PSI1MTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJyZWFrd2F0ZXIgRnJpbmdlPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlMxIj4KICAgIDxwb2x5Z29uIHBvaW50cz0iNDIwLDMxOCA0MzIsMzMwIDQyMCwzNDIgNDA4LDMzMCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI0MjAiIHk9IjMzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UzE8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMiI+CiAgICA8cG9seWdvbiBwb2ludHM9IjY5MCwxODQgNzAyLDE5NiA2OTAsMjA4IDY3OCwxOTYiIC8+CiAgICA8dGV4dCBjbGFzcz0ic2l0ZS1pZCIgeD0iNjkwIiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlMyPC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzMiPgogICAgPHBvbHlnb24gcG9pbnRzPSI1NjQsMjA2IDU3NiwyMTggNTY0LDIzMCA1NTIsMjE4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjU2NCIgeT0iMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMzwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM0Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iNjI0LDU5OCA2MzYsNjEwIDYyNCw2MjIgNjEyLDYxMCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI2MjQiIHk9IjYxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UzQ8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTNSI+CiAgICA8cG9seWdvbiBwb2ludHM9IjI1MCwxOTYgMjYyLDIwOCAyNTAsMjIwIDIzOCwyMDgiIC8+CiAgICA8dGV4dCBjbGFzcz0ic2l0ZS1pZCIgeD0iMjUwIiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM1PC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzYiPgogICAgPHBvbHlnb24gcG9pbnRzPSIyMTQsNTMwIDIyNiw1NDIgMjE0LDU1NCAyMDIsNTQyIiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjIxNCIgeT0iNTQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TNjwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM3Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iNTAwLDYwIDUxMiw3MiA1MDAsODQgNDg4LDcyIiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjUwMCIgeT0iNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM3PC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzgiPgogICAgPHBvbHlnb24gcG9pbnRzPSI4NTQsNTM2IDg2Niw1NDggODU0LDU2MCA4NDIsNTQ4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9Ijg1NCIgeT0iNTUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TODwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM5Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iODIyLDQzOCA4MzQsNDUwIDgyMiw0NjIgODEwLDQ1MCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI4MjIiIHk9IjQ1NCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Uzk8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTAiPgogICAgPHBvbHlnb24gcG9pbnRzPSI0NTYsMjEyIDQ2OCwyMjQgNDU2LDIzNiA0NDQsMjI0IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjQ1NiIgeT0iMjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTA8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTEiPgogICAgPHBvbHlnb24gcG9pbnRzPSI1MjAsMTgyIDUzMiwxOTQgNTIwLDIwNiA1MDgsMTk0IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjUyMCIgeT0iMTk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTE8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTIiPgogICAgPHBvbHlnb24gcG9pbnRzPSIzNDYsNTk2IDM1OCw2MDggMzQ2LDYyMCAzMzQsNjA4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjM0NiIgeT0iNjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTI8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTMiPgogICAgPHBvbHlnb24gcG9pbnRzPSI3NDIsNTg0IDc1NCw1OTYgNzQyLDYwOCA3MzAsNTk2IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9Ijc0MiIgeT0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTM8L3RleHQ+CiAgPC9nPgo8L3N2Zz4K" alt="Apsley district network" /></p>
+<p>Apsley should be read as a point-crawl city, not a street-by-street
+skirmish map. The important questions are which districts can be
+stirred, blocked, hidden in, crossed, or locked down, and which sites
+turn neighborhood anger into citywide consequence.</p>
+<p>For the movement, the city breaks down like this:</p>
+<ul>
+<li>pressure ground: Greywake Docks (<code>D7</code>) and Saltworks
+Reach (<code>D8</code>)</li>
+<li>spread ground: Sunspan (<code>D6</code>) and parts of Ledger Row
+(<code>D4</code>)</li>
+<li>hard targets that are rarely worth a frontal rush: WTC Ward
+(<code>D5</code>) and the upper ministries</li>
+<li>refuge and deniable movement: back lanes through <code>D7-D9</code>,
+mission ground near <code>S12</code>, and rumor routes crossing from
+<code>D8</code> into <code>D6</code></li>
+</ul>
+<p>Think in terms of choke points, rumor lanes, strike ground, refuge
+ground, and where the state must overreact in order to look strong. If
+you can force the city to choose between stopping commerce and showing
+its class loyalties in daylight, you are already changing the board.</p>
+<h3 id="who-the-lower-city-is-up-against">Who the Lower City Is Up
+Against</h3>
+<ul>
+<li>CHH Government: real, proud, and not as hollow as the angriest
+voices claim. It can still act, especially if frightened.</li>
+<li>Wolgari / WTC: hated, protected, indispensable, and fatally
+entangled with too much of Apsley&#39;s daily life.</li>
+<li>Guilded Nations: far away, procedural, and likely to care more about
+stability than justice once formal crisis begins.</li>
+<li>Southern imperials: not friends of the poor. If they ever speak like
+they are, assume they want something from your anger.</li>
+<li>Beccin and other distant watchers: mostly invisible, which is often
+worse.</li>
+</ul>
+<h2 id="what-the-committees-can-actually-move">What the Committees Can
+Actually Move</h2>
+<p>The movement does not control the city, but it can move more than the
+ministries realize if it acts before the state settles on a coherent
+response.</p>
+<h3 id="ground-the-movement-understands-best">Ground the Movement
+Understands Best</h3>
+<ul>
+<li>Strong: Greywake Docks (<code>D7</code>), Saltworks Reach
+(<code>D8</code>), and the lower approaches to Sunspan
+(<code>D6</code>)</li>
+<li>Working: Breakwater Fringe (<code>D9</code>) and select labor or
+rumor entry points into Ledger Row (<code>D4</code>)</li>
+<li>Weak: Crown Terrace (<code>D1</code>), Embassy Hill
+(<code>D2</code>), Ministry Steps (<code>D3</code>)</li>
+<li>Politically dangerous: WTC Ward (<code>D5</code>) unless you are
+using pressure around it rather than charging into it</li>
+</ul>
+<h3 id="structures-and-assets-available-at-the-opening-of-prelude-week">Structures
+and Assets Available at the Opening of Prelude Week</h3>
+<ul>
+<li><code>REB-01</code> Greywake Committee at <code>D7 / S6</code></li>
+<li><code>REB-02</code> Salt Ash Cache in <code>D8</code></li>
+<li><code>REB-03</code> Flint Whisper Line across
+<code>D7-D8-D6</code></li>
+<li><code>REB-04</code> Candleline Refuge at <code>D7 / S12</code></li>
+<li><code>REB-05</code> Tidehand Boys in <code>D7-D9</code></li>
+</ul>
+<h3 id="what-mira-can-move-on-day-1">What Mira Can Move on Day 1</h3>
+<p>On the first day of Prelude Week, you can credibly:</p>
+<ul>
+<li>deepen neighborhood organizing and choose which districts get
+priority attention</li>
+<li>move supplies, people, and messages through trusted lower-city
+routes</li>
+<li>prepare work slowdowns, strikes, rumor pushes, shelter plans, or
+deniable acts of pressure</li>
+<li>decide whether the movement presents itself as disciplined
+grievance, latent uprising, or something harder</li>
+<li>test who in the coalition is actually loyal to the same outcome</li>
+<li>position the movement so that when public crisis hits, it inherits
+the story instead of only reacting to it</li>
+</ul>
+<h2 id="voices-in-the-movement">Voices in the Movement</h2>
+<p>These are the figures most likely to shape what the rebellion becomes
+if you let them.</p>
+<h3 id="maelin-rusk">Maelin Rusk</h3>
+<p class="memo-line"><strong>Role:</strong> Greywake strike steward</p>
+<p class="memo-line"><strong>Method:</strong> labor leverage, disciplined stoppage, and making the city bargain</p>
+<p class="memo-line"><strong>Current Argument:</strong> if the docks stop with discipline, the upper city has to negotiate on terms it cannot ignore</p>
+
+<p>Maelin is the movement&#39;s most credible worker anchor. She understands
+that strikes are slower than riots and therefore often more frightening
+to anyone who actually knows how freight, tariffs, and food work. She
+wants leverage that can build a future, not just a night of broken
+glass.</p>
+<h3 id="brother-teren-pell">Brother Teren Pell</h3>
+<p class="memo-line"><strong>Role:</strong> mission organizer, medic, and moral voice</p>
+<p class="memo-line"><strong>Method:</strong> shelter, restraint, and keeping the movement from rotting itself</p>
+<p class="memo-line"><strong>Current Argument:</strong> a just cause can still become a monstrous machine if nobody draws a line</p>
+
+<p>Teren gives the movement moral credibility and practical sanctuary at
+the same time. He will accept risk, but not bloodlust. If ignored too
+often, he will not become harmless; he will become the conscience around
+which a cleaner splinter can form.</p>
+<h3 id="mother-ivena-kest">Mother Ivena Kest</h3>
+<p class="memo-line"><strong>Role:</strong> quarter elder and neighborhood broker</p>
+<p class="memo-line"><strong>Method:</strong> family protection, local legitimacy, and refusing to spend the poor like ammunition</p>
+<p class="memo-line"><strong>Current Argument:</strong> if the movement cannot protect homes, it does not deserve to speak for them</p>
+
+<p>Ivena is less interested in slogans than in whether children eat and
+widows keep their rooms. That makes her politically inconvenient and
+deeply dangerous to anyone who mistakes sentiment for weakness. She can
+bless escalation, but only if she believes the movement remembers who it
+claims to defend.</p>
+<h3 id="joss-halver">Joss Halver</h3>
+<p class="memo-line"><strong>Role:</strong> street war captain</p>
+<p class="memo-line"><strong>Method:</strong> armed presence, intimidation, and territorial control</p>
+<p class="memo-line"><strong>Current Argument:</strong> the state only bargains after it is frightened of losing ground it thought it owned</p>
+
+<p>Joss is a necessary hard edge and a future catastrophe if overfed. He
+understands force, fear, and opportunistic alliances better than any of
+the idealists do. He also thinks a movement that refuses to rule its own
+streets when given the chance deserves to be replaced by harder
+people.</p>
+<h3 id="nera-flint">Nera Flint</h3>
+<p class="memo-line"><strong>Role:</strong> rumor broker</p>
+<p class="memo-line"><strong>Method:</strong> whisper networks, selective lies, and narrative capture</p>
+<p class="memo-line"><strong>Current Argument:</strong> whoever tells the city what happened first owns half the consequences</p>
+
+<p>Nera does not believe facts are strong enough on their own. She
+believes stories create facts once enough frightened people repeat them.
+That makes her useful every time the movement needs the city to
+interpret an event in its favor, and dangerous every time truth matters
+more than heat.</p>
+<h3 id="sella-vey">Sella Vey</h3>
+<p class="memo-line"><strong>Role:</strong> quartermaster of the strike committees</p>
+<p class="memo-line"><strong>Method:</strong> freight strangulation, supply discipline, and targeted scarcity</p>
+<p class="memo-line"><strong>Current Argument:</strong> you do not have to storm a district if you can make its routines fail on schedule</p>
+
+<p>Sella thinks in manifests, labor lists, warehouse bottlenecks, and
+missing deliveries. She is less romantic than the younger agitators and
+less theatrical than Joss. If given enough room, she can teach the
+movement how to hurt the city with ledgers instead of flames.</p>
+<h3 id="casta-meral">Casta Meral</h3>
+<p class="memo-line"><strong>Role:</strong> pamphleteer and student agitator</p>
+<p class="memo-line"><strong>Method:</strong> visible outrage, citywide agitation, and moral escalation</p>
+<p class="memo-line"><strong>Current Argument:</strong> if the upper city can still pretend this is only a dock problem, the movement is losing</p>
+
+<p>Casta wants the lower city&#39;s anger to become unavoidable in the
+commercial and elite districts. She is correct that invisibility
+protects the people above. She is less reliable on what happens to the
+people below once visibility becomes the only plan.</p>
+<h2 id="what-could-break-first">What Could Break First</h2>
+<p>Your side of the city is already under strain, and so is the
+coalition itself.</p>
+<ul>
+<li>The movement can spread faster than it can stay coherent.</li>
+<li>The state is weaker in the lower harbor than it pretends, but
+stronger in a panic than many rebels want to admit.</li>
+<li>Wolgari is hated enough to spark people quickly and embedded enough
+that hurting it can trigger wider consequences.</li>
+<li>Sunspan (<code>D6</code>) is the hinge between making the whole city
+feel pressure and making the whole city fear the lower districts.</li>
+<li>Joss can turn momentum into raw coercion faster than the committees
+can stop him.</li>
+<li>A movement built on rumor can seize the story quickly and lose truth
+even faster.</li>
+<li>Outside powers will happily let Apsley&#39;s poor bleed if the result
+serves them.</li>
+</ul>
+<h2 id="what-winning-looks-like">What Winning Looks Like</h2>
+<p>Planning Week is about deciding what kind of movement will be ready
+when the visible crisis breaks.</p>
+<h3 id="planning-week-objectives">Planning Week Objectives</h3>
+<ul>
+<li>strengthen the lower-city coalition before panic gives the state an
+excuse to divide it</li>
+<li>decide which methods get priority: strikes, rumor, refuge, sabotage,
+armed control, or public agitation</li>
+<li>position the movement so that one major public disruption widens
+your leverage instead of scattering your people</li>
+<li>keep enough independence that no foreign actor can wear your anger
+as its uniform</li>
+</ul>
+<h3 id="campaign-objectives">Campaign Objectives</h3>
+<ul>
+<li>make the lower city politically ungovernable for the old order</li>
+<li>seize the public narrative after the city breaks</li>
+<li>keep the movement alive long enough to matter, even if it has to
+change shape to survive</li>
+</ul>
+<h2 id="how-to-send-orders">How to Send Orders</h2>
+<p>Each day, send a message that makes clear what Mira is trying to do,
+which people she is trusting, and what kind of pressure she wants the
+movement to apply.</p>
+<p>Useful daily orders usually include:</p>
+<ul>
+<li>your main objective for that day</li>
+<li>which committees, routes, or named figures you are activating</li>
+<li>which districts or sites matter most to your plan</li>
+<li>what story you want the city to believe</li>
+<li>whether you are building disciplined leverage, provoking
+confrontation, hiding strength, or spending it</li>
+<li>any red lines you do not want the movement to cross</li>
+<li>what failure would hurt you most if the state or outsiders move
+faster than expected</li>
+</ul>
+<p>You do not need a rigid template. What matters is clarity about
+method, people, and desired outcome.</p>
+<h2 id="prelude-week-questions">Prelude Week Questions</h2>
+<p>Use the opening days of Prelude Week to answer the following for
+yourself:</p>
+<ol type="1">
+<li>Which method gets fed first: strike leverage, rumor, refuge, freight
+sabotage, armed control, or visible agitation?</li>
+<li>How close do you want the movement to stand to open violence before
+the state gives you one?</li>
+<li>Which districts are you trying to own politically, and which are you
+only trying to shake?</li>
+<li>What is your actual posture toward Wolgari: symbol, target, leverage
+point, or all three?</li>
+<li>Which voice in the movement becomes more powerful if events go your
+way, and can you live with that?</li>
+<li>If one major public disruption hits Apsley in the next several days,
+what do you most need the lower city to already believe about who caused
+it and what comes next?</li>
+</ol>
+<h2 id="attached-notes">Attached Notes</h2>
+<div class="annex-divider">
+<p><span class="annex-label">Note I</span>: Maelin Rusk to Mira Solven</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Maelin Rusk</p>
+<p><span class="memo-label">To:</span> Mira Solven</p>
+<p><span class="memo-label">Channel:</span> strike-room copy</p>
+<p><span class="memo-label">Subject:</span> Stop treating stoppage like the timid option</p>
+</div>
+
+<p>If the docks stop cleanly, the city feels it by evening and the upper
+tiers feel it by morning. That frightens them more than a dozen boys
+throwing bottles ever will. We do not need to look weak because we
+choose the method that reaches their ledgers before their nerves catch
+up.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Note II</span>: Brother Teren Pell to Mira Solven</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Brother Teren Pell</p>
+<p><span class="memo-label">To:</span> Mira Solven</p>
+<p><span class="memo-label">Channel:</span> mission hand copy</p>
+<p><span class="memo-label">Subject:</span> On lines that once crossed do not easily uncross</p>
+</div>
+
+<p>If the movement teaches frightened young men that cruelty is proof of
+seriousness, it will keep winning arguments long after it has lost its
+soul. Use me for refuge, medicine, and cover if you must. Do not use me
+to bless butchery after the fact.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Note III</span>: Mother Ivena Kest to Mira Solven</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Mother Ivena Kest</p>
+<p><span class="memo-label">To:</span> Mira Solven</p>
+<p><span class="memo-label">Channel:</span> quarter council copy</p>
+<p><span class="memo-label">Subject:</span> Families will remember what slogans forget</p>
+</div>
+
+<p>When the grand speeches end, the movement will be judged by which
+doors stayed open and whose children disappeared. If you want the
+blessing of the quarters, keep enough strength back to protect homes
+when the constables begin deciding who deserves punishment.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Note IV</span>: Joss Halver to Mira Solven</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Joss Halver</p>
+<p><span class="memo-label">To:</span> Mira Solven</p>
+<p><span class="memo-label">Channel:</span> spoken by runner, copied after</p>
+<p><span class="memo-label">Subject:</span> The city won&#39;t fear us because we wrote another list</p>
+</div>
+
+<p>The first side to hold corners, routes, and night movement gets
+called the truth by everybody else. If you want the ministries to blink,
+give me room to make them afraid to send men below the bridge without
+paying for it.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Note V</span>: Nera Flint to Mira Solven</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Nera Flint</p>
+<p><span class="memo-label">To:</span> Mira Solven</p>
+<p><span class="memo-label">Channel:</span> whisper-sheet duplicate</p>
+<p><span class="memo-label">Subject:</span> Let me tell the city what happened before the ministries do</p>
+</div>
+
+<p>The first clean story wins. After that, people only trade revisions.
+Give me three believable lines before the next big incident and I can
+make half the city repeat them by supper whether they are true, half
+true, or only useful.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Note VI</span>: Sella Vey to Mira Solven</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Sella Vey</p>
+<p><span class="memo-label">To:</span> Mira Solven</p>
+<p><span class="memo-label">Channel:</span> warehouse list copy</p>
+<p><span class="memo-label">Subject:</span> Freight is a throat; squeeze that before you smash windows</p>
+</div>
+
+<p>Give me two days and a free hand with lists, runners, and missing
+labor, and I can make comfort look unreliable in neighborhoods that
+think themselves far above dock trouble. It is slower than spectacle and
+much harder to put on a poster, which is exactly why it works.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Note VII</span>: Casta Meral to Mira Solven</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Casta Meral</p>
+<p><span class="memo-label">To:</span> Mira Solven</p>
+<p><span class="memo-label">Channel:</span> pamphlet draft margin note</p>
+<p><span class="memo-label">Subject:</span> If they can still call us local, we are not hitting hard enough</p>
+</div>
+
+<p>The upper city survives by deciding which suffering counts as civic
+and which suffering counts as background noise. We need noise in
+districts that believe themselves too elegant to hear us. Otherwise this
+stays a dock grievance instead of a city truth.</p>
+  </main>
+</body>
+</html>

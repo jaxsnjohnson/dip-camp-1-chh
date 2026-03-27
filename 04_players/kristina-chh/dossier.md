@@ -8,7 +8,7 @@
 You are the state trying to remain real while larger powers squeeze your country from every side.
 
 ## Role Brief and Tone
-Play Kristina as the executive defender of a brittle state. Her problems are legitimacy, tempo, and optics more than raw force.
+Play Kristina as the Chancellor defending a halfling constitutional commonwealth that is real, compromised, and worth saving. Her problems are legitimacy, tempo, cabinet cohesion, and optics more than raw force.
 
 ## What They Know
 - CHH authority is truly secure only in `D1-D3`.
@@ -39,6 +39,7 @@ Play Kristina as the executive defender of a brittle state. Her problems are leg
 - If Kristina loses central control, shift her into a government-in-exile frame instead of ending play.
 - Her strongest early weapon is narrative coherence, not violence.
 - She understands the city better than any other player except in `D5` and `D9`.
+- Her real cabinet war is elite stability versus popular reform, not merely force versus restraint.
 
 ## Objectives
 - Primary: keep the state functional through Crisis Day 7
@@ -68,6 +69,11 @@ Play Kristina as the executive defender of a brittle state. Her problems are leg
 - Trust: Olya Sorn, Miren Vale, Septima Rooke
 - Suspect: Helmine Voss, Dain Sorel
 - Can burn: Iven Harrow, if a public scapegoat is needed
+
+## Inner Circle Read
+- Formal governing cabinet with public-facing figures and real institutional turf.
+- Core split: old-family stability and harbor continuity versus visible reform that proves CHH still belongs to more than the upper terraces.
+- Key reads: Olya Sorn can hold the center, Lucera Bellido protects the charter, and Harrow is the fastest route to a disaster Kristina cannot narrate away.
 
 ## Cheap vs Risky Ground
 - Cheap: `D1`, `D2`, `D3`, controlled movement through `D6`

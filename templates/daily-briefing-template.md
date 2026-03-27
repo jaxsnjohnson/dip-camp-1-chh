@@ -2,7 +2,7 @@
 
 - Status: active
 - Owner: dm
-- Last Updated: 80 BEC, Prelude Week / 2026-03-21
+- Last Updated: 80 BEC, Prelude Week / 2026-03-22
 
 ## Date
 - In-world:
@@ -10,8 +10,11 @@
 - Delivery condition:
 - Communication band:
 
-## What You Learn
-- 
+## Briefing Items
+- Label:
+  - confirmed report / probable interpretation / unverified rumor / official line / delayed note / contradictory account
+  - Source:
+  - What reaches the player:
 
 ## What Feels Different Today
 - 

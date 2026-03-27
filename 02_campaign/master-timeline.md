@@ -2,7 +2,7 @@
 
 - Status: active
 - Owner: dm
-- Last Updated: 80 BEC, Prelude Week / 2026-03-20
+- Last Updated: 80 BEC, Prelude Week / 2026-03-22
 
 ## Prelude Week
 Use the setup week to let all five players position assets without open conflict.
@@ -11,18 +11,23 @@ Use the setup week to let all five players position assets without open conflict
 - Day 3-5: covert logistics, faction contacts, deniable setup
 - Day 6-7: hidden readiness checks, final pre-crisis positioning
 
-## Inciting Incident
-A WTC convoy explodes at the boundary between the upper tiers and lower docks. The main bridge collapses.
+## Opening Crisis Logic
+There is no fixed inciting incident. Prelude Week is a pressure cooker with four flashpoint lanes:
+- transit catastrophe
+- dock / labor flashpoint
+- corporate / archive breach
+- foreign / maritime escalation
 
-Immediate consequences:
-- Zavi loses easy extraction routes.
-- Kristina is forced toward martial law.
-- Jamie gains anti-corporate momentum.
-- Scott gets the destabilization window he needs.
-- Tyler gains cover to move Beccin assets through the confusion.
+The most likely shape remains a linked crisis around Sunspan, lower-harbor disruption, and corporate reaction, but that result must emerge from player setup, district conditions, rumor pressure, and the world-chaos pass.
+
+Likely crisis braid examples:
+- a transit catastrophe at `S1` that feeds dock panic and WTC emergency hardening
+- a dock/labor flashpoint that jams freight, forces CHH response, and exposes archive routes
+- a corporate/archive breach that turns into public blame and checkpoint escalation
+- a maritime incident that hardens foreign posture while the city is already failing internally
 
 ## Crisis Days
-One real day equals one in-game day once the bridge falls.
+One real day equals one in-game day once the public crisis begins.
 
 - Crisis Day 1-3: confusion, rumor, first probes
 - Crisis Day 4-6: strong factional moves, arrests, riots, blockades, covert strikes

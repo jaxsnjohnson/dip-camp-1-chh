@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>WTC Continuity and Security Binder</title>
+  <style>
+@page {
+margin: 0.8in 0.75in 0.9in;
+}
+html {
+font-size: 16px;
+background: #ece7df;
+}
+body.player-packet {
+margin: 0;
+color: #1f1a16;
+background: #ece7df;
+font-family: "EB Garamond", Baskerville, Palatino, Georgia, serif;
+line-height: 1.38;
+text-rendering: optimizeLegibility;
+}
+.packet-shell {
+width: min(8.5in, calc(100% - 2rem));
+margin: 1.25rem auto;
+padding: 0.85in 0.8in 1in;
+background: #fffdfa;
+box-shadow: 0 10px 30px rgba(32, 24, 18, 0.12);
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+li,
+blockquote,
+table {
+margin-top: 0;
+}
+h1 {
+margin-bottom: 0.45rem;
+font-size: 1.9rem;
+font-weight: 600;
+letter-spacing: 0.01em;
+line-height: 1.05;
+}
+h2 {
+margin-top: 1.5rem;
+margin-bottom: 0.35rem;
+padding-top: 0.55rem;
+border-top: 1px solid #c6b9a6;
+font-size: 1.18rem;
+font-weight: 600;
+letter-spacing: 0.025em;
+page-break-after: avoid;
+break-after: avoid-page;
+}
+h3 {
+margin-top: 0.95rem;
+margin-bottom: 0.2rem;
+font-size: 1rem;
+font-weight: 600;
+page-break-after: avoid;
+break-after: avoid-page;
+}
+p,
+ul,
+ol {
+margin-bottom: 0.62rem;
+}
+p {
+text-indent: 1.35rem;
+}
+h1 + ul + p,
+li > p,
+.packet-footer p,
+p.classification-rule,
+p.memo-line,
+.classification-block p,
+.memo-meta p,
+.annex-divider p,
+p > img:only-child,
+.packet-shell > p:first-of-type {
+text-indent: 0;
+}
+ul,
+ol {
+padding-left: 1.2rem;
+}
+li + li {
+margin-top: 0.12rem;
+}
+code {
+font-size: 0.88em;
+font-family: "SF Mono", Menlo, Monaco, Consolas, monospace;
+color: #3e3122;
+background: rgba(122, 97, 61, 0.08);
+padding: 0.02rem 0.18rem;
+border-radius: 0.14rem;
+}
+strong {
+font-weight: 700;
+}
+em {
+font-style: italic;
+}
+hr {
+border: 0;
+border-top: 1px solid #c6b9a6;
+margin: 1rem 0;
+}
+h1 + ul {
+list-style: none;
+padding: 0;
+margin: 0 0 1rem;
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 0.22rem 0.75rem;
+font-size: 0.86rem;
+color: #4b3b2b;
+}
+h1 + ul li {
+margin: 0;
+}
+h1 + ul li::before {
+content: "";
+}
+h1 + ul + p {
+margin-bottom: 1rem;
+font-size: 0.95rem;
+color: #4c4138;
+font-style: italic;
+}
+.packet-shell > p:first-of-type {
+color: #4c4138;
+}
+ol {
+padding-left: 1.35rem;
+}
+blockquote {
+margin: 0.8rem 0;
+padding-left: 0.9rem;
+border-left: 3px solid #c6b9a6;
+color: #4f4339;
+}
+.classification-block,
+.memo-meta,
+.annex-divider {
+margin: 0 0 1rem;
+padding: 0.45rem 0.6rem 0.5rem;
+border: 1px solid #b9ab95;
+background: #f6f1e8;
+}
+.classification-block {
+border-top: 3px double #88735b;
+border-bottom: 3px double #88735b;
+}
+.classification-block p,
+.memo-meta p,
+.annex-divider p {
+margin-bottom: 0.25rem;
+}
+.classification-block p:last-child,
+.memo-meta p:last-child,
+.annex-divider p:last-child {
+margin-bottom: 0;
+}
+.classification-label,
+.memo-label,
+.annex-label {
+font-variant: small-caps;
+letter-spacing: 0.06em;
+font-weight: 700;
+color: #4a3524;
+}
+.classification-rule {
+font-size: 0.93rem;
+color: #4d4032;
+}
+.memo-meta {
+font-size: 0.94rem;
+background: #faf6ef;
+}
+.memo-meta + p,
+.annex-divider + p {
+text-indent: 0;
+}
+.memo-line,
+.classification-rule {
+font-size: 0.94rem;
+}
+.memo-line strong,
+.classification-rule strong {
+font-variant: small-caps;
+letter-spacing: 0.05em;
+}
+.annex-divider {
+margin-top: 1.3rem;
+background: #f2ece2;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+margin-bottom: 0.85rem;
+font-size: 0.96rem;
+}
+img,
+svg {
+display: block;
+max-width: 100%;
+height: auto;
+}
+p > img:only-child {
+margin: 0.55rem auto 0.85rem;
+padding: 0.35rem;
+border: 1px solid #d8ccb8;
+background: #fcfaf6;
+}
+th,
+td {
+padding: 0.3rem 0.35rem;
+border-bottom: 1px solid #ddd1bf;
+text-align: left;
+vertical-align: top;
+}
+thead th {
+font-weight: 700;
+border-bottom: 1px solid #bcae98;
+}
+ul,
+ol,
+table,
+blockquote {
+break-inside: avoid-page;
+}
+.packet-footer {
+margin-top: 1.3rem;
+padding-top: 0.45rem;
+border-top: 1px solid #d9ccb8;
+font-size: 0.76rem;
+color: #5b4d3f;
+}
+@media screen {
+body.player-packet {
+padding: 1rem 0;
+}
+}
+@media print {
+html,
+body.player-packet {
+background: #ffffff;
+}
+.packet-shell {
+width: auto;
+margin: 0;
+padding: 0;
+box-shadow: none;
+background: #ffffff;
+}
+a {
+color: inherit;
+text-decoration: none;
+}
+p > img:only-child {
+border: 1px solid #d3c7b5;
+background: #ffffff;
+}
+}
+</style>
+</head>
+<body class="player-packet">
+  <main class="packet-shell">
+<h1 id="wtc-continuity-and-security-binder">WTC Continuity and Security
+Binder</h1>
+<ul>
+<li>Status: active</li>
+<li>Owner: player-facing</li>
+<li>Last Updated: 80 BEC, Prelude Week, Day 1 / 2026-03-22</li>
+</ul>
+<p>Prepared for restricted internal circulation within Wolgari Trading
+Company Apsley district command.</p>
+<div class="classification-block">
+<p class="classification-rule"><strong>Circulation:</strong> District Security / Continuity / Executive</p>
+<p class="classification-rule"><strong>Routing:</strong> Tes</p>
+<p class="classification-rule"><strong>File Reference:</strong> WTC-APS-CONT-PW1</p>
+<p class="classification-rule"><strong>Subject:</strong> Archive custody, route security, and district continuity posture for Prelude Week</p>
+</div>
+
+<h2 id="continuity-and-security-binder">Continuity and Security
+Binder</h2>
+<p>You are Tes, a Wolgari operator responsible for keeping a priceless
+package, a fortified corporate district, and several fragile route
+chains functioning inside a city that resents your company, depends on
+it, and may soon begin coming apart in public.</p>
+<p>This binder is concerned with continuity first. Public relations,
+insurance language, district composure, and contract insulation all
+matter, but only after the archive remains in corporate hands and the
+company still possesses functioning routes through which to move people,
+paperwork, and value. Prelude Week is the interval in which continuity
+can still be engineered instead of improvised.</p>
+<h2 id="how-play-works">How Play Works</h2>
+<p>This campaign is run as an asynchronous play-by-post political and
+espionage game.</p>
+<ul>
+<li>You will send one substantial message each day during active
+play.</li>
+<li>Prelude Week is your preparation phase. Use it to harden routes,
+refine compartmentalization, test fallback custody, and decide what
+balance you want between public continuity and quiet emergency
+posture.</li>
+<li>Once the public crisis begins, one real day will equal one in-game
+day.</li>
+<li>You may issue security, extraction, logistical, legal,
+communications, bribery, personnel, or contingency orders. You are not
+limited to armed response.</li>
+<li>I will adjudicate city reaction, outside pressure, covert
+interference, incomplete information, asset behavior, and public
+interpretation behind the screen.</li>
+<li>You will receive tailored reporting based on what the WTC district
+command could plausibly know, not a full board-state reveal.</li>
+<li>Not every order will resolve cleanly. Routes close, people lie,
+panic accelerates, and internal departments protect the wrong thing
+under pressure.</li>
+<li>If you miss a day, tell me if possible. If no orders arrive, I may
+hold your existing posture, preserve current continuity priorities, or
+briefly pause to keep the file coherent.</li>
+</ul>
+<p>Tone expectations:</p>
+<ul>
+<li>Play cold, competent, and corporate.</li>
+<li>The company survives by keeping assets legible to itself even when
+the city becomes illegible to everyone else.</li>
+<li>Character death is possible but uncommon. More likely dangers are
+data loss, exposure, route collapse, internal compromise, and preserving
+the wrong form of continuity.</li>
+<li>Security and optics are both real problems. They are not always the
+same problem.</li>
+</ul>
+<h2 id="executive-role">Executive Role</h2>
+<p>You are Wolgari&#39;s continuity operator in Apsley. You are not here to
+make speeches, defend the brand in public, or soothe frightened
+executives with decorative certainty. Your role is narrower and more
+consequential than that: you are responsible for seeing how custody,
+paperwork, routes, and fallback assumptions actually fit together under
+strain.</p>
+<p>The company values you because you understand how systems fail in
+practice. You know every chain can break at the worst person, every
+contingency can be built around a false assumption, and every confident
+executive has one asset they would save first even if it were the wrong
+one. That makes you indispensable in a district like Apsley, where
+Wolgari&#39;s apparent strength depends on a great many fragile routines
+staying uninterrupted.</p>
+<p>During Prelude Week, think less like a spokesman and more like the
+operator who decides what must actually remain intact for the company to
+survive the next ten days with leverage still in hand.</p>
+<h2 id="operational-picture">Operational Picture</h2>
+<p>Apsley is a wealthy cliff capital held together by trade, legality,
+class resentment, and the embarrassing fact that too much of its daily
+function depends on people who resent Wolgari while still cashing
+Wolgari paper. The city is bright above and sour below. That split
+matters because your company sits inside the commercial hinge between
+them and therefore gets blamed by both directions for different
+reasons.</p>
+<p>WTC Ward (<code>D5</code>) remains the company&#39;s most visible
+strength and its most obvious political liability. Ledger Row
+(<code>D4</code>) is the paper seam where archive handling, commercial
+cover, and falsified normalcy can still pass through the same corridors.
+Saltworks Reach (<code>D8</code>) and Breakwater Fringe
+(<code>D9</code>) are where movement becomes real rather than
+declarative. Sunspan (<code>D6</code>) matters because once it begins
+closing, every clean route becomes suddenly expensive.</p>
+<h3 id="apsley-route-and-custody-map">Apsley Route and Custody Map</h3>
+<p><img role="img" aria-label="Apsley district network" src="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB2aWV3Qm94PSIwIDAgOTgwIDY4MCIKICByb2xlPSJpbWciCiAgYXJpYS1sYWJlbD0iQXBzbGV5IGRpc3RyaWN0IG5ldHdvcmsiCj4KICA8ZGVmcz4KICAgIDxmaWx0ZXIgaWQ9InNvZnQtZ2xvdyIgeD0iLTQwJSIgeT0iLTQwJSIgd2lkdGg9IjE4MCUiIGhlaWdodD0iMTgwJSI+CiAgICAgIDxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjgiIHJlc3VsdD0iYmx1ciIgLz4KICAgICAgPGZlTWVyZ2U+CiAgICAgICAgPGZlTWVyZ2VOb2RlIGluPSJibHVyIiAvPgogICAgICAgIDxmZU1lcmdlTm9kZSBpbj0iU291cmNlR3JhcGhpYyIgLz4KICAgICAgPC9mZU1lcmdlPgogICAgPC9maWx0ZXI+CiAgICA8c3R5bGU+CiAgICAgIC5tYXAtY29ubmVjdGlvbiB7CiAgICAgICAgc3Ryb2tlOiByZ2JhKDE5NiwgMTcxLCAxMjIsIDAuMik7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiA0cHg7CiAgICAgIH0KCiAgICAgIC5kaXN0cmljdC1jb3JlIHsKICAgICAgICBzdHJva2U6IHJnYmEoMTk2LCAxNzEsIDEyMiwgMC4yOCk7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiAzcHg7CiAgICAgIH0KCiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJEMSJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzMxNDg1YzsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDIiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICMyZDUyNjY7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQzIl0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjMzQ1NDY5OyB9CiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJENCJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzZiNTYzMjsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDUiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICMyZjM5NDc7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQ2Il0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjNzg2MDMyOyB9CiAgICAgIFtkYXRhLWRpc3RyaWN0LWlkPSJENyJdIC5kaXN0cmljdC1jb3JlIHsgZmlsbDogIzM1NjE1NzsgfQogICAgICBbZGF0YS1kaXN0cmljdC1pZD0iRDgiXSAuZGlzdHJpY3QtY29yZSB7IGZpbGw6ICM2ZDQ1Mzc7IH0KICAgICAgW2RhdGEtZGlzdHJpY3QtaWQ9IkQ5Il0gLmRpc3RyaWN0LWNvcmUgeyBmaWxsOiAjM2M1ZDZhOyB9CgogICAgICAubWFwLWxhYmVsIHsKICAgICAgICBmaWxsOiAjZWRmMWVjOwogICAgICAgIGZvbnQtZmFtaWx5OiAiU0YgTW9ubyIsIE1lbmxvLCBNb25hY28sIENvbnNvbGFzLCBtb25vc3BhY2U7CiAgICAgICAgZm9udC1zaXplOiAxNXB4OwogICAgICAgIGxldHRlci1zcGFjaW5nOiAwLjA4ZW07CiAgICAgICAgdGV4dC10cmFuc2Zvcm06IHVwcGVyY2FzZTsKICAgICAgfQoKICAgICAgLm1hcC1uYW1lIHsKICAgICAgICBmaWxsOiAjYTdiOGJlOwogICAgICAgIGZvbnQtZmFtaWx5OiAiRUIgR2FyYW1vbmQiLCBCYXNrZXJ2aWxsZSwgUGFsYXRpbm8sIEdlb3JnaWEsIHNlcmlmOwogICAgICAgIGZvbnQtc2l6ZTogMThweDsKICAgICAgfQoKICAgICAgLnNpdGUtbWFya2VyIHBvbHlnb24sCiAgICAgIC5zaXRlLW1hcmtlciBjaXJjbGUgewogICAgICAgIGZpbGw6IHJnYmEoMTk2LCAxNzEsIDEyMiwgMC44OCk7CiAgICAgICAgc3Ryb2tlOiByZ2JhKDksIDE5LCAyOSwgMC44NSk7CiAgICAgICAgc3Ryb2tlLXdpZHRoOiAycHg7CiAgICAgIH0KCiAgICAgIC5zaXRlLWlkIHsKICAgICAgICBmaWxsOiAjMDkxMzFkOwogICAgICAgIGZvbnQtZmFtaWx5OiAiU0YgTW9ubyIsIE1lbmxvLCBNb25hY28sIENvbnNvbGFzLCBtb25vc3BhY2U7CiAgICAgICAgZm9udC1zaXplOiAxMXB4OwogICAgICAgIGZvbnQtd2VpZ2h0OiA3MDA7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgoKICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iOTgwIiBoZWlnaHQ9IjY4MCIgcng9IjIwIiBmaWxsPSIjMDkxMzFkIiAvPgoKICA8ZyBjbGFzcz0iY29ubmVjdGlvbnMiPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjIwIiB5MT0iMTAwIiB4Mj0iNDMwIiB5Mj0iMTA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjIwIiB5MT0iMTAwIiB4Mj0iMzAwIiB5Mj0iMjQyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDMwIiB5MT0iMTA0IiB4Mj0iMzAwIiB5Mj0iMjQyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDMwIiB5MT0iMTA0IiB4Mj0iNTE4IiB5Mj0iMjU2IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMzAwIiB5MT0iMjQyIiB4Mj0iNTE4IiB5Mj0iMjU2IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMzAwIiB5MT0iMjQyIiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNjkwIiB5Mj0iMjYyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTE4IiB5MT0iMjU2IiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNDIwIiB5Mj0iNDA0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNjkwIiB5MT0iMjYyIiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDIwIiB5MT0iNDA0IiB4Mj0iMjgwIiB5Mj0iNTUyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNDIwIiB5MT0iNDA0IiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjgwIiB5MT0iNTUyIiB4Mj0iNTY2IiB5Mj0iNTU0IiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iMjgwIiB5MT0iNTUyIiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogICAgPGxpbmUgY2xhc3M9Im1hcC1jb25uZWN0aW9uIiB4MT0iNTY2IiB5MT0iNTU0IiB4Mj0iNzg0IiB5Mj0iNDkyIiAvPgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQxIiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iMjIwIiBjeT0iMTAwIiByPSI1OCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjIyMCIgeT0iOTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQxPC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSIyMjAiIHk9IjEyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q3Jvd24gVGVycmFjZTwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJEMiIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjQzMCIgY3k9IjEwNCIgcj0iNTQiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSI0MzAiIHk9Ijk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EMjwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNDMwIiB5PSIxMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVtYmFzc3kgSGlsbDwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJEMyIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjMwMCIgY3k9IjI0MiIgcj0iNTgiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSIzMDAiIHk9IjIzNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RDM8L3RleHQ+CiAgICA8dGV4dCBjbGFzcz0ibWFwLW5hbWUiIHg9IjMwMCIgeT0iMjY0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5NaW5pc3RyeSBTdGVwczwvdGV4dD4KICA8L2c+CgogIDxnIGNsYXNzPSJkaXN0cmljdC1ub2RlIiBkYXRhLWRpc3RyaWN0LWlkPSJENCIgZmlsdGVyPSJ1cmwoI3NvZnQtZ2xvdykiPgogICAgPGNpcmNsZSBjbGFzcz0iZGlzdHJpY3QtY29yZSIgY3g9IjUxOCIgY3k9IjI1NiIgcj0iNTgiIC8+CiAgICA8dGV4dCBjbGFzcz0ibWFwLWxhYmVsIiB4PSI1MTgiIHk9IjI1MSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RDQ8L3RleHQ+CiAgICA8dGV4dCBjbGFzcz0ibWFwLW5hbWUiIHg9IjUxOCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5MZWRnZXIgUm93PC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ1IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNjkwIiBjeT0iMjYyIiByPSI2MCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjY5MCIgeT0iMjU3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5ENTwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNjkwIiB5PSIyODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPldUQyBXYXJkPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ2IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNDIwIiBjeT0iNDA0IiByPSI2MiIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9IjQyMCIgeT0iMzk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5ENjwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNDIwIiB5PSI0MjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlN1bnNwYW48L3RleHQ+CiAgPC9nPgoKICA8ZyBjbGFzcz0iZGlzdHJpY3Qtbm9kZSIgZGF0YS1kaXN0cmljdC1pZD0iRDciIGZpbHRlcj0idXJsKCNzb2Z0LWdsb3cpIj4KICAgIDxjaXJjbGUgY2xhc3M9ImRpc3RyaWN0LWNvcmUiIGN4PSIyODAiIGN5PSI1NTIiIHI9IjYyIiAvPgogICAgPHRleHQgY2xhc3M9Im1hcC1sYWJlbCIgeD0iMjgwIiB5PSI1NDciIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ3PC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSIyODAiIHk9IjU3NCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+R3JleXdha2UgRG9ja3M8L3RleHQ+CiAgPC9nPgoKICA8ZyBjbGFzcz0iZGlzdHJpY3Qtbm9kZSIgZGF0YS1kaXN0cmljdC1pZD0iRDgiIGZpbHRlcj0idXJsKCNzb2Z0LWdsb3cpIj4KICAgIDxjaXJjbGUgY2xhc3M9ImRpc3RyaWN0LWNvcmUiIGN4PSI1NjYiIGN5PSI1NTQiIHI9IjY4IiAvPgogICAgPHRleHQgY2xhc3M9Im1hcC1sYWJlbCIgeD0iNTY2IiB5PSI1NDkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ4PC90ZXh0PgogICAgPHRleHQgY2xhc3M9Im1hcC1uYW1lIiB4PSI1NjYiIHk9IjU3NiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U2FsdHdvcmtzIFJlYWNoPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9ImRpc3RyaWN0LW5vZGUiIGRhdGEtZGlzdHJpY3QtaWQ9IkQ5IiBmaWx0ZXI9InVybCgjc29mdC1nbG93KSI+CiAgICA8Y2lyY2xlIGNsYXNzPSJkaXN0cmljdC1jb3JlIiBjeD0iNzg0IiBjeT0iNDkyIiByPSI2NCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbGFiZWwiIHg9Ijc4NCIgeT0iNDg3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EOTwvdGV4dD4KICAgIDx0ZXh0IGNsYXNzPSJtYXAtbmFtZSIgeD0iNzg0IiB5PSI1MTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJyZWFrd2F0ZXIgRnJpbmdlPC90ZXh0PgogIDwvZz4KCiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlMxIj4KICAgIDxwb2x5Z29uIHBvaW50cz0iNDIwLDMxOCA0MzIsMzMwIDQyMCwzNDIgNDA4LDMzMCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI0MjAiIHk9IjMzNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UzE8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMiI+CiAgICA8cG9seWdvbiBwb2ludHM9IjY5MCwxODQgNzAyLDE5NiA2OTAsMjA4IDY3OCwxOTYiIC8+CiAgICA8dGV4dCBjbGFzcz0ic2l0ZS1pZCIgeD0iNjkwIiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlMyPC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzMiPgogICAgPHBvbHlnb24gcG9pbnRzPSI1NjQsMjA2IDU3NiwyMTggNTY0LDIzMCA1NTIsMjE4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjU2NCIgeT0iMjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMzwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM0Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iNjI0LDU5OCA2MzYsNjEwIDYyNCw2MjIgNjEyLDYxMCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI2MjQiIHk9IjYxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UzQ8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTNSI+CiAgICA8cG9seWdvbiBwb2ludHM9IjI1MCwxOTYgMjYyLDIwOCAyNTAsMjIwIDIzOCwyMDgiIC8+CiAgICA8dGV4dCBjbGFzcz0ic2l0ZS1pZCIgeD0iMjUwIiB5PSIyMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM1PC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzYiPgogICAgPHBvbHlnb24gcG9pbnRzPSIyMTQsNTMwIDIyNiw1NDIgMjE0LDU1NCAyMDIsNTQyIiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjIxNCIgeT0iNTQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TNjwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM3Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iNTAwLDYwIDUxMiw3MiA1MDAsODQgNDg4LDcyIiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjUwMCIgeT0iNzYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM3PC90ZXh0PgogIDwvZz4KICA8ZyBjbGFzcz0ic2l0ZS1tYXJrZXIiIGRhdGEtc2l0ZS1pZD0iUzgiPgogICAgPHBvbHlnb24gcG9pbnRzPSI4NTQsNTM2IDg2Niw1NDggODU0LDU2MCA4NDIsNTQ4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9Ijg1NCIgeT0iNTUyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TODwvdGV4dD4KICA8L2c+CiAgPGcgY2xhc3M9InNpdGUtbWFya2VyIiBkYXRhLXNpdGUtaWQ9IlM5Ij4KICAgIDxwb2x5Z29uIHBvaW50cz0iODIyLDQzOCA4MzQsNDUwIDgyMiw0NjIgODEwLDQ1MCIgLz4KICAgIDx0ZXh0IGNsYXNzPSJzaXRlLWlkIiB4PSI4MjIiIHk9IjQ1NCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Uzk8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTAiPgogICAgPHBvbHlnb24gcG9pbnRzPSI0NTYsMjEyIDQ2OCwyMjQgNDU2LDIzNiA0NDQsMjI0IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjQ1NiIgeT0iMjI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTA8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTEiPgogICAgPHBvbHlnb24gcG9pbnRzPSI1MjAsMTgyIDUzMiwxOTQgNTIwLDIwNiA1MDgsMTk0IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjUyMCIgeT0iMTk4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTE8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTIiPgogICAgPHBvbHlnb24gcG9pbnRzPSIzNDYsNTk2IDM1OCw2MDggMzQ2LDYyMCAzMzQsNjA4IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9IjM0NiIgeT0iNjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTI8L3RleHQ+CiAgPC9nPgogIDxnIGNsYXNzPSJzaXRlLW1hcmtlciIgZGF0YS1zaXRlLWlkPSJTMTMiPgogICAgPHBvbHlnb24gcG9pbnRzPSI3NDIsNTg0IDc1NCw1OTYgNzQyLDYwOCA3MzAsNTk2IiAvPgogICAgPHRleHQgY2xhc3M9InNpdGUtaWQiIHg9Ijc0MiIgeT0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TMTM8L3RleHQ+CiAgPC9nPgo8L3N2Zz4K" alt="Apsley district network" /></p>
+<p>Apsley should be read as a point-crawl route and custody network
+rather than a street-by-street tactical grid. The meaningful questions
+are which districts can still move people and packages, which sites
+remain trustworthy, and where public disruption can force internal
+consolidation before you are ready.</p>
+<p>For WTC purposes, the city breaks down like this:</p>
+<ul>
+<li>custody core: WTC Ward (<code>D5</code>) and the Grand Office at
+<code>S2</code></li>
+<li>paper and handling seam: Ledger Row (<code>D4</code>) and the
+drafting annex at <code>S3</code></li>
+<li>commercial exit pressure: Saltworks Reach (<code>D8</code>) and
+customs-adjacent movement through <code>S4</code></li>
+<li>covert fallback and maritime handling: Breakwater Fringe
+(<code>D9</code>) and <code>S13</code></li>
+<li>transit vulnerability: Sunspan (<code>D6</code>)</li>
+</ul>
+<p>Think in terms of routes, vaults, escorts, false paperwork, fallback
+movement, and where unrest turns a routine transfer into a trapped
+asset.</p>
+<h3 id="political-and-commercial-environment">Political and Commercial
+Environment</h3>
+<ul>
+<li>CHH Government: proud, law-minded, resentful of corporate impunity,
+and still capable of making routes much uglier very quickly.</li>
+<li>Dockside population: angry, economically dependent, and highly
+capable of turning anti-corporate feeling into public pressure.</li>
+<li>Guilded Nations: more likely to care about formal stability than
+Wolgari reputation, provided the company stays useful.</li>
+<li>Beccin and other covert actors: distant, deniable, and more informed
+about your routines than they ought to be.</li>
+</ul>
+<h2 id="route-and-vault-security">Route and Vault Security</h2>
+<p>You do not control the whole city, but you do begin with a serious
+corporate apparatus.</p>
+<h3 id="ground-the-company-understands-best">Ground the Company
+Understands Best</h3>
+<ul>
+<li>Strong: WTC Ward (<code>D5</code>), Ledger Row (<code>D4</code>),
+Saltworks Reach (<code>D8</code>), Breakwater Fringe
+(<code>D9</code>)</li>
+<li>Working: Sunspan (<code>D6</code>)</li>
+<li>Weak: Embassy Hill (<code>D2</code>), Greywake Docks
+(<code>D7</code>), most of Ministry Steps (<code>D3</code>)</li>
+<li>Politically dangerous: any route that depends on CHH goodwill
+staying rational under stress</li>
+</ul>
+<h3 id="assets-already-in-place">Assets Already in Place</h3>
+<ul>
+<li><code>WTC-01</code> Grand Office Guard at <code>D5 / S2</code></li>
+<li><code>WTC-02</code> Brassleaf Drafting Desk at
+<code>D4 / S3</code></li>
+<li><code>WTC-03</code> Red Ledger Run moving through
+<code>D4</code></li>
+<li><code>WTC-04</code> Nightglass Custody at <code>D9 / S13</code></li>
+<li><code>WTC-05</code> Harbor Contract Column at
+<code>D8 / S4</code></li>
+</ul>
+<h3 id="what-tes-can-move-on-day-1">What Tes Can Move on Day 1</h3>
+<p>On the first day of Prelude Week, you can credibly:</p>
+<ul>
+<li>tighten archive handling and route compartmentalization</li>
+<li>shift personnel, paperwork, and custody assumptions between
+<code>S2</code>, <code>S3</code>, <code>S11</code>, and
+<code>S13</code></li>
+<li>harden one route while quietly accepting more risk in another</li>
+<li>buy silence, clearance, or speed through selected channels</li>
+<li>test whether the district is preparing for continuity under strain
+or for covert extraction under cover of normal operations</li>
+<li>decide which executive voices are getting priority when security and
+optics begin to disagree</li>
+</ul>
+<h2 id="cooperative-command-staff">Cooperative Command Staff</h2>
+<p>The following figures matter because each one understands a different
+piece of the same corporate problem.</p>
+<h3 id="helmine-voss">Helmine Voss</h3>
+<p class="memo-line"><strong>Office:</strong> Resident Factor</p>
+<p class="memo-line"><strong>Command Function:</strong> political face, district anchor, and continuity advocate</p>
+<p class="memo-line"><strong>Current Line in the File:</strong> the company must survive the crisis in a form that can still do business here afterward</p>
+
+<p>Voss is the most public senior Wolgari presence in Apsley and the
+executive most likely to think in years rather than nights. She knows a
+technically successful extraction can still leave the company hated,
+audited, and strategically diminished if the district is allowed to look
+like an occupying fortress.</p>
+<h3 id="auden-pike">Auden Pike</h3>
+<p class="memo-line"><strong>Office:</strong> Chief of District Security</p>
+<p class="memo-line"><strong>Command Function:</strong> vault hardening, route protection, and personnel survival</p>
+<p class="memo-line"><strong>Current Line in the File:</strong> save the package, save the guards, and accept that the city can hate you later</p>
+
+<p>Pike is the clearest security instrument in the binder. He is
+reliable in the dangerous way reliable security men often are: he will
+protect what he identifies as critical even if that makes every
+political problem worse by morning.</p>
+<h3 id="lisbet-crow">Lisbet Crow</h3>
+<p class="memo-line"><strong>Office:</strong> Route Broker</p>
+<p class="memo-line"><strong>Command Function:</strong> logistics flexibility, reroute brokerage, and commercial cover continuity</p>
+<p class="memo-line"><strong>Current Line in the File:</strong> keep something moving at all times, even if the visible route is not the real one</p>
+
+<p>Lisbet is less honest than she is useful. She thinks stalled movement
+is more dangerous than almost any controlled dishonesty, and she is
+often right until the moment a false story collapses all at once.</p>
+<h3 id="orla-fen">Orla Fen</h3>
+<p class="memo-line"><strong>Office:</strong> Archive Supervision Lead</p>
+<p class="memo-line"><strong>Command Function:</strong> chain legibility, records control, and component certainty</p>
+<p class="memo-line"><strong>Current Line in the File:</strong> if senior staff keep moving pieces they do not understand, the company will save the wrong future</p>
+
+<p>Orla is the person in the room most likely to know what has actually
+been moved, copied, mislabeled, or assumed. That makes her indispensable
+and quietly terrifying to everyone above her.</p>
+<h3 id="marro-vent">Marro Vent</h3>
+<p class="memo-line"><strong>Office:</strong> Indemnities and Claims Director</p>
+<p class="memo-line"><strong>Command Function:</strong> legal insulation, paper-trail discipline, and post-crisis survivability</p>
+<p class="memo-line"><strong>Current Line in the File:</strong> a company that survives the night but loses the record loses the future anyway</p>
+
+<p>Vent does not care who feels offended so long as the company remains
+deniable, insurable, and difficult to prosecute. He is invaluable
+precisely because he treats sentiment as a luxury product.</p>
+<h3 id="celine-drav">Celine Drav</h3>
+<p class="memo-line"><strong>Office:</strong> Extraction Planner</p>
+<p class="memo-line"><strong>Command Function:</strong> contingency withdrawal, fallback custody, and salvage posture</p>
+<p class="memo-line"><strong>Current Line in the File:</strong> every district continuity plan should secretly contain an exit plan</p>
+
+<p>Celine is the coldest mind in the binder. She sees cities as
+containers that occasionally fail and believes good corporate planning
+begins by asking what is worth carrying away before the container
+cracks.</p>
+<h3 id="dain-sorel">Dain Sorel</h3>
+<p class="memo-line"><strong>Office:</strong> Retained Customs Channel</p>
+<p class="memo-line"><strong>Command Function:</strong> external clearance smoothing and deniable export paperwork</p>
+<p class="memo-line"><strong>Current Line in the File:</strong> the cleanest exit story is the one that still looks routine on another desk</p>
+
+<p>Dain is compromised, expensive, and difficult to replace on short
+notice. That is what makes him a corporate asset.</p>
+<h2 id="immediate-exposure-points">Immediate Exposure Points</h2>
+<p>The district is stable only if several fragile assumptions remain
+true at once.</p>
+<ul>
+<li>The company cannot afford a clean data loss, but it also cannot
+afford to harden visibly in ways that confirm every local fear.</li>
+<li><code>D6</code> is still usable enough to matter, which means it is
+also one closure away from becoming a trap.</li>
+<li>WTC Ward (<code>D5</code>) is secure but politically
+radioactive.</li>
+<li>The more people asked to protect the archive, the greater the chance
+that somebody protects the wrong component or route.</li>
+<li>CHH can still slow or dirty your movement without fully seizing the
+district.</li>
+<li>Anti-corporate anger is real, and money does not calm it
+automatically once blood enters the story.</li>
+</ul>
+<h2 id="corporate-objectives">Corporate Objectives</h2>
+<p>Prelude Week is the opportunity to decide what continuity actually
+means before crisis forces a narrower answer.</p>
+<h3 id="planning-week-objectives">Planning Week Objectives</h3>
+<ul>
+<li>tighten archive custody and route discipline before public panic
+begins</li>
+<li>decide which routes are real, which are decoys, and which can be
+sacrificed</li>
+<li>preserve enough public normalcy that Wolgari does not look like it
+is confessing guilt by hardening too visibly</li>
+<li>identify which executives are best trusted with continuity,
+extraction, and truth respectively</li>
+</ul>
+<h3 id="campaign-objectives">Campaign Objectives</h3>
+<ul>
+<li>secure the data and move it out of Apsley</li>
+<li>protect Wolgari personnel and corporate leverage</li>
+<li>avoid being trapped, publicly stripped, or maneuvered into
+preserving the wrong assets first</li>
+</ul>
+<h2 id="how-to-send-orders">How to Send Orders</h2>
+<p>Each day, send a message that makes clear what Tes is trying to
+protect, move, or conceal, and which internal channels he is relying on
+to do it.</p>
+<p>Useful daily orders usually include:</p>
+<ul>
+<li>your main objective for the day</li>
+<li>which routes, sites, or assets you are prioritizing</li>
+<li>which named executives or channels you are leaning on</li>
+<li>any custody changes, paperwork changes, or security changes you are
+putting into motion</li>
+<li>whether you are favoring continuity optics, true security, or covert
+extraction</li>
+<li>what contingency you want staged if the district loses one major
+route or public cover story</li>
+<li>what outcome would be most dangerous if events accelerate
+overnight</li>
+</ul>
+<p>Clarity matters more than format.</p>
+<h2 id="prelude-week-action-set">Prelude Week Action Set</h2>
+<p>Use the opening of Prelude Week to answer the following:</p>
+<ol type="1">
+<li>What does continuity actually mean for Wolgari here: calm
+appearances, archive custody, personnel survival, route flexibility, or
+some ordered mix?</li>
+<li>Which route or site becomes your true fallback, and who is allowed
+to know that?</li>
+<li>How much visible hardening can the company afford before it starts
+making the city&#39;s fears look correct?</li>
+<li>Which executive is most likely to preserve the wrong thing under
+stress?</li>
+<li>If <code>D6</code> tightens suddenly, what path still remains
+plausible enough to move under cover?</li>
+<li>If the city suffers one major public disruption in the next several
+days, what must already be compartmentalized so Wolgari is not forced
+into a blind consolidation?</li>
+</ol>
+<h2 id="internal-notes">Internal Notes</h2>
+<div class="annex-divider">
+<p><span class="annex-label">Note I</span>: Continuity Note from Helmine Voss</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Helmine Voss</p>
+<p><span class="memo-label">To:</span> Tes</p>
+<p><span class="memo-label">Channel:</span> executive copy</p>
+<p><span class="memo-label">Subject:</span> The district must survive as a district, not merely as a sealed vault</p>
+</div>
+
+<p>If we preserve the package and destroy our local legitimacy in the
+process, we will have protected value while liquidating position. I am
+not asking you to go soft. I am asking you to remember that Wolgari
+profits from places that still function the morning after.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Note II</span>: Security Minute from Auden Pike</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Auden Pike</p>
+<p><span class="memo-label">To:</span> Tes</p>
+<p><span class="memo-label">Channel:</span> security desk copy</p>
+<p><span class="memo-label">Subject:</span> Save the real thing and apologize for the optics later</p>
+</div>
+
+<p>The city already hates us enough that marginal improvements in
+appearances are not worth a compromised vault. Tell me what is genuinely
+critical and I will keep it breathing. Tell me to keep everyone happy
+and I will assume you have chosen theater over security.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Note III</span>: Archive Note from Orla Fen</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Orla Fen</p>
+<p><span class="memo-label">To:</span> Tes</p>
+<p><span class="memo-label">Channel:</span> records copy, hand-confirmed</p>
+<p><span class="memo-label">Subject:</span> Legibility before speed</p>
+</div>
+
+<p>If senior command continues treating all components as functionally
+interchangeable so long as they remain under guard, then we are going to
+stage a very secure evacuation of the wrong material. I would prefer not
+to be present for that particular triumph.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Note IV</span>: Route Note from Lisbet Crow</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Lisbet Crow</p>
+<p><span class="memo-label">To:</span> Tes</p>
+<p><span class="memo-label">Channel:</span> route broker copy</p>
+<p><span class="memo-label">Subject:</span> A route that stops being plausible stops being safe</p>
+</div>
+
+<p>We need at least one path that still looks like ordinary commerce to
+anyone outside this building. Once every move starts looking like an
+emergency convoy, every watcher in the city will know exactly where to
+point their questions.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Note V</span>: Contingency Note from Celine Drav</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Celine Drav</p>
+<p><span class="memo-label">To:</span> Tes</p>
+<p><span class="memo-label">Channel:</span> continuity file attachment</p>
+<p><span class="memo-label">Subject:</span> We should decide now what we are willing to abandon later</p>
+</div>
+
+<p>Every binder eventually becomes a salvage binder if the city
+deteriorates fast enough. I would prefer we write that version ourselves
+before somebody with a rifle or a warrant writes it for us.</p>
+<div class="annex-divider">
+<p><span class="annex-label">Note VI</span>: Claims Note from Marro Vent</p>
+</div>
+
+<div class="memo-meta">
+<p><span class="memo-label">From:</span> Marro Vent</p>
+<p><span class="memo-label">To:</span> Tes</p>
+<p><span class="memo-label">Channel:</span> legal copy</p>
+<p><span class="memo-label">Subject:</span> Secure assets are useless if they become admissible</p>
+</div>
+
+<p>Please remember that a clean chain of custody is not the same thing
+as a survivable paper trail. If we are forced to move hard and fast, the
+file must remain defensible to people who will later pretend they were
+appalled by methods they privately benefited from.</p>
+  </main>
+</body>
+</html>

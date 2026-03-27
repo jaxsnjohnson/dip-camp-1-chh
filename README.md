@@ -11,11 +11,12 @@ This repository is the canonical prep and operations workspace for *Prelude to I
 - `01_setting/`: stable canon about the world, power blocs, magical assumptions, city districts, and site registry.
 - `02_campaign/`: scenario-specific docs for *Prelude to Iron*.
 - `03_factions/`: hidden faction briefs tracking goals, assets, pressure points, and active operations.
-- `04_players/`: one dossier per player/faction pairing with private logs and evolving state.
+- `04_players/`: one folder per player/faction pairing with hidden dossiers, player-facing packets, private logs, and evolving state.
 - `05_dm_ops/`: the daily operating system for running the campaign behind the curtain, including board state, adjudication, archive truth, and NPC roster.
 - `06_scratchpads/`: disposable idea capture. Fast notes belong here first.
 - `docs/`: GM-only static dashboard entry and JSON mirrors for browser-based campaign management.
-- `templates/`: reusable document patterns for orders, briefings, cables, and events.
+- `exports/`: generated print-ready packet exports and other derived handout artifacts.
+- `templates/`: reusable document patterns for dossiers, player packets, orders, briefings, cables, and events.
 
 ## Operating Rules
 - Treat this repo as private DM-only material during live play.
@@ -33,6 +34,12 @@ Start here when running a live day:
 5. Update tracker state in [05_dm_ops/trackers/tracker-specs.md](/Users/jaxsnjohnson/github/dip-camp-1-chh/05_dm_ops/trackers/tracker-specs.md).
 6. Check relevant faction briefs in `03_factions/`.
 7. Update each affected player dossier in `04_players/`.
+
+## Player Packet Export
+- Player-facing day-one handouts live alongside the hidden player folders in `04_players/`.
+- Export instructions live in [00_admin/player-packet-export.md](/Users/jaxsnjohnson/github/dip-camp-1-chh/00_admin/player-packet-export.md).
+- Run `./scripts/export_player_packet.sh <packet-markdown>` to generate print-ready HTML in `exports/player-packets/`.
+- Save the generated HTML to PDF through the browser or macOS print dialog.
 
 ## Browser Dashboard
 - The GM dashboard entry lives at [docs/index.html](/Users/jaxsnjohnson/github/dip-camp-1-chh/docs/index.html).

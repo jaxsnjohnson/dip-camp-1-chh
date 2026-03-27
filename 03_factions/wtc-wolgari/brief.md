@@ -5,7 +5,7 @@
 - Last Updated: 80 BEC, Prelude Week / 2026-03-21
 
 ## Overview
-Wolgari is a corporate sovereign that treats Apsley as both profit engine and proving ground. The WTC office is fortress, embassy, and extraction point at once.
+Wolgari is a corporate sovereign that treats Apsley as both profit engine and proving ground. The WTC office is fortress, embassy, and extraction point at once, with a security-first command culture constantly arguing with its own need to appear lawful, inevitable, and commercially useful.
 
 ## Goals
 - Extract the Automatica cache out of the city
@@ -24,6 +24,7 @@ Wolgari is a corporate sovereign that treats Apsley as both profit engine and pr
 - The company is protecting a fragmented archive, not one neat vault
 - `WTC-05` depends on a compromised route and a compromised customs culture
 - Most of the city already hates corporate impunity enough to celebrate visible losses
+- Internal disagreement over asset security versus public posture can turn a smart lockdown into a political disaster
 
 ## Relationships
 - Government: partner of convenience

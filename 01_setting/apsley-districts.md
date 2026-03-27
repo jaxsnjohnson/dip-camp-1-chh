@@ -6,6 +6,15 @@
 
 Use this as the playable city map. Movement and conflict should resolve at the district level unless a scene hinges on a specific site.
 
+## Civic Read
+Apsley is a halfling Mediterranean trade capital built in white stone, stucco, and freight dust. Use Amalfi for vertical drama, Valencia for civic warmth, and the commonwealth's own household politics for everything human. The city should feel elegant and sun-washed above, loud and laboring below, and constantly aware that the grand gondola-funicular spine is both a civic wonder and a hostage to crisis.
+
+## Social Logic
+The upper districts do not simply have more money. They have more sunlight, more ceremonial space, and more confidence that the state exists to keep discomfort at a distance. The lower districts carry warehouse work, union memory, smuggling, machine noise, and the intimate knowledge that every feast in the upper city depends on freight that passed through their hands.
+
+## Household Texture
+CHH culture is built around halfling merchant households, ward loyalties, and reputation economies. Hospitality, bargaining manners, and public generosity matter. The family market feast is the city's signature civic ritual, which means crowd scenes can carry memory, pride, and patronage at the same time instead of reading as generic festival color.
+
 ## Network Logic
 - `D1 Crown Terrace` links to `D2` and `D3`
 - `D2 Embassy Hill` links to `D1`, `D3`, and `D4`

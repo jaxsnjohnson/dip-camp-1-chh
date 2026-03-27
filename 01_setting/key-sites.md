@@ -2,13 +2,13 @@
 
 - Status: active
 - Owner: hidden
-- Last Updated: 80 BEC, Prelude Week / 2026-03-21
+- Last Updated: 80 BEC, Prelude Week / 2026-03-22
 
 Recurring scenes should anchor to these IDs so daily sheets and briefings stay consistent.
 
 | ID | Site | District | Public Controller | Operational Value |
 | --- | --- | --- | --- | --- |
-| `S1` | Sunspan Grand Bridge | `D6` | CHH transit authority | Main upper-lower crossing; becomes the bridge ruins after the convoy blast |
+| `S1` | Sunspan Grand Bridge | `D6` | CHH transit authority | Main upper-lower crossing; the city's most likely transit-catastrophe hinge if pressure converges there |
 | `S2` | WTC Grand Office | `D5` | Wolgari Trading Company | Corporate command, secure vaults, archive custody, internal barracks |
 | `S3` | Brassleaf Drafting Annex | `D4` | WTC engineering bureau | Drafting rooms, prototype notes, false paperwork, vulnerable archive component site |
 | `S4` | South Customs Hall | `D8` | CHH customs with WTC influence | Manifests, bribe chokepoint, convoy inspection, falsified export papers |
